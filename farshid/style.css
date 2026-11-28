@@ -555,7 +555,11 @@ body.deck-mode .presentation-panel { height: 100dvh; }
   .topbar-inner { padding: 12px var(--gutter); padding-top: calc(12px + env(safe-area-inset-top)); }
   .hero { padding: 30px 0 18px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .hero-identity { gap: 16px; }
+  .hero-copy { display: contents; }              /* children become grid items on small screens */
+  .hero-identity { order: 1; gap: 16px; }
+  .hero-visual { order: 2; width: 100%; }
+  .hero-facts { order: 3; margin-top: 0; }
+  .hero-actions { order: 4; }
   .hero h1 { max-width: none; font-size: clamp(35px, 8vw, 42px); line-height: 1.06; }
   .hero-role { font-size: 16.5px; line-height: 1.35; }
   .hero-lead { font-size: 18px; line-height: 1.6; margin: 22px 0 20px; }
