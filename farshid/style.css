@@ -236,7 +236,7 @@ main { min-height: 60vh; padding-bottom: 64px; }
 }
 .hero h1 em { font-style: normal; color: var(--accent-ink); }
 .hero-role { font-size: clamp(17px, 1.3vw, 20px); font-weight: 600; color: var(--ink-2); margin: 0; letter-spacing: -0.005em; line-height: 1.35; }
-.hero-facts { font-size: clamp(15px, 1vw, 17px); line-height: 1.55; color: var(--ink-2); max-width: 78ch; margin: 16px 0 22px; }
+.hero-facts { display: grid; gap: 6px; font-size: clamp(15px, 1vw, 17px); line-height: 1.55; color: var(--ink-2); max-width: 78ch; margin: 16px 0 22px; }
 .hero-facts p { margin: 0 0 5px; overflow-wrap: anywhere; }
 .hero-facts strong { color: var(--ink); font-weight: 650; }
 .hero-lead { font-size: clamp(18px, 1.1vw, 21px); line-height: 1.62; color: var(--ink-2); max-width: 58ch; margin: 26px 0 22px; }
@@ -280,7 +280,6 @@ main { min-height: 60vh; padding-bottom: 64px; }
 .ledger dd, .ledger .ledger-v { margin: 0; font-family: var(--ui-display); font-weight: 700; font-size: 22px; line-height: 1.2; color: var(--ink); }
 .ledger div:last-child { grid-column: auto; }
 .ledger dt, .ledger dd { overflow-wrap: anywhere; }
-.hero-facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 .tag {
   font-size: 13px; font-weight: 500; padding: 6px 13px;
   border: 1px solid var(--rule); border-radius: var(--radius-pill);
@@ -664,4 +663,27 @@ body.deck-mode .presentation-panel { height: 100dvh; }
 @media (max-width: 620px) {
   .hub-grid { grid-template-columns: 1fr; }
   .hub-stats span { font-size: 13px; }
+}
+
+/* ---- device tuning: phone, phablet, tablet ---- */
+@media (min-width: 761px) and (max-width: 1100px) {
+  .ledger { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+  .hero-identity { gap: 12px; }
+  .avatar { width: 84px; height: 84px; }
+  .hero h1 { font-size: clamp(30px, 8vw, 36px); }
+  .hero-role { font-size: 15.5px; }
+  .hero-facts { font-size: 14.5px; line-height: 1.5; }
+  .hero-visual { padding: 12px; }
+  .hero-email-img { width: min(272px, 100%); }
+}
+@media (max-width: 380px) {
+  .brand { font-size: 16px; }
+  .hero-identity { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .avatar { width: 72px; height: 72px; }
+  .hero h1 { font-size: 30px; }
+  .hero-role { font-size: 15px; }
+  .hero-facts { font-size: 14px; }
+  .gdpr-banner { font-size: 14px; }
 }
