@@ -10,10 +10,14 @@
   var ICONS = {
     home: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.2 7.1 8 2.4l5.8 4.7V13a1 1 0 0 1-1 1h-3v-3.6H6.2V14h-3a1 1 0 0 1-1-1z"/></svg>',
     atlas: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><rect x="2.4" y="2.4" width="4.6" height="4.6" rx="1.2"/><rect x="9" y="2.4" width="4.6" height="4.6" rx="1.2"/><rect x="2.4" y="9" width="4.6" height="4.6" rx="1.2"/><rect x="9" y="9" width="4.6" height="4.6" rx="1.2"/></svg>',
-    search: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="7.2" cy="7.2" r="4.3"/><path d="m10.5 10.5 3.1 3.1"/></svg>'
+    search: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.2" cy="7.2" r="4.3"/><path d="m10.5 10.5 3.1 3.1"/></svg>',
+    user: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="5" r="3"/><path d="M2.6 14c.5-2.8 2.5-4.2 5.4-4.2s4.9 1.4 5.4 4.2"/></svg>',
+    book: '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3.6C6.5 2.5 4.4 2.2 2.2 2.7v9.1c2.2-.5 4.3-.2 5.8.9 1.5-1.1 3.6-1.4 5.8-.9V2.7C11.6 2.2 9.5 2.5 8 3.6zM8 3.6v8.9"/></svg>'
   };
-  var SECTIONS = [ // nav items: ONLY these three (per user)
+  var SECTIONS = [ // nav: two main parts first, then the site tools
     { label:'Home',          icon:'home',   type:'hash', file:'home', anchor:'top' },
+    { label:'About Me',      icon:'user',   type:'hash', file:'about', anchor:'top' },
+    { label:'Knowledge Library', icon:'book', type:'hash', file:'learn', anchor:'top' },
     { label:'Atlas',         icon:'atlas',  type:'hash', file:'atlas', anchor:'top' },
     { label:'Search Swarm',  icon:'search', type:'link', href:'/farshid/content/swarm.html' },
   ];
@@ -51,6 +55,12 @@
      so land on the right section instead of dead-ending on "Page not found". */
   var ATLAS_SECTIONS = ['publications','courses','notes-guides','talks-presentations-keynotes','site-pages','projects'];
   var LEGACY_ROUTES = {
+    'about'   : 'about',
+    'me'      : 'about',
+    'cv'      : 'about',
+    'learn'   : 'learn',
+    'library' : 'learn',
+    'tutorials': 'learn',
     'slides'  : 'atlas:talks-presentations-keynotes',
     'talks'   : 'atlas:talks-presentations-keynotes',
     'presentations': 'atlas:talks-presentations-keynotes',

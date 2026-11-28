@@ -2,7 +2,7 @@
 layout: farshid_default
 title: "Edge AI & Computer Vision Beratung in Deutschland"
 permalink: /notes/edge-ai-beratung/
-description: "Dr. Farshid Pirahansiah — freiberuflicher Berater für Embedded Edge AI und Computer Vision in Deutschland. Optimierung von C++, CUDA, TensorRT, OpenVINO und NVIDIA Jetson für produktive Vision-Systeme. 12+ Jahre, 21 Publikationen, 3 Patente."
+description: "Dr. Farshid Pirahansiah — freiberuflicher Berater für Embedded Edge AI und Computer Vision in Deutschland. Optimierung von C++, CUDA, TensorRT, OpenVINO und NVIDIA Jetson für produktive Vision-Systeme. 10+ Jahre, 21 Publikationen, 3 Patente."
 tags: [edge-ai-beratung, computer-vision-beratung, deutschland, embedded-ai, nvidia-jetson, tensorrt, cuda, openvino, quantisierung, industrielle-bildverarbeitung, cpp]
 lang: de
 translation: edge-ai-consulting-germany
@@ -12,7 +12,7 @@ translation: edge-ai-consulting-germany
 
 Ich bin **Dr. Farshid Pirahansiah** — freiberuflicher Berater für **Embedded Edge AI**
 und **Computer Vision**, ansässig in **Berlin, Deutschland**, für Engineering-Teams in
-Deutschland. **12+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
+Deutschland. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 Zusammengearbeitet wird remote im ganzen Bundesgebiet, vor Ort für Kick-offs,
 Integrationswochen und Labortests.
 

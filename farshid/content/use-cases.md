@@ -68,7 +68,7 @@ Publications, patents, expertise, tools, and GitHub projects across CV and AI
 
 # About
 
-Dr. Farshid Pirahansiah — Computer Vision expert with 12+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
+Dr. Farshid Pirahansiah — Computer Vision expert with 10+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
 
 **Metrics:** 21 publications (3 patents, 2 books, 6 journals, 11 conferences) · h-index 7 · i10-index 5 · LinkedIn 55K+ · Facebook 15K+
 
@@ -702,7 +702,7 @@ Computer vision reference website covering classical algorithms (SIFT, ORB, HOG+
 
 ### [Awesome-LLM](https://github.com/pirahansiah/Awesome-LLM) — Curated LLM Resources
 
-Comprehensive list of Large Language Model resources. 15+ milestone papers (DeepSeek-R1, Llama 3, GPT-4o, Claude 3.5), 15+ open LLMs, 10+ training frameworks (Unsloth, LLaMA-Factory), 12+ deployment tools (SGLang, LM Studio, Ollama), 10+ agent frameworks (DSPy, CrewAI, LangGraph).
+Comprehensive list of Large Language Model resources. 15+ milestone papers (DeepSeek-R1, Llama 3, GPT-4o, Claude 3.5), 15+ open LLMs, 10+ training frameworks (Unsloth, LLaMA-Factory), 10+ deployment tools (SGLang, LM Studio, Ollama), 10+ agent frameworks (DSPy, CrewAI, LangGraph).
 
 ### [SemanticImage](https://github.com/pirahansiah/SemanticImage) — Image/Video Filters
 

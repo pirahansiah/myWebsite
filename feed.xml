@@ -5,9 +5,36 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Mon, 09 Nov 2026 12:52:33 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 12:13:39 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
+<item>
+<title>About Me</title>
+<link>https://pirahansiah.com/farshid/content/about/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/about/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dr. Farshid Pirahansiah — 10+ years in computer vision and edge AI. Career, projects, patents, publications and education.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>Knowledge Library</title>
+<link>https://pirahansiah.com/farshid/content/learn/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/learn/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Tutorial source material for LinkedIn posts: LLMs, courses, conferences, books, talks, notes and guides by Dr. Farshid Pirahansiah.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>Atlas</title>
+<link>https://pirahansiah.com/farshid/content/atlas/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/atlas/</guid>
+<pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
+<description>The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Site</category>
+</item>
 <item>
 <title>Qwen4-27B at 1 bit and 64k context: the laptop rig</title>
 <link>https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop/</link>
@@ -16,15 +43,6 @@
 <description>Running a 27B dense model on an 8 GB RTX 5060 laptop: 1-bit weights, a 64k KV cache that has to live partly outside the card, the llama-server flags that…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Atlas</title>
-<link>https://pirahansiah.com/farshid/content/atlas/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/atlas/</guid>
-<pubDate>Sat, 07 Nov 2026 09:00:00 +0000</pubDate>
-<description>The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Site</category>
 </item>
 <item>
 <title>Hermes + Cua Spaces on Windows: the complete guide</title>
@@ -36,11 +54,11 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
-<title>12+ Years of CV Debugging Lessons</title>
+<title>10+ Years of CV Debugging Lessons</title>
 <link>https://pirahansiah.com/farshid/content/10-years/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/10-years/</guid>
 <pubDate>Sun, 25 Oct 2026 09:00:00 +0000</pubDate>
-<description>Lessons from 12+ years of building and debugging computer vision systems in production: floating-point pitfalls, background subtraction, stereo depth…</description>
+<description>Lessons from 10+ years of building and debugging computer vision systems in production: floating-point pitfalls, background subtraction, stereo depth…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Mentoring &amp; Coaching</category>
 </item>
@@ -49,7 +67,7 @@
 <link>https://pirahansiah.com/farshid/content/computer-vision/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/computer-vision/</guid>
 <pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Curriculum vitae covering 12+ years of computer vision R&amp;D, 21 publications, and 3 patents.</description>
+<description>Curriculum vitae covering 10+ years of computer vision R&amp;D, 21 publications, and 3 patents.</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Publications</category>
 </item>
@@ -214,24 +232,6 @@
 <description>Running a local model for Hermes Agent on a laptop: budgeting a 32k context between instructions, references and the answer, a yes/no filter that picks…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Mentoring &amp; Coaching</category>
-</item>
-<item>
-<title>QR Codes — Scan, Open, Copy</title>
-<link>https://pirahansiah.com/farshid/content/qr/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/qr/</guid>
-<pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
-<description>Scan a code or tap Open to reach Dr. Farshid Pirahansiah&#x27;s links — profiles, referral invites and crypto tip addresses — with a copy button for every URL…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>claude-config</title>
-<link>https://pirahansiah.com/farshid/projects/claude-config/README.html</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/projects/claude-config/README.html</guid>
-<pubDate>Sat, 03 Oct 2026 09:00:00 +0000</pubDate>
-<description>A downloadable agent workspace that turns dense model output into controlled-English text, diagrams, interactive pages and explainer videos — the…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Projects</category>
 </item>
 </channel>
 </rss>

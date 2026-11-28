@@ -13,7 +13,7 @@ How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other
 
 ## What this site is
 
-pirahansiah.com is the personal site and knowledge base of **Dr. Farshid Pirahansiah** — computer-vision and edge-AI engineer, mentor and consultant. 21 publications, 3 patents, 12+ years of turning research into working systems for edge and cloud.
+pirahansiah.com is the personal site and knowledge base of **Dr. Farshid Pirahansiah** — computer-vision and edge-AI engineer, mentor and consultant. 21 publications, 3 patents, 10+ years of turning research into working systems for edge and cloud.
 
 Every page exists in two representations of the same text, and neither needs JavaScript or a database:
 

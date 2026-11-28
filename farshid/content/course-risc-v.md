@@ -14,7 +14,7 @@ microcontrollers and for the new wave of small AI accelerators. For edge AI the 
 question is not "is RISC-V better than ARM" — it is *which* RISC-V core is on the board in
 front of you, what it can do at inference time, and which toolchain will actually flash it.
 
-**12+ years** of embedded computer vision work, and the smallest end of that work is where
+**10+ years** of embedded computer vision work, and the smallest end of that work is where
 RISC-V shows up: the [ESP32-C3 on my desk](/farshid/content/esp32-c3-oled.md) is a
 single-core RISC-V SoC.
 

@@ -13,11 +13,11 @@ Computer Vision Research Engineer & Technical Lead | Berlin, Germany
 
 ## About Me
 
-I am an accomplished Research Engineer with 12+ years of experience, including a PhD in Computer Science. My career has been dedicated to Computer Vision, Machine Learning, and ML Operations, with a proven track record of transforming complex algorithms into production-ready applications.
+I am an accomplished Research Engineer with 10+ years of experience, including a PhD in Computer Science. My career has been dedicated to Computer Vision, Machine Learning, and ML Operations, with a proven track record of transforming complex algorithms into production-ready applications.
 
 ## Experience
 
-Within those 12+ years in the field:
+Within those 10+ years in the field:
 
 - **Computer Vision, C++ and R&D** — the core of the whole period
 - **Machine Learning, Deep Learning, Python** — alongside it from the start

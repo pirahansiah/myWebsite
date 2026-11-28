@@ -287,7 +287,7 @@ $ld
 <main>
 <div id="content" class="wrap">
 <article class="article$panel">
-<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Berlin, Germany &middot; 12+ years. Updated $modified.</p>
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Berlin, Germany &middot; 10+ years. Updated $modified.</p>
 $body
 <hr>
 <p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;$title_esc&rdquo;. pirahansiah.com, updated $modified.
@@ -308,7 +308,7 @@ Canonical URL <a href="$canon">$canon</a> &middot; markdown source <a href="$mdu
       <a href="/farshid/content/for-ai/">For AI &amp; LLMs</a>
       <a href="/farshid/content/impressum/">Impressum</a>
     </div>
-    <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Berlin, Germany &middot; 12+ years &middot; &copy; <span data-year>2026</span></div>
+    <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Berlin, Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
   </div>
 </footer>
 </div><!-- /.app-window -->
@@ -538,7 +538,7 @@ $ld
 </head>
 <body>
 <h1>$title</h1>
-<p>Dr. Farshid Pirahansiah — embedded edge AI &amp; computer vision consultant, Berlin, Germany &middot; 12+ years.
+<p>Dr. Farshid Pirahansiah — embedded edge AI &amp; computer vision consultant, Berlin, Germany &middot; 10+ years.
 <a href="$canon">$canon</a></p>
 </body>
 </html>

@@ -12,7 +12,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>45</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>47</span></a>
   <a href="#downloads">Downloads <span>28</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
@@ -95,6 +95,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   <ul class="atlas-list">
     <li><a href="/farshid/content/note-llm-blog.md">2025</a></li>
     <li><a href="/farshid/content/local-llm-hermes-low-ram.md">A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU</a></li>
+    <li><a href="/farshid/content/about.md">About Me</a></li>
     <li><a href="/farshid/content/note-swarm.md">Agent Swarm</a></li>
     <li><a href="/farshid/content/wiki.md">All Pages</a></li>
     <li><a href="/farshid/content/note-llm-avatar.md">Building a Local Video Avatar Generator Using Ollama and Open-Source Tools</a></li>
@@ -110,6 +111,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/note-cpp.md">git</a></li>
     <li><a href="/farshid/content/hermes-cua-spaces-windows.md">Hermes + Cua Spaces on Windows: the complete guide</a></li>
     <li><a href="/farshid/content/note-pycuda.md">How PyCUDA Reads and Runs C Kernels</a></li>
+    <li><a href="/farshid/content/learn.md">Knowledge Library</a></li>
     <li><a href="/farshid/content/prompts.md">LLM Prompts for Knowledge Graph</a></li>
     <li><a href="/farshid/content/metamask.md">MetaMask — Connect &amp; Receive</a></li>
     <li><a href="/farshid/content/note-llm-agents.md">Mind Map: Orchestrating Agents</a></li>
@@ -188,7 +190,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   </ul>
   <h3 class="atlas-sub" id="research">Research <span class="atlas-count">1</span></h3>
   <ul class="atlas-list">
-    <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 12+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
+    <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 10+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
   </ul>
   <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">5</span></h3>
   <ul class="atlas-list">
@@ -203,7 +205,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <section class="atlas-sec" id="mentoring-coaching">
   <h2>Mentoring &amp; Coaching</h2>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/10-years.md">12+ Years of CV Debugging Lessons</a></li>
+    <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
     <li><a href="/farshid/content/edge-ai-beratung.md">Edge AI &amp; Computer Vision Beratung in Deutschland</a></li>
     <li><a href="/farshid/content/edge-ai-consulting-germany.md">Embedded Edge AI &amp; Computer Vision Consultant in Germany</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>

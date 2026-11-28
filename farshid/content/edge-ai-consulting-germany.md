@@ -2,7 +2,7 @@
 layout: farshid_default
 title: "Embedded Edge AI & Computer Vision Consultant in Germany"
 permalink: /notes/edge-ai-consulting-germany/
-description: "Dr. Farshid Pirahansiah — independent embedded edge AI and computer vision consultant for teams in Germany. C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson optimization for production vision systems. 12+ years, 21 publications, 3 patents."
+description: "Dr. Farshid Pirahansiah — independent embedded edge AI and computer vision consultant for teams in Germany. C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson optimization for production vision systems. 10+ years, 21 publications, 3 patents."
 tags: [edge-ai-consultant, computer-vision-consultant, germany, embedded-ai, nvidia-jetson, tensorrt, cuda, openvino, quantization, industrial-vision, cpp]
 lang: en
 translation: edge-ai-beratung
@@ -13,7 +13,7 @@ translation: edge-ai-beratung
 I am **Dr. Farshid Pirahansiah**: an independent consultant for embedded edge AI and
 computer vision, based in **Berlin, Germany** and working with engineering teams in Germany
 and across Europe — remotely the whole working week, and on site for the milestones that
-need a whiteboard. **12+ years**, **21 publications**, **3 patents**, and a working rule:
+need a whiteboard. **10+ years**, **21 publications**, **3 patents**, and a working rule:
 the model only counts once it runs on the device in front of the customer.
 
 The teams I work with are not looking for a general machine-learning lecture. They

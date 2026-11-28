@@ -1,6 +1,6 @@
 # Farshid Pirahansiah — full site text
 
-Generated 2026-11-09 from the markdown sources of https://pirahansiah.com.
+Generated 2026-11-28 from the markdown sources of https://pirahansiah.com.
 Each section is one page, in the order of the Atlas. Each page prints its canonical HTML URL
 (link that one), its markdown source, and the page text.
 Attribution is required: credit "Dr. Farshid Pirahansiah", link the URL printed above each page,
@@ -11,7 +11,7 @@ and keep the author, URL and date intact. Rules and citation formats: https://pi
 ## Atlas
 URL: https://pirahansiah.com/farshid/content/atlas/
 Markdown source: https://pirahansiah.com/farshid/content/atlas.md
-Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-11-07. https://pirahansiah.com/farshid/content/atlas/
+Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-11-09. https://pirahansiah.com/farshid/content/atlas/
 
 # Atlas
 
@@ -20,7 +20,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>45</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>47</span></a>
   <a href="#downloads">Downloads <span>28</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
@@ -103,6 +103,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   <ul class="atlas-list">
     <li><a href="/farshid/content/note-llm-blog.md">2025</a></li>
     <li><a href="/farshid/content/local-llm-hermes-low-ram.md">A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU</a></li>
+    <li><a href="/farshid/content/about.md">About Me</a></li>
     <li><a href="/farshid/content/note-swarm.md">Agent Swarm</a></li>
     <li><a href="/farshid/content/wiki.md">All Pages</a></li>
     <li><a href="/farshid/content/note-llm-avatar.md">Building a Local Video Avatar Generator Using Ollama and Open-Source Tools</a></li>
@@ -118,6 +119,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/note-cpp.md">git</a></li>
     <li><a href="/farshid/content/hermes-cua-spaces-windows.md">Hermes + Cua Spaces on Windows: the complete guide</a></li>
     <li><a href="/farshid/content/note-pycuda.md">How PyCUDA Reads and Runs C Kernels</a></li>
+    <li><a href="/farshid/content/learn.md">Knowledge Library</a></li>
     <li><a href="/farshid/content/prompts.md">LLM Prompts for Knowledge Graph</a></li>
     <li><a href="/farshid/content/metamask.md">MetaMask — Connect &amp; Receive</a></li>
     <li><a href="/farshid/content/note-llm-agents.md">Mind Map: Orchestrating Agents</a></li>
@@ -196,7 +198,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   </ul>
   <h3 class="atlas-sub" id="research">Research <span class="atlas-count">1</span></h3>
   <ul class="atlas-list">
-    <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 12+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
+    <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 10+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
   </ul>
   <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">5</span></h3>
   <ul class="atlas-list">
@@ -211,7 +213,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <section class="atlas-sec" id="mentoring-coaching">
   <h2>Mentoring &amp; Coaching</h2>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/10-years.md">12+ Years of CV Debugging Lessons</a></li>
+    <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
     <li><a href="/farshid/content/edge-ai-beratung.md">Edge AI &amp; Computer Vision Beratung in Deutschland</a></li>
     <li><a href="/farshid/content/edge-ai-consulting-germany.md">Embedded Edge AI &amp; Computer Vision Consultant in Germany</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>
@@ -305,7 +307,7 @@ How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other
 
 ## What this site is
 
-pirahansiah.com is the personal site and knowledge base of **Dr. Farshid Pirahansiah** — computer-vision and edge-AI engineer, mentor and consultant. 21 publications, 3 patents, 12+ years of turning research into working systems for edge and cloud.
+pirahansiah.com is the personal site and knowledge base of **Dr. Farshid Pirahansiah** — computer-vision and edge-AI engineer, mentor and consultant. 21 publications, 3 patents, 10+ years of turning research into working systems for edge and cloud.
 
 Every page exists in two representations of the same text, and neither needs JavaScript or a database:
 
@@ -1522,9 +1524,9 @@ URL: https://pirahansiah.com/farshid/content/computer-vision/
 Markdown source: https://pirahansiah.com/farshid/content/computer-vision.md
 Cite as: Pirahansiah, F. "CV — Dr. Farshid Pirahansiah". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/computer-vision/
 
-Curriculum vitae covering 12+ years of computer vision R&D, 21 publications, and 3 patents.
+Curriculum vitae covering 10+ years of computer vision R&D, 21 publications, and 3 patents.
 
-As an AI and computer vision expert with 12+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
+As an AI and computer vision expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
 
 # Me
 - I have a total of 21 publications, including 3 patents, 2 book chapters, 6 journal articles, and 10 conference papers. My Google Scholar profile indicates 142 citations and an h-index of 8.
@@ -12400,6 +12402,71 @@ A ternary 4B model plus the fork's llama-server plus a `q4_0` KV cache at 64k co
 
 ---
 
+## About Me
+URL: https://pirahansiah.com/farshid/content/about/
+Markdown source: https://pirahansiah.com/farshid/content/about.md
+Cite as: Pirahansiah, F. "About Me". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/about/
+
+# About Me
+
+<div class="hub-lead hub-lead-about"><strong>The person behind the work.</strong> 10+ years across computer vision research, embedded systems and edge AI — from camera calibration and patents to production vision pipelines on Jetson, CUDA and microcontrollers. Based in Berlin, Germany.</div>
+
+<div class="hub-stats"><span><b>10+</b> years in the field</span><span><b>21</b> research outputs</span><span><b>3</b> patents</span><span><b>142</b> citations · h-index 8</span></div>
+
+## Career timeline
+
+| Period | Role | Domain |
+|---|---|---|
+| 2024–2027 | Senior C++ Computer Vision Engineer, Heidelberg | Real-time multi-camera vision, interaction, embedded AI |
+| 2021–2024 | Technical Lead, R&D Medical Image Processing, Teltow | Ophthalmological imaging, R&D |
+| 2019–2021 | Computer Vision Research Engineer, Berlin | Edge tracking, IoT, AWS inference |
+| 2016–2019 | Senior Researcher, Computer Vision & Deep Learning, Kuala Lumpur | Facial analysis, smart parking, video analytics |
+| 2012–2015 | Ph.D. Fellow / Teaching Assistant, UKM | Research and teaching in CV and OpenCV |
+
+## Education
+
+- Ph.D., Computer Science — National University of Malaysia (UKM), 2011–2017.
+- M.Sc., Computer Science — UKM, 2009–2011. License-plate recognition, adaptive segmentation, C++/OpenCV.
+- B.Sc., Software Engineering — Azad University, Tafresh Branch, 2006–2008. Robotics and embedded C.
+
+## Research & publications
+
+Reported research output: 21 items — 3 patents, 2 book chapters, 6 journal articles and 10 conference papers. Google Scholar figures: 142 citations, h-index 8, i10-index 5.
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/computer-vision.md"><span class="hub-card-kicker">CV</span><strong>Full CV & publication list</strong><span>Profile, patents, books, journals, conference papers and the hardware stack.</span></a>
+
+<a class="hub-card" href="/farshid/content/atlas.md#publications"><span class="hub-card-kicker">Publications</span><strong>Browse all 21 outputs</strong><span>Patents, book chapters, journal articles and conference papers, one link each.</span></a>
+
+<a class="hub-card" href="/farshid/content/10-years.md"><span class="hub-card-kicker">Experience</span><strong>10+ years of CV debugging lessons</strong><span>Floating-point traps, background subtraction, stereo depth and the fixes that held in production.</span></a>
+
+<a class="hub-card" href="/farshid/content/journals-3d-slam-humanoid.md"><span class="hub-card-kicker">Research</span><strong>3D SLAM &amp; humanoid robot linkages</strong><span>Spatial AI, self-calibration and robot-localization work.</span></a>
+
+</div>
+
+## Projects
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/atlas.md#projects"><span class="hub-card-kicker">Portfolio</span><strong>Project index</strong><span>LLM tools, RAG, motion graphics, site tools and other build records.</span></a>
+
+<a class="hub-card" href="/farshid/content/esp32-c3-oled.md"><span class="hub-card-kicker">Embedded</span><strong>ESP32-C3 OLED firmware</strong><span>Four firmware paths on one tiny board — ESP-IDF, BLE HID and OLED UI.</span></a>
+
+<a class="hub-card" href="/farshid/content/use-cases.md"><span class="hub-card-kicker">Portfolio</span><strong>Complete portfolio</strong><span>Patents, expertise, tools and GitHub projects across CV and AI.</span></a>
+
+<a class="hub-card" href="/farshid/content/optimization-index.md"><span class="hub-card-kicker">Engineering</span><strong>Optimization guide</strong><span>CV, deep learning and ML optimization — the method behind the edge work.</span></a>
+
+</div>
+
+## Work with me
+
+Consulting, mentoring and coaching in computer vision, edge AI and on-device LLMs — in Germany and remotely. See [mentoring, consulting & coaching](/farshid/content/post.md), the [Germany consulting page](/farshid/content/edge-ai-consulting-germany.md) or [contact](/farshid/content/contact.md).
+
+**Looking for tutorials and course material instead?** Go to the [Knowledge Library](/farshid/content/learn.md) — LLMs, courses, conferences, books and notes, organized as source material for posts and tutorials.
+
+---
+
 ## Accelerate Python with Numba's @jit(nopython=True)
 URL: https://pirahansiah.com/farshid/content/note-numba/
 Markdown source: https://pirahansiah.com/farshid/content/note-numba.md
@@ -12993,7 +13060,7 @@ A complete alphabetical index of every page on pirahansiah.com — computer visi
       <li><a href="/notes/pubs/keynotes/">All Keynotes</a></li>
       <li><a href="/notes/pubs/keynotes/llm-cv/">LLMs Meet Computer Vision</a></li>
       <li><a href="/notes/pubs/cv/">Curriculum Vitae</a></li>
-      <li><a href="/notes/pubs/10-years/">Lessons from 12+ Years of Fixing Bugs</a></li>
+      <li><a href="/notes/pubs/10-years/">Lessons from 10+ Years of Fixing Bugs</a></li>
     </ul>
   </div>
 
@@ -13412,7 +13479,7 @@ Publications, patents, expertise, tools, and GitHub projects across CV and AI
 
 # About
 
-Dr. Farshid Pirahansiah — Computer Vision expert with 12+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
+Dr. Farshid Pirahansiah — Computer Vision expert with 10+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
 
 **Metrics:** 21 publications (3 patents, 2 books, 6 journals, 11 conferences) · h-index 7 · i10-index 5 · LinkedIn 55K+ · Facebook 15K+
 
@@ -14046,7 +14113,7 @@ Computer vision reference website covering classical algorithms (SIFT, ORB, HOG+
 
 ### [Awesome-LLM](https://github.com/pirahansiah/Awesome-LLM) — Curated LLM Resources
 
-Comprehensive list of Large Language Model resources. 15+ milestone papers (DeepSeek-R1, Llama 3, GPT-4o, Claude 3.5), 15+ open LLMs, 10+ training frameworks (Unsloth, LLaMA-Factory), 12+ deployment tools (SGLang, LM Studio, Ollama), 10+ agent frameworks (DSPy, CrewAI, LangGraph).
+Comprehensive list of Large Language Model resources. 15+ milestone papers (DeepSeek-R1, Llama 3, GPT-4o, Claude 3.5), 15+ open LLMs, 10+ training frameworks (Unsloth, LLaMA-Factory), 10+ deployment tools (SGLang, LM Studio, Ollama), 10+ agent frameworks (DSPy, CrewAI, LangGraph).
 
 ### [SemanticImage](https://github.com/pirahansiah/SemanticImage) — Image/Video Filters
 
@@ -14097,11 +14164,11 @@ Computer Vision Research Engineer & Technical Lead | Berlin, Germany
 
 ## About Me
 
-I am an accomplished Research Engineer with 12+ years of experience, including a PhD in Computer Science. My career has been dedicated to Computer Vision, Machine Learning, and ML Operations, with a proven track record of transforming complex algorithms into production-ready applications.
+I am an accomplished Research Engineer with 10+ years of experience, including a PhD in Computer Science. My career has been dedicated to Computer Vision, Machine Learning, and ML Operations, with a proven track record of transforming complex algorithms into production-ready applications.
 
 ## Experience
 
-Within those 12+ years in the field:
+Within those 10+ years in the field:
 
 - **Computer Vision, C++ and R&D** — the core of the whole period
 - **Machine Learning, Deep Learning, Python** — alongside it from the start
@@ -16240,6 +16307,109 @@ In your case, the code seems to be using kernels from the `GraphTsetlinMachine.k
 - Kernels are executed by calling the compiled kernel function with specific grid and block configurations.
 
 In your specific example, `GraphTsetlinMachine.kernels` likely contains CUDA kernel code for running Tsetlin Machine operations on the GPU, and PyCUDA is handling the compilation and execution of this code.
+
+---
+
+## Knowledge Library
+URL: https://pirahansiah.com/farshid/content/learn/
+Markdown source: https://pirahansiah.com/farshid/content/learn.md
+Cite as: Pirahansiah, F. "Knowledge Library". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/learn/
+
+# Knowledge Library
+
+<div class="hub-lead hub-lead-learn"><strong>Read it. Distill it. Post it.</strong> This is the working library behind the technical posts — LLM guides, courses, conferences, books, presentations and field notes. Every card links to full source material you can turn into a tutorial or a LinkedIn thread.</div>
+
+<div class="hub-stats"><span><b>18</b> courses</span><span><b>7</b> books &amp; chapters</span><span><b>13</b> talks &amp; decks</span><span><b>45+</b> notes &amp; guides</span></div>
+
+## LLMs, agents & local inference
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/note-llm-concepts.md"><span class="hub-card-kicker">LLM</span><strong>Advanced LLM concepts</strong><span>Core ideas, context, orchestration and the vocabulary for a clean explainer.</span></a>
+
+<a class="hub-card" href="/farshid/content/note-llm-agents.md"><span class="hub-card-kicker">Agents</span><strong>Orchestrating AI agents</strong><span>Mind map of agent patterns — a ready structure for a carousel post.</span></a>
+
+<a class="hub-card" href="/farshid/content/local-llm-hermes-low-ram.md"><span class="hub-card-kicker">Local LLM</span><strong>A local LLM under 8 GB RAM</strong><span>Real rig, real limits, no GPU — the complete setup story.</span></a>
+
+<a class="hub-card" href="/farshid/content/TernaryBonsai2.md"><span class="hub-card-kicker">Quantization</span><strong>2-bit model on an 8 GB laptop GPU</strong><span>Small weights, big context: what worked and what the numbers actually mean.</span></a>
+
+<a class="hub-card" href="/farshid/content/qwen-image-21-local.md"><span class="hub-card-kicker">Local image</span><strong>Qwen-Image-2.1 on 8 GB</strong><span>Install, configure and the one node that broke the run.</span></a>
+
+<a class="hub-card" href="/farshid/content/prompts.md"><span class="hub-card-kicker">Prompts</span><strong>Prompt templates &amp; knowledge graphs</strong><span>Reusable prompts with worked outputs.</span></a>
+
+</div>
+
+## Courses & certifications
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/atlas.md#courses"><span class="hub-card-kicker">Index</span><strong>All 18 courses</strong><span>Modern C++, OpenVINO, MLOps, RISC-V, ROS, Kubernetes, Tesla AI and more.</span></a>
+
+<a class="hub-card" href="/farshid/content/course-openvino.md"><span class="hub-card-kicker">Edge inference</span><strong>OpenVINO deep learning</strong><span>Deployment notes worth turning into a short how-to.</span></a>
+
+<a class="hub-card" href="/farshid/content/course-modern-cpp.md"><span class="hub-card-kicker">C++</span><strong>Modern C++ for image processing</strong><span>Language details that matter in a real vision loop.</span></a>
+
+<a class="hub-card" href="/farshid/content/course-mlops.md"><span class="hub-card-kicker">MLOps</span><strong>Machine learning in production</strong><span>From experiment to a system somebody else can run.</span></a>
+
+</div>
+
+## Conferences, talks & presentations
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/atlas.md#talks-presentations-keynotes"><span class="hub-card-kicker">Index</span><strong>All talks &amp; slide decks</strong><span>Presentations built as Reveal.js decks — open one and pull the narrative.</span></a>
+
+<a class="hub-card" href="/farshid/content/keynotes-llm-cv.md"><span class="hub-card-kicker">Keynote</span><strong>LLMs meet computer vision</strong><span>Where language models and vision systems overlap in practice.</span></a>
+
+<a class="hub-card" href="/farshid/content/presentation-llm-optimization.md"><span class="hub-card-kicker">Deck</span><strong>LLM optimization: local &amp; fast</strong><span>The optimization story as slides, ready to re-cut into a thread.</span></a>
+
+<a class="hub-card" href="/farshid/content/course-edge-ai-summit.md"><span class="hub-card-kicker">Event</span><strong>Edge AI Summit notes</strong><span>What was announced, what mattered for deployment.</span></a>
+
+<a class="hub-card" href="/farshid/content/conference-paper.md"><span class="hub-card-kicker">Conference</span><strong>Conference papers</strong><span>The research end of the programme, with links to each paper page.</span></a>
+
+</div>
+
+## Books & book chapters
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/atlas.md#book-chapters"><span class="hub-card-kicker">Index</span><strong>All book chapters</strong><span>Seven chapters and book summaries in one list.</span></a>
+
+<a class="hub-card" href="/farshid/content/books-cv-meets-llm.md"><span class="hub-card-kicker">Book</span><strong>Computer Vision Meets LLM</strong><span>The intersection of the two fields, as a chapter-length explainer.</span></a>
+
+<a class="hub-card" href="/farshid/content/books-camera-calibration.md"><span class="hub-card-kicker">Chapter</span><strong>Camera calibration &amp; stabilization</strong><span>Springer chapter material on robot localization.</span></a>
+
+<a class="hub-card" href="/farshid/content/books-opencv5-ch1.md"><span class="hub-card-kicker">Series</span><strong>OpenCV 5, chapter by chapter</strong><span>Image basics, feature detection and advanced topics — a mini-course.</span></a>
+
+</div>
+
+## Notes & guides
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/atlas.md#notes-guides"><span class="hub-card-kicker">Index</span><strong>All notes &amp; guides</strong><span>The full list, including setup guides and quick references.</span></a>
+
+<a class="hub-card" href="/farshid/content/optimization-index.md"><span class="hub-card-kicker">Engineering</span><strong>CV, DL &amp; ML optimization</strong><span>The master guide — quantization, acceleration, deployment.</span></a>
+
+<a class="hub-card" href="/farshid/content/note-multi-camera.md"><span class="hub-card-kicker">Vision</span><strong>Real-time multi-camera systems</strong><span>Capture, sync and the failure modes of multi-camera rigs.</span></a>
+
+<a class="hub-card" href="/farshid/content/note-apple-ml.md"><span class="hub-card-kicker">Apple Silicon</span><strong>MLX, CoreML and Metal</strong><span>On-device adaptation notes for Mac workflows.</span></a>
+
+<a class="hub-card" href="/farshid/content/note-prompt-templates.md"><span class="hub-card-kicker">Writing</span><strong>Prompt templates</span><span>Repeatable prompts for technical writing and research.</span></a>
+
+<a class="hub-card" href="/farshid/content/note-seo-for-llms.md"><span class="hub-card-kicker">Discovery</span><strong>SEO for LLM-powered search</strong><span>How technical content gets found and cited.</span></a>
+
+</div>
+
+## Turn a page into a LinkedIn post
+
+1. Pick one card above and use its page as the single source — do not invent results.
+2. Lead with the mechanism or the failure, then one concrete number or setting from the page.
+3. Link back to the source page so the post has a canonical home.
+
+Review the [top LinkedIn posts from 2024](/farshid/content/note-linkedin-2024.md), the [AI / LLM blog notes](/farshid/content/note-llm-blog.md) and the [coaching roadmap](/farshid/content/note-coaching-roadmap.md) for tone and format.
+
+**Looking for the person and the CV instead?** Go to [About Me](/farshid/content/about.md).
 
 ---
 
@@ -18674,7 +18844,7 @@ Complete navigation index with summaries of all site pages
 - **[Startup Guide](/notes/docs/startup/)** — Edge AI business plans, fundraising in Germany, pitch decks
 - **[SEO for LLMs](/notes/docs/seo/)** — Structured data, AI-friendly content optimization
 - **[Top LinkedIn Posts](/notes/docs/linkedin/)** — Top posts: camera calibration, C++, robotics
-- **[12+ Years of Bug Fixing](/notes/pubs/10-years/)** — Lessons from 12+ years of fixing bugs in CV systems
+- **[10+ Years of Bug Fixing](/notes/pubs/10-years/)** — Lessons from 10+ years of fixing bugs in CV systems
 - **[Solutions](/notes/docs/solutions/)** — Industry solutions and business
 - **[Connect](/notes/docs/solutions/#connect)** — Get in touch
 
@@ -24642,7 +24812,7 @@ microcontrollers and for the new wave of small AI accelerators. For edge AI the 
 question is not "is RISC-V better than ARM" — it is *which* RISC-V core is on the board in
 front of you, what it can do at inference time, and which toolchain will actually flash it.
 
-**12+ years** of embedded computer vision work, and the smallest end of that work is where
+**10+ years** of embedded computer vision work, and the smallest end of that work is where
 RISC-V shows up: the [ESP32-C3 on my desk](/farshid/content/esp32-c3-oled.md) is a
 single-core RISC-V SoC.
 
@@ -24777,14 +24947,14 @@ Workshop on Tesla's autonomous driving technology and AI systems.
 
 # Mentoring & Coaching
 
-## 12+ Years of CV Debugging Lessons
+## 10+ Years of CV Debugging Lessons
 URL: https://pirahansiah.com/farshid/content/10-years/
 Markdown source: https://pirahansiah.com/farshid/content/10-years.md
-Cite as: Pirahansiah, F. "12+ Years of CV Debugging Lessons". pirahansiah.com, updated 2026-10-25. https://pirahansiah.com/farshid/content/10-years/
+Cite as: Pirahansiah, F. "10+ Years of CV Debugging Lessons". pirahansiah.com, updated 2026-10-25. https://pirahansiah.com/farshid/content/10-years/
 
-# 12+ Years of CV Debugging Lessons
+# 10+ Years of CV Debugging Lessons
 
-> **12+ Years of CV Debugging Lessons** — Lessons from 12+ years of building and debugging computer vision systems in production.
+> **10+ Years of CV Debugging Lessons** — Lessons from 10+ years of building and debugging computer vision systems in production.
 
 
 
@@ -24827,11 +24997,11 @@ cv2.setNumThreads(num_cpus)
 
 
 
-As an AI and computer vision expert with 12+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
+As an AI and computer vision expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
 
 
 
-lessons learned fixing bugs and reviewing code over my 12+ years of experience
+lessons learned fixing bugs and reviewing code over my 10+ years of experience
 
 you need lessons learned after each project so what do you learn during projects.
 
@@ -25061,7 +25231,7 @@ Cite as: Pirahansiah, F. "Edge AI & Computer Vision Beratung in Deutschland". pi
 
 Ich bin **Dr. Farshid Pirahansiah** — freiberuflicher Berater für **Embedded Edge AI**
 und **Computer Vision**, ansässig in **Berlin, Deutschland**, für Engineering-Teams in
-Deutschland. **12+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
+Deutschland. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 Zusammengearbeitet wird remote im ganzen Bundesgebiet, vor Ort für Kick-offs,
 Integrationswochen und Labortests.
 
@@ -25190,7 +25360,7 @@ Cite as: Pirahansiah, F. "Embedded Edge AI & Computer Vision Consultant in Germa
 I am **Dr. Farshid Pirahansiah**: an independent consultant for embedded edge AI and
 computer vision, based in **Berlin, Germany** and working with engineering teams in Germany
 and across Europe — remotely the whole working week, and on site for the milestones that
-need a whiteboard. **12+ years**, **21 publications**, **3 patents**, and a working rule:
+need a whiteboard. **10+ years**, **21 publications**, **3 patents**, and a working rule:
 the model only counts once it runs on the device in front of the customer.
 
 The teams I work with are not looking for a general machine-learning lecture. They
@@ -25338,7 +25508,7 @@ Rechtliche Angaben für pirahansiah.com.
 
 **Dr. Farshid Pirahansiah**, Berlin, Deutschland
 Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Computer Vision
-und Embedded Edge AI. **12+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
+und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
 - **Anschrift** — **Berlin, Deutschland**. Die vollständige Postanschrift wird auf
   Anfrage per E-Mail mitgeteilt: [info@pirahansiah.com](mailto:info@pirahansiah.com)
@@ -25601,7 +25771,7 @@ Cite as: Pirahansiah, F. "Mentoring, Consulting & Coaching". pirahansiah.com, up
 
 I mentor engineers and consult for teams building computer vision and edge AI systems that have to survive production — from camera calibration and image processing to CUDA kernels, model optimization and on-device LLMs.
 
-**12+ years** in the field · **21 publications** · **3 patents**.
+**10+ years** in the field · **21 publications** · **3 patents**.
 
 ## What I do
 
@@ -25614,7 +25784,7 @@ I mentor engineers and consult for teams building computer vision and edge AI sy
 
 ## The resources
 
-- **[12+ Years of CV Debugging Lessons](/farshid/content/10-years.md)** — lessons from 12+ years of building and debugging computer vision systems in production.
+- **[10+ Years of CV Debugging Lessons](/farshid/content/10-years.md)** — lessons from 10+ years of building and debugging computer vision systems in production.
 - **[Tips and tricks to run a local model for Hermes Agent on your laptop](/farshid/content/localAI.md)** — budgeting a 32k context between instructions, references and the answer, and a yes/no filter that picks the chunks before the main model sees them.
 - **[CV Coaching & Teaching Roadmap](/farshid/content/note-coaching-roadmap.md)** — the curriculum I teach, from image formation to multi-camera systems.
 - **[OpenCV 5 Cheat Sheet (PDF)](/farshid/downloads/opencv5-cheatsheet.pdf)** — the functions that come up in every session, on one page.

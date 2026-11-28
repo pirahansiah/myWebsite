@@ -233,7 +233,7 @@ def write_llms(pages):
         '# Farshid Pirahansiah',
         '',
         '> Dr. Farshid Pirahansiah — computer-vision and edge-AI mentor, consultant, and engineer. 21 publications, '
-        '3 patents, 12+ years turning research into practical systems for edge and cloud.',
+        '3 patents, 10+ years turning research into practical systems for edge and cloud.',
         '',
         'Every page below links to its canonical HTML page: the full text, readable without JavaScript, '
         'with a stable URL and structured data. The markdown source of a content page is the same URL plus '
