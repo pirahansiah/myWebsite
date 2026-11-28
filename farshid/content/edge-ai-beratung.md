@@ -1,28 +1,20 @@
 ---
 layout: farshid_default
-title: "Edge AI & Computer Vision Beratung in Deutschland"
+title: "Computer Vision & Edge AI in Deutschland — Offen für Stellen"
 permalink: /notes/edge-ai-beratung/
-description: "Dr. Farshid Pirahansiah — freiberuflicher Berater für Embedded Edge AI und Computer Vision in Deutschland. Optimierung von C++, CUDA, TensorRT, OpenVINO und NVIDIA Jetson für produktive Vision-Systeme. 10+ Jahre, 21 Publikationen, 3 Patente."
+description: "Dr. Farshid Pirahansiah sucht eine Stelle als Computer-Vision- / Edge-AI-Entwickler in Deutschland. 10+ Jahre, C++, CUDA, TensorRT, OpenVINO, NVIDIA Jetson. Sofort verfügbar."
 tags: [edge-ai-beratung, computer-vision-beratung, deutschland, embedded-ai, nvidia-jetson, tensorrt, cuda, openvino, quantisierung, industrielle-bildverarbeitung, cpp]
 lang: de
 translation: edge-ai-consulting-germany
 ---
 
-# Edge AI & Computer Vision Beratung in Deutschland
+# Computer Vision & Edge AI in Deutschland — offen für Stellen
 
-Ich bin **Dr. Farshid Pirahansiah** — freiberuflicher Berater für **Embedded Edge AI**
-und **Computer Vision**, ansässig in **Berlin, Deutschland**, für Engineering-Teams in
-Deutschland. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
-Zusammengearbeitet wird remote im ganzen Bundesgebiet, vor Ort für Kick-offs,
-Integrationswochen und Labortests.
+Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Berlin, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Berlin und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 
-Der Kern der Arbeit ist selten ein neues Modell. Meistens gibt es schon ein Modell, eine
-Platine, einen Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware
-nicht reproduzierbar läuft. Genau dort setze ich an: Messen auf dem Gerät, Optimieren bis
-es die Rate hält, und zwar nachvollziehbar dokumentiert.
-*English version:* [Embedded Edge AI & Computer Vision Consultant in Germany](/farshid/content/edge-ai-consulting-germany.md).
+Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, eine Platine, ein Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware nicht reproduzierbar läuft. *English version:* [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).
 
-## Leistungen
+## Was ich in ein Team bringe
 
 - **Produktionsreife Vision-Pipelines** — Kameraerfassung, Kalibrierung, Vor- und
   Nachverarbeitung und Inferenz so verdrahtet, dass die Bildrate auch unter Last hält.
@@ -87,44 +79,39 @@ ausführen — vom 1-Bit-4B-Sprachmodell auf einem alten Laptop bis zur
 [ESP32-C3-Board-Arbeit](/farshid/content/esp32-c3-oled.md), bei der das gesamte Budget ein
 paar hundert Kilobyte beträgt.
 
-## Wie eine Zusammenarbeit abläuft
+## Wie ich arbeite
 
-1. **Gespräch über den tatsächlichen Engpass** — Modell, Hardware, Termin und die
-   Genauigkeit, die nicht verhandelbar ist.
-2. **Kurzes technisches Audit** — Profiling auf Ihrer Zielhardware, danach ein schriftliches
-   Ergebnis: was langsam ist, was machbar ist, was nicht passt und wo das Risiko liegt.
-3. **Umsetzung gemeinsam** — ich arbeite in Ihrem Repository und Review-Prozess, in C++,
-   Python und CUDA, in Ihrer Toolchain und CI.
-4. **Übergabe** — Pipelines, Profiling-Skript und Begründung, so dokumentiert, dass die
+1. **Den eigentlichen Engpass verstehen** — Modell, Hardware, Termin und die Genauigkeit,
+   die nicht verhandelbar ist. Keine Folien, kein Hand-waving.
+2. **Auf dem Zielgerät messen** — Profiling und eine schriftliche Einschätzung: was
+   langsam ist, was machbar ist, was nicht passt, wo das Risiko liegt.
+3. **Umsetzen und reviewen** — C++, Python und CUDA in der vorhandenen Toolchain und CI,
+   mit einer Referenz, die das Team weiterführen kann.
+4. **Übergabe dokumentieren** — Pipelines, Profiling-Skripte und Begründung, damit die
    nächste Entwicklerin oder der nächste Entwickler es reproduzieren kann.
 
-## Vor Ort und remote
+## Standort & Verfügbarkeit
 
-- **Ansässig in Berlin, Deutschland** — remote bundesweit, gleiche Zeitzone, auf Deutsch
-  oder Englisch.
-- **Vor Ort** für Kick-offs, Integrationswochen und Labortests in **Berlin** und überall
-  in Deutschland, wo man mit Bahn oder kurzem Flug hinkommt.
-- Vollständig remote ist überall dort möglich, wo die Zeitzone passt.
+- **Ansässig in Berlin, Deutschland** — offen für Stellen in Berlin und bundesweit.
+- **Sofort verfügbar**, vor Ort, hybrid oder remote.
 
 ## Nachweise
 
 - **21 Publikationen** — Fachartikel, Konferenzbeiträge und Buchkapitel:
   [Liste](/farshid/content/atlas.md#publications).
 - **3 Patente** — Erkennung bewegter Fahrzeuge, Gesichtsanalyse für Werbung,
-  GAN-basierte Gesichtsaugmentation:
-  [Patentseiten](/farshid/content/atlas.md#publications).
+  GAN-basierte Gesichtsaugmentation: [Patentseiten](/farshid/content/atlas.md#publications).
 - **Google Scholar** — [Zitationsprofil](https://scholar.google.com/citations?user=GvCEy4QAAAAJ&hl=en),
   h-Index 8, 142 Zitierungen.
+- **Vollständiger CV** — [Rollen, Ausbildung und Projekte](/farshid/content/computer-vision.md).
 - **Rechtliches** — [Impressum](/farshid/content/impressum.md) und
   [Datenschutzerklärung](/farshid/content/privacy.md).
 
 ## Kontakt
 
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Hardware, Modell
-  und der Zielgröße, die erreicht werden muss.
-- **Termin** — [calendly.com/pirahansiah/farshid](https://calendly.com/pirahansiah/farshid).
+- **Stellensuche** — [offen für Stellen in Deutschland](/farshid/content/job-germany.md).
+- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Rolle, Team und Problem.
 - **Alles Weitere** — [Atlas](/farshid/content/atlas.md) oder
   [alle Seiten](/farshid/content/wiki.md).
 
-*English version of this page:
-[Embedded Edge AI & Computer Vision Consultant in Germany](/farshid/content/edge-ai-consulting-germany.md).*
+*English version: [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).*

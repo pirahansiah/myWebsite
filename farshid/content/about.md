@@ -57,8 +57,8 @@ Reported research output: 21 items — 3 patents, 2 book chapters, 6 journal art
 
 </div>
 
-## Work with me
+## Looking for a role in Germany
 
-Consulting, mentoring and coaching in computer vision, edge AI and on-device LLMs — in Germany and remotely. See [mentoring, consulting & coaching](/farshid/content/post.md), the [Germany consulting page](/farshid/content/edge-ai-consulting-germany.md) or [contact](/farshid/content/contact.md).
+I am currently looking for my next computer vision / edge AI engineering role — Berlin and anywhere in Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
 
 **Looking for tutorials and course material instead?** Go to the [Knowledge Library](/farshid/content/learn.md) — LLMs, courses, conferences, books and notes, organized as source material for posts and tutorials.

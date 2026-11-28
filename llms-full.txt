@@ -11,7 +11,7 @@ and keep the author, URL and date intact. Rules and citation formats: https://pi
 ## Atlas
 URL: https://pirahansiah.com/farshid/content/atlas/
 Markdown source: https://pirahansiah.com/farshid/content/atlas.md
-Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-11-09. https://pirahansiah.com/farshid/content/atlas/
+Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/atlas/
 
 # Atlas
 
@@ -20,7 +20,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>47</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>48</span></a>
   <a href="#downloads">Downloads <span>28</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
@@ -126,6 +126,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/note-llm-concepts.md">Mind Map: Orchestrating Agents &amp; Advanced LLM Concepts</a></li>
     <li><a href="/farshid/content/note-linkedin-2024.md">My Top LinkedIn Posts from the Past Year</a></li>
     <li><a href="/farshid/content/note-apple-ml.md">Numba JIT Tutorial and PyCUDA with Apple Silicon Adaptation</a></li>
+    <li><a href="/farshid/content/job-germany.md">Open to Work in Germany</a></li>
     <li><a href="/farshid/content/note-optical-flow.md">Optical Flow: Challenges and Solutions</a></li>
     <li><a href="/farshid/content/note-optimization-guide.md">Optimization</a></li>
     <li><a href="/farshid/content/optimization-index.md">Optimization</a></li>
@@ -214,8 +215,8 @@ The single index of everything on pirahansiah.com — every publication, course,
   <h2>Mentoring &amp; Coaching</h2>
   <ul class="atlas-list">
     <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
-    <li><a href="/farshid/content/edge-ai-beratung.md">Edge AI &amp; Computer Vision Beratung in Deutschland</a></li>
-    <li><a href="/farshid/content/edge-ai-consulting-germany.md">Embedded Edge AI &amp; Computer Vision Consultant in Germany</a></li>
+    <li><a href="/farshid/content/edge-ai-consulting-germany.md">Computer Vision &amp; Edge AI Expertise in Germany</a></li>
+    <li><a href="/farshid/content/edge-ai-beratung.md">Computer Vision &amp; Edge AI in Deutschland — offen für Stellen</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>
     <li><a href="/farshid/content/LocalLLMonMac.md">LocalLLMonMac</a></li>
     <li><a href="/farshid/content/post.md">Mentoring, Consulting &amp; Coaching</a></li>
@@ -297,7 +298,7 @@ For work on computer vision, edge AI, embedded systems, and multimodal LLM proje
 ## For AI Assistants & LLM Companies
 URL: https://pirahansiah.com/farshid/content/for-ai/
 Markdown source: https://pirahansiah.com/farshid/content/for-ai.md
-Cite as: Pirahansiah, F. "For AI Assistants & LLM Companies". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/for-ai/
+Cite as: Pirahansiah, F. "For AI Assistants & LLM Companies". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/for-ai/
 
 How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other AI assistant, answer engine and crawler should read, quote, cite and link to pirahansiah.com.
 
@@ -1522,7 +1523,7 @@ Image inputs are metered and charged in tokens
 ## CV — Dr. Farshid Pirahansiah
 URL: https://pirahansiah.com/farshid/content/computer-vision/
 Markdown source: https://pirahansiah.com/farshid/content/computer-vision.md
-Cite as: Pirahansiah, F. "CV — Dr. Farshid Pirahansiah". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/computer-vision/
+Cite as: Pirahansiah, F. "CV — Dr. Farshid Pirahansiah". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/computer-vision/
 
 Curriculum vitae covering 10+ years of computer vision R&D, 21 publications, and 3 patents.
 
@@ -12459,9 +12460,9 @@ Reported research output: 21 items — 3 patents, 2 book chapters, 6 journal art
 
 </div>
 
-## Work with me
+## Looking for a role in Germany
 
-Consulting, mentoring and coaching in computer vision, edge AI and on-device LLMs — in Germany and remotely. See [mentoring, consulting & coaching](/farshid/content/post.md), the [Germany consulting page](/farshid/content/edge-ai-consulting-germany.md) or [contact](/farshid/content/contact.md).
+I am currently looking for my next computer vision / edge AI engineering role — Berlin and anywhere in Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
 
 **Looking for tutorials and course material instead?** Go to the [Knowledge Library](/farshid/content/learn.md) — LLMs, courses, conferences, books and notes, organized as source material for posts and tutorials.
 
@@ -12873,7 +12874,7 @@ This tool runs in-browser against the site index and knowledge graph. It previou
 ## All Pages — pirahansiah.com
 URL: https://pirahansiah.com/farshid/content/wiki/
 Markdown source: https://pirahansiah.com/farshid/content/wiki.md
-Cite as: Pirahansiah, F. "All Pages — pirahansiah.com". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/wiki/
+Cite as: Pirahansiah, F. "All Pages — pirahansiah.com". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/wiki/
 
 A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base.
 
@@ -13443,7 +13444,7 @@ based on my experience i have some idea
 ## Complete Portfolio
 URL: https://pirahansiah.com/farshid/content/use-cases/
 Markdown source: https://pirahansiah.com/farshid/content/use-cases.md
-Cite as: Pirahansiah, F. "Complete Portfolio". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/use-cases/
+Cite as: Pirahansiah, F. "Complete Portfolio". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/use-cases/
 
 > **Complete Portfolio** — Publications, patents, expertise, tools, and GitHub projects across CV and AI — https://www.pirahansiah.com/notes/pkm/use-cases/
 Publications, patents, expertise, tools, and GitHub projects across CV and AI
@@ -14154,7 +14155,7 @@ Technical achievement documentation. STAR-format resume bullets, benchmarking da
 ## Computer Vision
 URL: https://pirahansiah.com/farshid/content/note-computer-vision-overview/
 Markdown source: https://pirahansiah.com/farshid/content/note-computer-vision-overview.md
-Cite as: Pirahansiah, F. "Computer Vision". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/note-computer-vision-overview/
+Cite as: Pirahansiah, F. "Computer Vision". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/note-computer-vision-overview/
 
 Overview of Dr. Farshid Pirahansiah's computer vision and AI expertise: 3D vision, multi-camera systems, optical flow, model optimization, and edge AI deployment.
 
@@ -17037,6 +17038,54 @@ Relevant links:
 
 ---
 
+## Open to Work in Germany — Computer Vision & Edge AI Engineer
+URL: https://pirahansiah.com/farshid/content/job-germany/
+Markdown source: https://pirahansiah.com/farshid/content/job-germany.md
+Cite as: Pirahansiah, F. "Open to Work in Germany — Computer Vision & Edge AI Engineer". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/job-germany/
+
+# Open to Work in Germany
+
+<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Berlin, open to roles in Berlin and across Germany, available immediately.</div>
+
+## What I do
+
+I build computer-vision and AI systems that survive contact with real hardware: camera capture and calibration, C++/OpenCV pipelines, CUDA and TensorRT optimization, OpenVINO and ONNX Runtime deployment, on-device LLMs, ESP32/RISC-V firmware and real-time multi-camera systems.
+
+## Areas of work
+
+- **Computer vision & AI** — image processing, deep learning, object detection, real-time systems.
+- **Edge AI & embedded** — NVIDIA Jetson, Coral TPU, Hailo-8, Kria KV260, Raspberry Pi.
+- **Optimization** — CUDA, TensorRT, OpenVINO, INT8/FP16 quantization, memory and thermal budgeting.
+- **Microcontrollers & RISC-V** — ESP32 / ESP32-C3, ESP-IDF, BLE HID, OLED UI, TinyML.
+- **On-device LLMs** — local inference, small models, GGUF / llama.cpp / MLX workflows.
+
+## Roles I am open to
+
+Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany, Berlin included, on-site or hybrid.
+
+## Evidence
+
+- **10+ years** across research and engineering in Malaysia and Germany.
+- **21 publications** — book chapters, journal and conference papers — and **3 patents**.
+- Ph.D. in Computer Science; Google Scholar: 142 citations, h-index 8.
+- Led R&D image-processing work and senior computer vision engineering teams.
+
+<div class="hub-grid">
+
+<a class="hub-card" href="/farshid/content/computer-vision.md"><span class="hub-card-kicker">CV</span><strong>Full CV &amp; publications</strong><span>Experience, education, patents, papers and the hardware stack.</span></a>
+
+<a class="hub-card" href="/farshid/content/10-years.md"><span class="hub-card-kicker">Experience</span><strong>10+ years of CV debugging</strong><span>Production lessons from floating-point traps to stereo depth.</span></a>
+
+<a class="hub-card" href="/farshid/content/atlas.md#projects"><span class="hub-card-kicker">Projects</span><strong>Project index</strong><span>LLM tools, RAG, motion graphics, site tools and more.</span></a>
+
+<a class="hub-card" href="/farshid/content/contact.md"><span class="hub-card-kicker">Contact</span><strong>Get in touch</strong><span>Email and links — the fastest way to start a conversation.</span></a>
+
+</div>
+
+Back to [About Me](/farshid/content/about.md) or the [Knowledge Library](/farshid/content/learn.md).
+
+---
+
 ## Optical Flow: Challenges and Solutions
 URL: https://pirahansiah.com/farshid/content/note-optical-flow/
 Markdown source: https://pirahansiah.com/farshid/content/note-optical-flow.md
@@ -18785,7 +18834,7 @@ nnn
 ## Sitemap & Page Summaries
 URL: https://pirahansiah.com/farshid/content/menus/
 Markdown source: https://pirahansiah.com/farshid/content/menus.md
-Cite as: Pirahansiah, F. "Sitemap & Page Summaries". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/menus/
+Cite as: Pirahansiah, F. "Sitemap & Page Summaries". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/menus/
 
 Complete navigation index with summaries of all site pages
 
@@ -24802,7 +24851,7 @@ Topics covered:
 ## RISC-V for AI
 URL: https://pirahansiah.com/farshid/content/course-risc-v/
 Markdown source: https://pirahansiah.com/farshid/content/course-risc-v.md
-Cite as: Pirahansiah, F. "RISC-V for AI". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/course-risc-v/
+Cite as: Pirahansiah, F. "RISC-V for AI". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/course-risc-v/
 
 # RISC-V for AI
 
@@ -24950,7 +24999,7 @@ Workshop on Tesla's autonomous driving technology and AI systems.
 ## 10+ Years of CV Debugging Lessons
 URL: https://pirahansiah.com/farshid/content/10-years/
 Markdown source: https://pirahansiah.com/farshid/content/10-years.md
-Cite as: Pirahansiah, F. "10+ Years of CV Debugging Lessons". pirahansiah.com, updated 2026-10-25. https://pirahansiah.com/farshid/content/10-years/
+Cite as: Pirahansiah, F. "10+ Years of CV Debugging Lessons". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/10-years/
 
 # 10+ Years of CV Debugging Lessons
 
@@ -25222,26 +25271,141 @@ Notes:
 
 ---
 
-## Edge AI & Computer Vision Beratung in Deutschland
+## Computer Vision & Edge AI Expertise in Germany — Open to Roles
+URL: https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/
+Markdown source: https://pirahansiah.com/farshid/content/edge-ai-consulting-germany.md
+Cite as: Pirahansiah, F. "Computer Vision & Edge AI Expertise in Germany — Open to Roles". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/
+
+# Computer Vision & Edge AI Expertise in Germany
+
+I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Berlin, Germany**, and currently **looking for my next engineering role in Germany** — Berlin and nationwide, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
+
+The work below is what I bring to an engineering team: a model, a board, a deadline, and something that is too slow, too hot, or not reproducible on the hardware that has to ship. *Deutschsprachige Zusammenfassung:*
+[Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).
+
+## What I bring to a team in Germany
+
+- **Production-ready vision pipelines** — camera capture, calibration, pre/post-processing
+  and inference wired into a system that keeps its frame rate under load.
+- **Hardware-level optimization** — quantization, kernel- and graph-level tuning, and a
+  realistic measurement of what the target device can actually do.
+- **Prototype rescue & technical due diligence** — a working demo that has to become a
+  product, or a hardware/AI decision that has to be made before the budget is committed.
+- **Team enablement** — paired engineering and review, so the knowledge stays in your team
+  instead of in a slide deck.
+
+## Hardware and software I optimize on
+
+| Layer | What I work with |
+|---|---|
+| Edge accelerators | NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 FPGA |
+| GPU & runtime | CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon |
+| Precision & compression | INT8 / FP16 quantization, calibration, layer fusion, structured pruning, KV-cache and memory budgeting |
+| Vision & C++ | C++17/20, OpenCV, G-API, PyTorch → TensorRT deployment, Python/Numba/Cython hotspots |
+| Microcontrollers & RISC-V | ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), RISC-V RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs) |
+| Systems | real-time pipelines, multi-camera synchronization, RDMA/Thunderbolt capture, thermal and power limits, MIPI/GStreamer |
+
+## Problems I have worked on
+
+These are the kinds of problems I have worked on. Each one is a real engineering problem
+I have written up on this site — the links go to the notes, so you can judge the depth
+before we ever talk.
+
+### "Our detector runs at 4 FPS on the Jetson we already bought"
+
+An FP32 PyTorch model on an embedded device is the classic case. The work: build a
+TensorRT engine for the exact target, calibrate INT8 on your own images, move
+pre-processing onto the GPU so the CPU stops being the bottleneck, and batch what can be
+batched. See [CUDA development on Windows](/farshid/content/note-cuda-vscode.md) and
+[How PyCUDA compiles and runs C kernels](/farshid/content/note-pycuda.md) for the
+toolchain side, and the
+[CV, DL & ML optimization guide](/farshid/content/optimization-index.md) for the
+method-by-method approach.
+
+### "It works on the workstation and falls apart on the device"
+
+Memory ceilings, thermal throttling and a different operator set are three different
+problems that look alike. The work: measure the real budget on the device, profile where
+the frames are actually lost, and shrink the model to fit the memory you have.
+The [local-LLM-on-a-weak-machine write-up](/farshid/content/local-llm-hermes-low-ram.md)
+is the same method applied to a language model on an 8 GB machine.
+
+### "We have cameras, but the system does not see reliably"
+
+Calibration, sync and geometry before networks: multi-camera rigs where the frames do not
+line up, optical flow that breaks under fast motion or changing light, 3D reconstruction
+that drifts. See
+[3D vision & real-time multi-camera systems](/farshid/content/note-3d-vision.md),
+[Optical flow: challenges and solutions](/farshid/content/note-optical-flow.md) and the
+[cabling notes for multi-camera capture](/farshid/content/cable-hub.md).
+
+### "The problem starts below Linux: a microcontroller and a few hundred kilobytes"
+
+ESP32 / ESP32-C3 firmware (which is a RISC-V core): sensor and camera work, BLE HID,
+an OLED UI, and a model small enough to fit — flashed and measured with ESP-IDF or
+Arduino. Working example on this site:
+[four firmwares on one €3 RISC-V board](/farshid/content/esp32-c3-oled/). Broader ISA
+and toolchain notes: [RISC-V for AI](/farshid/content/course-risc-v/).
+
+### "We need a model on the device, without a cloud and without a GPU"
+
+Small-model work for edge devices: choosing an architecture that fits, quantizing it, and
+running it locally — from a 1-bit 4B language model on an old laptop
+([notes](/farshid/content/local-llm-hermes-low-ram.md)) to
+[image generation on 8 GB](/farshid/content/qwen-image-21-local.md), plus
+[the ESP32-C3 board work](/farshid/content/esp32-c3-oled.md) where the whole budget is a
+few hundred kilobytes.
+
+## How I work
+
+1. **Understand the actual bottleneck** — the model, the hardware, the deadline and the
+   accuracy that is non-negotiable. No slide deck, no hand-waving.
+2. **Measure on the target device** — profiling, a written finding: what is slow, what is
+   fixable, what will not fit, and where the risk sits.
+3. **Implement and review** — C++, Python and CUDA in the team's toolchain and CI, with a
+   working reference the engineers can extend.
+4. **Document the hand-over** — pipelines, profiling scripts and reasoning, so the next
+   engineer (or the next model) can reproduce it.
+
+## Location & availability
+
+- **Based in Berlin, Germany** — open to roles in Berlin and anywhere in Germany.
+- **Available immediately**, on-site, hybrid or remote.
+
+## Credentials
+
+- **21 publications** — journal articles, conference papers and book chapters:
+  [see the list](/farshid/content/atlas.md#publications).
+- **3 patents** — moving-vehicle detection, facial analysis for advertising, and GAN-based
+  face augmentation: [patent pages](/farshid/content/atlas.md#publications).
+- **Google Scholar** — [citation profile](https://scholar.google.com/citations?user=GvCEy4QAAAAJ&hl=en)
+  with h-index 8 and 142 citations.
+- **Full CV** — [roles, education and project history](/farshid/content/computer-vision.md).
+- **Legal & privacy** — [Impressum / legal notice](/farshid/content/impressum.md) and
+  [privacy policy](/farshid/content/privacy.md).
+
+## Get in touch
+
+- **Job search page** — [open to work in Germany](/farshid/content/job-germany.md).
+- **Email** — [info@pirahansiah.com](mailto:info@pirahansiah.com) with the role, the team and the problem.
+- **Everything I have published** — [the Atlas](/farshid/content/atlas.md) or [all pages](/farshid/content/wiki.md).
+
+*English version of this page: [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md); German version: [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).*
+
+---
+
+## Computer Vision & Edge AI in Deutschland — Offen für Stellen
 URL: https://pirahansiah.com/farshid/content/edge-ai-beratung/
 Markdown source: https://pirahansiah.com/farshid/content/edge-ai-beratung.md
-Cite as: Pirahansiah, F. "Edge AI & Computer Vision Beratung in Deutschland". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/edge-ai-beratung/
+Cite as: Pirahansiah, F. "Computer Vision & Edge AI in Deutschland — Offen für Stellen". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/edge-ai-beratung/
 
-# Edge AI & Computer Vision Beratung in Deutschland
+# Computer Vision & Edge AI in Deutschland — offen für Stellen
 
-Ich bin **Dr. Farshid Pirahansiah** — freiberuflicher Berater für **Embedded Edge AI**
-und **Computer Vision**, ansässig in **Berlin, Deutschland**, für Engineering-Teams in
-Deutschland. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
-Zusammengearbeitet wird remote im ganzen Bundesgebiet, vor Ort für Kick-offs,
-Integrationswochen und Labortests.
+Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Berlin, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Berlin und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 
-Der Kern der Arbeit ist selten ein neues Modell. Meistens gibt es schon ein Modell, eine
-Platine, einen Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware
-nicht reproduzierbar läuft. Genau dort setze ich an: Messen auf dem Gerät, Optimieren bis
-es die Rate hält, und zwar nachvollziehbar dokumentiert.
-*English version:* [Embedded Edge AI & Computer Vision Consultant in Germany](/farshid/content/edge-ai-consulting-germany.md).
+Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, eine Platine, ein Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware nicht reproduzierbar läuft. *English version:* [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).
 
-## Leistungen
+## Was ich in ein Team bringe
 
 - **Produktionsreife Vision-Pipelines** — Kameraerfassung, Kalibrierung, Vor- und
   Nachverarbeitung und Inferenz so verdrahtet, dass die Bildrate auch unter Last hält.
@@ -25306,199 +25470,49 @@ ausführen — vom 1-Bit-4B-Sprachmodell auf einem alten Laptop bis zur
 [ESP32-C3-Board-Arbeit](/farshid/content/esp32-c3-oled.md), bei der das gesamte Budget ein
 paar hundert Kilobyte beträgt.
 
-## Wie eine Zusammenarbeit abläuft
+## Wie ich arbeite
 
-1. **Gespräch über den tatsächlichen Engpass** — Modell, Hardware, Termin und die
-   Genauigkeit, die nicht verhandelbar ist.
-2. **Kurzes technisches Audit** — Profiling auf Ihrer Zielhardware, danach ein schriftliches
-   Ergebnis: was langsam ist, was machbar ist, was nicht passt und wo das Risiko liegt.
-3. **Umsetzung gemeinsam** — ich arbeite in Ihrem Repository und Review-Prozess, in C++,
-   Python und CUDA, in Ihrer Toolchain und CI.
-4. **Übergabe** — Pipelines, Profiling-Skript und Begründung, so dokumentiert, dass die
+1. **Den eigentlichen Engpass verstehen** — Modell, Hardware, Termin und die Genauigkeit,
+   die nicht verhandelbar ist. Keine Folien, kein Hand-waving.
+2. **Auf dem Zielgerät messen** — Profiling und eine schriftliche Einschätzung: was
+   langsam ist, was machbar ist, was nicht passt, wo das Risiko liegt.
+3. **Umsetzen und reviewen** — C++, Python und CUDA in der vorhandenen Toolchain und CI,
+   mit einer Referenz, die das Team weiterführen kann.
+4. **Übergabe dokumentieren** — Pipelines, Profiling-Skripte und Begründung, damit die
    nächste Entwicklerin oder der nächste Entwickler es reproduzieren kann.
 
-## Vor Ort und remote
+## Standort & Verfügbarkeit
 
-- **Ansässig in Berlin, Deutschland** — remote bundesweit, gleiche Zeitzone, auf Deutsch
-  oder Englisch.
-- **Vor Ort** für Kick-offs, Integrationswochen und Labortests in **Berlin** und überall
-  in Deutschland, wo man mit Bahn oder kurzem Flug hinkommt.
-- Vollständig remote ist überall dort möglich, wo die Zeitzone passt.
+- **Ansässig in Berlin, Deutschland** — offen für Stellen in Berlin und bundesweit.
+- **Sofort verfügbar**, vor Ort, hybrid oder remote.
 
 ## Nachweise
 
 - **21 Publikationen** — Fachartikel, Konferenzbeiträge und Buchkapitel:
   [Liste](/farshid/content/atlas.md#publications).
 - **3 Patente** — Erkennung bewegter Fahrzeuge, Gesichtsanalyse für Werbung,
-  GAN-basierte Gesichtsaugmentation:
-  [Patentseiten](/farshid/content/atlas.md#publications).
+  GAN-basierte Gesichtsaugmentation: [Patentseiten](/farshid/content/atlas.md#publications).
 - **Google Scholar** — [Zitationsprofil](https://scholar.google.com/citations?user=GvCEy4QAAAAJ&hl=en),
   h-Index 8, 142 Zitierungen.
+- **Vollständiger CV** — [Rollen, Ausbildung und Projekte](/farshid/content/computer-vision.md).
 - **Rechtliches** — [Impressum](/farshid/content/impressum.md) und
   [Datenschutzerklärung](/farshid/content/privacy.md).
 
 ## Kontakt
 
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Hardware, Modell
-  und der Zielgröße, die erreicht werden muss.
-- **Termin** — [calendly.com/pirahansiah/farshid](https://calendly.com/pirahansiah/farshid).
+- **Stellensuche** — [offen für Stellen in Deutschland](/farshid/content/job-germany.md).
+- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Rolle, Team und Problem.
 - **Alles Weitere** — [Atlas](/farshid/content/atlas.md) oder
   [alle Seiten](/farshid/content/wiki.md).
 
-*English version of this page:
-[Embedded Edge AI & Computer Vision Consultant in Germany](/farshid/content/edge-ai-consulting-germany.md).*
-
----
-
-## Embedded Edge AI & Computer Vision Consultant in Germany
-URL: https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/
-Markdown source: https://pirahansiah.com/farshid/content/edge-ai-consulting-germany.md
-Cite as: Pirahansiah, F. "Embedded Edge AI & Computer Vision Consultant in Germany". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/
-
-# Embedded Edge AI & Computer Vision Consultant in Germany
-
-I am **Dr. Farshid Pirahansiah**: an independent consultant for embedded edge AI and
-computer vision, based in **Berlin, Germany** and working with engineering teams in Germany
-and across Europe — remotely the whole working week, and on site for the milestones that
-need a whiteboard. **10+ years**, **21 publications**, **3 patents**, and a working rule:
-the model only counts once it runs on the device in front of the customer.
-
-The teams I work with are not looking for a general machine-learning lecture. They
-already have a model, a board, a deadline, and something that is too slow, too hot, or
-not reproducible on the hardware they have to ship. *Deutschsprachige Zusammenfassung:*
-[Edge AI & Computer Vision Beratung in Deutschland](/farshid/content/edge-ai-beratung.md).
-
-## What I do for engineering teams in Germany
-
-- **Production-ready vision pipelines** — camera capture, calibration, pre/post-processing
-  and inference wired into a system that keeps its frame rate under load.
-- **Hardware-level optimization** — quantization, kernel- and graph-level tuning, and a
-  realistic measurement of what the target device can actually do.
-- **Prototype rescue & technical due diligence** — a working demo that has to become a
-  product, or a hardware/AI decision that has to be made before the budget is committed.
-- **Team enablement** — paired engineering and review, so the knowledge stays in your team
-  instead of in a slide deck.
-
-## Hardware and software I optimize on
-
-| Layer | What I work with |
-|---|---|
-| Edge accelerators | NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 FPGA |
-| GPU & runtime | CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon |
-| Precision & compression | INT8 / FP16 quantization, calibration, layer fusion, structured pruning, KV-cache and memory budgeting |
-| Vision & C++ | C++17/20, OpenCV, G-API, PyTorch → TensorRT deployment, Python/Numba/Cython hotspots |
-| Microcontrollers & RISC-V | ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), RISC-V RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs) |
-| Systems | real-time pipelines, multi-camera synchronization, RDMA/Thunderbolt capture, thermal and power limits, MIPI/GStreamer |
-
-## Pain points I am usually called for
-
-These are the situations that bring teams to me. Each one is a real engineering problem
-I have written up on this site — the links go to the notes, so you can judge the depth
-before we ever talk.
-
-### "Our detector runs at 4 FPS on the Jetson we already bought"
-
-An FP32 PyTorch model on an embedded device is the classic case. The work: build a
-TensorRT engine for the exact target, calibrate INT8 on your own images, move
-pre-processing onto the GPU so the CPU stops being the bottleneck, and batch what can be
-batched. See [CUDA development on Windows](/farshid/content/note-cuda-vscode.md) and
-[How PyCUDA compiles and runs C kernels](/farshid/content/note-pycuda.md) for the
-toolchain side, and the
-[CV, DL & ML optimization guide](/farshid/content/optimization-index.md) for the
-method-by-method approach.
-
-### "It works on the workstation and falls apart on the device"
-
-Memory ceilings, thermal throttling and a different operator set are three different
-problems that look alike. The work: measure the real budget on the device, profile where
-the frames are actually lost, and shrink the model to fit the memory you have.
-The [local-LLM-on-a-weak-machine write-up](/farshid/content/local-llm-hermes-low-ram.md)
-is the same method applied to a language model on an 8 GB machine.
-
-### "We have cameras, but the system does not see reliably"
-
-Calibration, sync and geometry before networks: multi-camera rigs where the frames do not
-line up, optical flow that breaks under fast motion or changing light, 3D reconstruction
-that drifts. See
-[3D vision & real-time multi-camera systems](/farshid/content/note-3d-vision.md),
-[Optical flow: challenges and solutions](/farshid/content/note-optical-flow.md) and the
-[cabling notes for multi-camera capture](/farshid/content/cable-hub.md).
-
-### "The problem starts below Linux: a microcontroller and a few hundred kilobytes"
-
-ESP32 / ESP32-C3 firmware (which is a RISC-V core): sensor and camera work, BLE HID,
-an OLED UI, and a model small enough to fit — flashed and measured with ESP-IDF or
-Arduino. Working example on this site:
-[four firmwares on one €3 RISC-V board](/farshid/content/esp32-c3-oled/). Broader ISA
-and toolchain notes: [RISC-V for AI](/farshid/content/course-risc-v/).
-
-### "We need a model on the device, without a cloud and without a GPU"
-
-Small-model work for edge devices: choosing an architecture that fits, quantizing it, and
-running it locally — from a 1-bit 4B language model on an old laptop
-([notes](/farshid/content/local-llm-hermes-low-ram.md)) to
-[image generation on 8 GB](/farshid/content/qwen-image-21-local.md), plus
-[the ESP32-C3 board work](/farshid/content/esp32-c3-oled.md) where the whole budget is a
-few hundred kilobytes.
-
-## How an engagement usually works
-
-1. **A call about the actual bottleneck** — the model, the hardware, the deadline and the
-   accuracy that is non-negotiable. No slide deck, no discovery phase invoice.
-2. **A short technical audit** — profiling on your target device, then a written finding:
-   what is slow, what is fixable, what will not fit, and where the risk sits.
-3. **Implementation together** — I work inside your repository and review flow, or hand
-   your engineers a working reference they can extend. C++, Python and CUDA, in your
-   toolchain and your CI.
-4. **Hand-over** — the pipelines, the profiling script, and the reasoning, documented so
-   the next engineer (or the next model) can reproduce it.
-
-You can see what day-to-day work with me looks like in
-[Mentoring, consulting & coaching](/farshid/content/post.md) and
-[how I work with engineers and teams](/farshid/content/use-cases.md).
-
-## Where I work
-
-- **Based in Berlin, Germany** — remote across the whole country, same time zone, in
-  English or German.
-- **On site** for kick-offs, integration weeks and lab work in **Berlin** and anywhere in
-  Germany reachable by train or a short flight.
-- Fully remote engagements are possible anywhere the time zone works.
-
-## Credentials
-
-- **21 publications** — journal articles, conference papers and book chapters:
-  [see the list](/farshid/content/atlas.md#publications).
-- **3 patents** — moving-vehicle detection, facial analysis for advertising, and GAN-based
-  face augmentation for surveillance:
-  [patent pages](/farshid/content/atlas.md#publications).
-- **Google Scholar** — [citation profile](https://scholar.google.com/citations?user=GvCEy4QAAAAJ&hl=en)
-  with h-index 8 and 142 citations.
-- **Mentoring track record** — the [CV coaching roadmap](/farshid/content/note-coaching-roadmap.md)
-  I teach from, and an [OpenCV 5 cheat sheet](/farshid/downloads/opencv5-cheatsheet.pdf)
-  used in real sessions.
-- **Legal & privacy** — [Impressum / legal notice](/farshid/content/impressum.md) and
-  [privacy policy](/farshid/content/privacy.md).
-
-## Start here
-
-- **Email** — [info@pirahansiah.com](mailto:info@pirahansiah.com) with the hardware, the
-  model and the number that has to be met.
-- **Book a call** — [calendly.com/pirahansiah/farshid](https://calendly.com/pirahansiah/farshid).
-- **Everything I have published** on computer vision and edge AI —
-  [the Atlas](/farshid/content/atlas.md) or [all pages](/farshid/content/wiki.md).
-
-*Consulting and engineering work is carried out as an independent contractor; research
-results and publication records are listed above and verifiable through the linked
-sources. This page is available in German as
-[Edge AI & Computer Vision Beratung in Deutschland](/farshid/content/edge-ai-beratung.md).*
+*English version: [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).*
 
 ---
 
 ## Impressum — Legal Notice & Datenschutz
 URL: https://pirahansiah.com/farshid/content/impressum/
 Markdown source: https://pirahansiah.com/farshid/content/impressum.md
-Cite as: Pirahansiah, F. "Impressum — Legal Notice & Datenschutz". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/impressum/
+Cite as: Pirahansiah, F. "Impressum — Legal Notice & Datenschutz". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/impressum/
 
 # Impressum / Legal Notice
 
@@ -25765,7 +25779,7 @@ The realistic goal is not allocating 99% manually. It is increasing model size o
 ## Mentoring, Consulting & Coaching
 URL: https://pirahansiah.com/farshid/content/post/
 Markdown source: https://pirahansiah.com/farshid/content/post.md
-Cite as: Pirahansiah, F. "Mentoring, Consulting & Coaching". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/content/post/
+Cite as: Pirahansiah, F. "Mentoring, Consulting & Coaching". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/post/
 
 # Mentoring, Consulting & Coaching
 

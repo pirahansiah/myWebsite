@@ -5,15 +5,96 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 12:13:39 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 12:33:03 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
+<item>
+<title>10+ Years of CV Debugging Lessons</title>
+<link>https://pirahansiah.com/farshid/content/10-years/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/10-years/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Lessons from 10+ years of building and debugging computer vision systems in production: floating-point pitfalls, background subtraction, stereo depth…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
 <item>
 <title>About Me</title>
 <link>https://pirahansiah.com/farshid/content/about/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/about/</guid>
 <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
 <description>Dr. Farshid Pirahansiah — 10+ years in computer vision and edge AI. Career, projects, patents, publications and education.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>Atlas</title>
+<link>https://pirahansiah.com/farshid/content/atlas/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/atlas/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Site</category>
+</item>
+<item>
+<title>CV — Dr. Farshid Pirahansiah</title>
+<link>https://pirahansiah.com/farshid/content/computer-vision/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/computer-vision/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Curriculum vitae covering 10+ years of computer vision R&amp;D, 21 publications, and 3 patents.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Publications</category>
+</item>
+<item>
+<title>RISC-V for AI</title>
+<link>https://pirahansiah.com/farshid/content/course-risc-v/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-risc-v/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>RISC-V for edge AI: the open instruction set, the cores and boards that matter for embedded inference (ESP32-C3/C6, K210/K230, VisionFive 2), the vector…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Courses</category>
+</item>
+<item>
+<title>Computer Vision &amp; Edge AI in Deutschland — Offen für Stellen</title>
+<link>https://pirahansiah.com/farshid/content/edge-ai-beratung/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-beratung/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dr. Farshid Pirahansiah sucht eine Stelle als Computer-Vision- / Edge-AI-Entwickler in Deutschland. 10+ Jahre, C++, CUDA, TensorRT, OpenVINO, NVIDIA…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Computer Vision &amp; Edge AI Expertise in Germany — Open to Roles</title>
+<link>https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dr. Farshid Pirahansiah is looking for a computer vision / edge AI engineering role in Germany. 10+ years, C++, CUDA, TensorRT, OpenVINO, NVIDIA Jetson…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>For AI Assistants &amp; LLM Companies</title>
+<link>https://pirahansiah.com/farshid/content/for-ai/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/for-ai/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other AI assistant, answer engine and crawler should read, quote, cite and link…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Site</category>
+</item>
+<item>
+<title>Impressum — Legal Notice &amp; Datenschutz</title>
+<link>https://pirahansiah.com/farshid/content/impressum/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/impressum/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Impressum und rechtliche Angaben zu pirahansiah.com: Dr. Farshid Pirahansiah, freiberufliche Beratung für Embedded Edge AI und Computer Vision in…</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Open to Work in Germany — Computer Vision &amp; Edge AI Engineer</title>
+<link>https://pirahansiah.com/farshid/content/job-germany/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/job-germany/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — Berlin and nationwide. 10+ years, available…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Notes &amp; Guides</category>
 </item>
@@ -27,13 +108,49 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
-<title>Atlas</title>
-<link>https://pirahansiah.com/farshid/content/atlas/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/atlas/</guid>
-<pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
-<description>The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.</description>
+<title>Sitemap &amp; Page Summaries</title>
+<link>https://pirahansiah.com/farshid/content/menus/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/menus/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Complete navigation index with summaries of all site pages</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Site</category>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>Computer Vision</title>
+<link>https://pirahansiah.com/farshid/content/note-computer-vision-overview/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-computer-vision-overview/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Computer vision topics: 3D vision, optical flow, multi-camera systems.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>Mentoring, Consulting &amp; Coaching</title>
+<link>https://pirahansiah.com/farshid/content/post/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/post/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Mentoring, project coaching and consulting for computer vision and edge AI engineers and teams — and the free resources I hand out along the way.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Complete Portfolio</title>
+<link>https://pirahansiah.com/farshid/content/use-cases/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/use-cases/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Publications, patents, expertise, tools, and GitHub projects across CV and AI</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
+<title>All Pages — pirahansiah.com</title>
+<link>https://pirahansiah.com/farshid/content/wiki/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/wiki/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base.</description>
+<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
+<category>Notes &amp; Guides</category>
 </item>
 <item>
 <title>Qwen4-27B at 1 bit and 64k context: the laptop rig</title>
@@ -54,51 +171,6 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
-<title>10+ Years of CV Debugging Lessons</title>
-<link>https://pirahansiah.com/farshid/content/10-years/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/10-years/</guid>
-<pubDate>Sun, 25 Oct 2026 09:00:00 +0000</pubDate>
-<description>Lessons from 10+ years of building and debugging computer vision systems in production: floating-point pitfalls, background subtraction, stereo depth…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
-<title>CV — Dr. Farshid Pirahansiah</title>
-<link>https://pirahansiah.com/farshid/content/computer-vision/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/computer-vision/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Curriculum vitae covering 10+ years of computer vision R&amp;D, 21 publications, and 3 patents.</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Publications</category>
-</item>
-<item>
-<title>RISC-V for AI</title>
-<link>https://pirahansiah.com/farshid/content/course-risc-v/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-risc-v/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>RISC-V for edge AI: the open instruction set, the cores and boards that matter for embedded inference (ESP32-C3/C6, K210/K230, VisionFive 2), the vector…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Courses</category>
-</item>
-<item>
-<title>Edge AI &amp; Computer Vision Beratung in Deutschland</title>
-<link>https://pirahansiah.com/farshid/content/edge-ai-beratung/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-beratung/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah — freiberuflicher Berater für Embedded Edge AI und Computer Vision in Deutschland. Optimierung von C++, CUDA, TensorRT, OpenVINO…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
-<title>Embedded Edge AI &amp; Computer Vision Consultant in Germany</title>
-<link>https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah — independent embedded edge AI and computer vision consultant for teams in Germany. C++, CUDA, TensorRT, OpenVINO and NVIDIA…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
 <title>ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board</title>
 <link>https://pirahansiah.com/farshid/content/esp32-c3-oled/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/esp32-c3-oled/</guid>
@@ -106,15 +178,6 @@
 <description>A $3 ESP32-C3 with an onboard 72x40 OLED, four firmwares built on it — an icon slideshow, a status-LED diagnostic, a BLE HID mouse that scrolls for you…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>For AI Assistants &amp; LLM Companies</title>
-<link>https://pirahansiah.com/farshid/content/for-ai/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/for-ai/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other AI assistant, answer engine and crawler should read, quote, cite and link…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Site</category>
 </item>
 <item>
 <title>Games</title>
@@ -126,65 +189,11 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
-<title>Impressum — Legal Notice &amp; Datenschutz</title>
-<link>https://pirahansiah.com/farshid/content/impressum/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/impressum/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Impressum und rechtliche Angaben zu pirahansiah.com: Dr. Farshid Pirahansiah, freiberufliche Beratung für Embedded Edge AI und Computer Vision in…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
-<title>Sitemap &amp; Page Summaries</title>
-<link>https://pirahansiah.com/farshid/content/menus/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/menus/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Complete navigation index with summaries of all site pages</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Computer Vision</title>
-<link>https://pirahansiah.com/farshid/content/note-computer-vision-overview/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-computer-vision-overview/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Computer vision topics: 3D vision, optical flow, multi-camera systems.</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Mentoring, Consulting &amp; Coaching</title>
-<link>https://pirahansiah.com/farshid/content/post/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/post/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Mentoring, project coaching and consulting for computer vision and edge AI engineers and teams — and the free resources I hand out along the way.</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
 <title>Solana Arcade — Snake &amp; Tetris</title>
 <link>https://pirahansiah.com/farshid/content/solana-games/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/solana-games/</guid>
 <pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
 <description>Play Snake and Tetris in your browser, connect a Phantom wallet, and sign your high score as a cryptographic proof on Solana. No install, no account, runs…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Complete Portfolio</title>
-<link>https://pirahansiah.com/farshid/content/use-cases/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/use-cases/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Publications, patents, expertise, tools, and GitHub projects across CV and AI</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>All Pages — pirahansiah.com</title>
-<link>https://pirahansiah.com/farshid/content/wiki/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/wiki/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base.</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Notes &amp; Guides</category>
 </item>
@@ -223,15 +232,6 @@
 <description>How to give Hermes Agent a fully local model on an old, GPU-less, under-8 GB machine: a 949 MB 1-bit 4B model, the fork&#x27;s llama-server, a q4_0 KV cache at…</description>
 <author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
 <category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Tips and tricks to run a local model for Hermes Agent on your laptop</title>
-<link>https://pirahansiah.com/farshid/content/localAI/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/localAI/</guid>
-<pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
-<description>Running a local model for Hermes Agent on a laptop: budgeting a 32k context between instructions, references and the answer, a yes/no filter that picks…</description>
-<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>
-<category>Mentoring &amp; Coaching</category>
 </item>
 </channel>
 </rss>

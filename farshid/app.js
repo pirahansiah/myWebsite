@@ -392,7 +392,7 @@
     c.setAttribute('hidden','');
     if(baked) baked.removeAttribute('hidden');
     c.innerHTML='';
-    document.title='Dr. Farshid Pirahansiah — Embedded Edge AI & Computer Vision Consultant in Germany';
+    document.title='Dr. Farshid Pirahansiah — Computer Vision & Edge AI Engineer | Open to Roles in Germany';
     highlightNav('home','');
     var target=anchor && $id(anchor);
     if(target && baked && baked.contains(target)){

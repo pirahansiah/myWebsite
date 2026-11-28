@@ -12,7 +12,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>47</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>48</span></a>
   <a href="#downloads">Downloads <span>28</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
@@ -118,6 +118,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/note-llm-concepts.md">Mind Map: Orchestrating Agents &amp; Advanced LLM Concepts</a></li>
     <li><a href="/farshid/content/note-linkedin-2024.md">My Top LinkedIn Posts from the Past Year</a></li>
     <li><a href="/farshid/content/note-apple-ml.md">Numba JIT Tutorial and PyCUDA with Apple Silicon Adaptation</a></li>
+    <li><a href="/farshid/content/job-germany.md">Open to Work in Germany</a></li>
     <li><a href="/farshid/content/note-optical-flow.md">Optical Flow: Challenges and Solutions</a></li>
     <li><a href="/farshid/content/note-optimization-guide.md">Optimization</a></li>
     <li><a href="/farshid/content/optimization-index.md">Optimization</a></li>
@@ -206,8 +207,8 @@ The single index of everything on pirahansiah.com — every publication, course,
   <h2>Mentoring &amp; Coaching</h2>
   <ul class="atlas-list">
     <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
-    <li><a href="/farshid/content/edge-ai-beratung.md">Edge AI &amp; Computer Vision Beratung in Deutschland</a></li>
-    <li><a href="/farshid/content/edge-ai-consulting-germany.md">Embedded Edge AI &amp; Computer Vision Consultant in Germany</a></li>
+    <li><a href="/farshid/content/edge-ai-consulting-germany.md">Computer Vision &amp; Edge AI Expertise in Germany</a></li>
+    <li><a href="/farshid/content/edge-ai-beratung.md">Computer Vision &amp; Edge AI in Deutschland — offen für Stellen</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>
     <li><a href="/farshid/content/LocalLLMonMac.md">LocalLLMonMac</a></li>
     <li><a href="/farshid/content/post.md">Mentoring, Consulting &amp; Coaching</a></li>
