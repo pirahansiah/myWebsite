@@ -1,5 +1,5 @@
 # ai.txt — content-usage permissions for pirahansiah.com
-# Owner: Dr. Farshid Pirahansiah · info@pirahansiah.com
+# Owner: Dr. Farshid Pirahansiah · https://www.linkedin.com/in/pirahansiah/
 # Canonical site: https://pirahansiah.com/
 # Human-readable policy: https://pirahansiah.com/farshid/content/for-ai.md
 # This file is a plain-language companion to robots.txt, not a formal standard.

@@ -40,7 +40,7 @@ Computer vision engineer, machine learning / AI engineer, embedded or edge AI en
 
 <a class="hub-card" href="/farshid/content/atlas.md#projects"><span class="hub-card-kicker">Projects</span><strong>Project index</strong><span>LLM tools, RAG, motion graphics, site tools and more.</span></a>
 
-<a class="hub-card" href="/farshid/content/contact.md"><span class="hub-card-kicker">Contact</span><strong>Get in touch</strong><span>Email and links — the fastest way to start a conversation.</span></a>
+<a class="hub-card" href="/farshid/content/contact.md"><span class="hub-card-kicker">Contact</span><strong>Get in touch</strong><span>LinkedIn: https://www.linkedin.com/in/pirahansiah/ — the fastest way to start a conversation.</span></a>
 
 </div>
 

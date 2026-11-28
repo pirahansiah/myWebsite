@@ -30,6 +30,6 @@ I mentor engineers and consult for teams building computer vision and edge AI sy
 
 ## Getting started
 
-Tell me what you are building and where it is stuck. Email **info@pirahansiah.com** or reach me on [LinkedIn](https://www.linkedin.com/in/pirahansiah/).
+Tell me what you are building and where it is stuck. Reach me on [LinkedIn](https://www.linkedin.com/in/pirahansiah/) — https://www.linkedin.com/in/pirahansiah/.
 
 <img src="/farshid/content/linkedin-card.jpg" alt="LinkedIn QR card for Dr. Farshid Pirahansiah — scan to connect" style="max-width: 100%; height: auto;">

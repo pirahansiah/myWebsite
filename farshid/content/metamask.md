@@ -160,7 +160,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
   <div class="warn-box when">
     <span class="warn-icon">&#128161;</span>
     <div><b>When to use it</b>
-    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, email <code>info@pirahansiah.com</code> instead.</div>
+    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, contact me on LinkedIn: <code>https://www.linkedin.com/in/pirahansiah/</code> instead.</div>
   </div>
 </div>
 

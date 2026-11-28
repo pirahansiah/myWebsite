@@ -13,4 +13,4 @@ pirahansiah.com is a wholly static site. There are no analytics scripts, no cook
 - **External links:** Some pages link to third-party sites (publishers, GitHub, YouTube). Their privacy policies govern once you leave this site.
 - **Media embeds:** Audio and images hosted by external services (e.g. Spotify) may set their own cookies.
 
-Contact: info@pirahansiah.com. Last updated: September 2026.
+Contact: https://www.linkedin.com/in/pirahansiah/. Last updated: September 2026.

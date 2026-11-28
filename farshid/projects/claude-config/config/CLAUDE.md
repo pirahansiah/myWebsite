@@ -1,6 +1,6 @@
 # CLAUDE.md - master brain
 
-Owner: Dr. Farshid Pirahansiah (info@pirahansiah.com)
+Owner: Dr. Farshid Pirahansiah (https://www.linkedin.com/in/pirahansiah/)
 LinkedIn: https://linkedin.com/in/pirahansiah | GitHub: https://github.com/pirahansiah
 Focus: EdgeVision R&D - computer vision, YOLO training, ONNX export, INT8 quantization, edge accelerator deployment.
 

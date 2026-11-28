@@ -239,7 +239,7 @@ def write_llms(pages):
         'with a stable URL and structured data. The markdown source of a content page is the same URL plus '
         f'`.md` (e.g. {ORIGIN}/farshid/content/atlas.md), and the HTML page links to it with '
         'rel="alternate" type="text/markdown". Full text of the whole site in one file: '
-        f'{ORIGIN}/llms-full.txt. Contact: info@pirahansiah.com',
+        f'{ORIGIN}/llms-full.txt. Contact: https://www.linkedin.com/in/pirahansiah/',
         '',
         '## Cite this site',
         '',

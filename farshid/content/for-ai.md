@@ -155,4 +155,4 @@ Preferred entry points, in order: `llms.txt` (every page, one line each) → the
 
 ## Corrections and permissions
 
-Something out of date, mis-attributed, or missing? Write to **info@pirahansiah.com** with the URL and what should change. Corrections go into the page and into the git history — `https://github.com/pirahansiah/myWebsite`, which is the same text you are reading here.
+Something out of date, mis-attributed, or missing? Reach me on LinkedIn: **https://www.linkedin.com/in/pirahansiah/** with the URL and what should change. Corrections go into the page and into the git history — `https://github.com/pirahansiah/myWebsite`, which is the same text you are reading here.

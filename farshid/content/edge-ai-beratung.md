@@ -110,7 +110,7 @@ paar hundert Kilobyte beträgt.
 ## Kontakt
 
 - **Stellensuche** — [offen für Stellen in Deutschland](/farshid/content/job-germany.md).
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Rolle, Team und Problem.
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/), mit Rolle, Team und Problem.
 - **Alles Weitere** — [Atlas](/farshid/content/atlas.md) oder
   [alle Seiten](/farshid/content/wiki.md).
 

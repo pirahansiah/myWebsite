@@ -119,7 +119,7 @@ few hundred kilobytes.
 ## Get in touch
 
 - **Job search page** — [open to work in Germany](/farshid/content/job-germany.md).
-- **Email** — [info@pirahansiah.com](mailto:info@pirahansiah.com) with the role, the team and the problem.
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/) with the role, the team and the problem.
 - **Everything I have published** — [the Atlas](/farshid/content/atlas.md) or [all pages](/farshid/content/wiki.md).
 
 *English version of this page: [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md); German version: [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).*

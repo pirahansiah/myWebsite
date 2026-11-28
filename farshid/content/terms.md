@@ -57,4 +57,4 @@ We reserve the right to update these terms at any time. Continued use of this si
 
 ## 8. Contact
 
-For questions about these terms, contact: [info@pirahansiah.com](mailto:info@pirahansiah.com)
+For questions about these terms, contact: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)

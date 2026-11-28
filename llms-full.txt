@@ -291,7 +291,7 @@ Dr. Farshid Pirahansiah — computer vision & edge AI engineer.
 - **GitHub:** [github.com/pirahansiah](https://github.com/pirahansiah)
 - **X / Twitter:** [@pirahansiah](https://x.com/pirahansiah)
 
-For work on computer vision, edge AI, embedded systems, and multimodal LLM projects, reach out via email or LinkedIn.
+For work on computer vision, edge AI, embedded systems, and multimodal LLM projects, reach out via [LinkedIn](https://www.linkedin.com/in/pirahansiah/).
 
 ---
 
@@ -450,7 +450,7 @@ Preferred entry points, in order: `llms.txt` (every page, one line each) → the
 
 ## Corrections and permissions
 
-Something out of date, mis-attributed, or missing? Write to **info@pirahansiah.com** with the URL and what should change. Corrections go into the page and into the git history — `https://github.com/pirahansiah/myWebsite`, which is the same text you are reading here.
+Something out of date, mis-attributed, or missing? Reach me on LinkedIn: **https://www.linkedin.com/in/pirahansiah/** with the URL and what should change. Corrections go into the page and into the git history — `https://github.com/pirahansiah/myWebsite`, which is the same text you are reading here.
 
 ---
 
@@ -467,7 +467,7 @@ pirahansiah.com is a wholly static site. There are no analytics scripts, no cook
 - **External links:** Some pages link to third-party sites (publishers, GitHub, YouTube). Their privacy policies govern once you leave this site.
 - **Media embeds:** Audio and images hosted by external services (e.g. Spotify) may set their own cookies.
 
-Contact: info@pirahansiah.com. Last updated: September 2026.
+Contact: https://www.linkedin.com/in/pirahansiah/. Last updated: September 2026.
 
 ---
 
@@ -14289,7 +14289,7 @@ Support Dr. Farshid Pirahansiah's open-source computer vision and edge AI work w
   <div class="warn-box when">
     <span class="warn-icon">&#128161;</span>
     <div><b>When to use it</b>
-    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, email <code>info@pirahansiah.com</code> instead.</div>
+    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, contact me on LinkedIn: <code>https://www.linkedin.com/in/pirahansiah/</code> instead.</div>
   </div>
 </div>
 
@@ -16784,7 +16784,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
   <div class="warn-box when">
     <span class="warn-icon">&#128161;</span>
     <div><b>When to use it</b>
-    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, email <code>info@pirahansiah.com</code> instead.</div>
+    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, contact me on LinkedIn: <code>https://www.linkedin.com/in/pirahansiah/</code> instead.</div>
   </div>
 </div>
 
@@ -17078,7 +17078,7 @@ Computer vision engineer, machine learning / AI engineer, embedded or edge AI en
 
 <a class="hub-card" href="/farshid/content/atlas.md#projects"><span class="hub-card-kicker">Projects</span><strong>Project index</strong><span>LLM tools, RAG, motion graphics, site tools and more.</span></a>
 
-<a class="hub-card" href="/farshid/content/contact.md"><span class="hub-card-kicker">Contact</span><strong>Get in touch</strong><span>Email and links — the fastest way to start a conversation.</span></a>
+<a class="hub-card" href="/farshid/content/contact.md"><span class="hub-card-kicker">Contact</span><strong>Get in touch</strong><span>LinkedIn: https://www.linkedin.com/in/pirahansiah/ — the fastest way to start a conversation.</span></a>
 
 </div>
 
@@ -23998,7 +23998,7 @@ We reserve the right to update these terms at any time. Continued use of this si
 
 ## 8. Contact
 
-For questions about these terms, contact: [info@pirahansiah.com](mailto:info@pirahansiah.com)
+For questions about these terms, contact: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 
 ---
 
@@ -25387,7 +25387,7 @@ few hundred kilobytes.
 ## Get in touch
 
 - **Job search page** — [open to work in Germany](/farshid/content/job-germany.md).
-- **Email** — [info@pirahansiah.com](mailto:info@pirahansiah.com) with the role, the team and the problem.
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/) with the role, the team and the problem.
 - **Everything I have published** — [the Atlas](/farshid/content/atlas.md) or [all pages](/farshid/content/wiki.md).
 
 *English version of this page: [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md); German version: [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).*
@@ -25501,7 +25501,7 @@ paar hundert Kilobyte beträgt.
 ## Kontakt
 
 - **Stellensuche** — [offen für Stellen in Deutschland](/farshid/content/job-germany.md).
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com), mit Rolle, Team und Problem.
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/), mit Rolle, Team und Problem.
 - **Alles Weitere** — [Atlas](/farshid/content/atlas.md) oder
   [alle Seiten](/farshid/content/wiki.md).
 
@@ -25525,13 +25525,13 @@ Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Compute
 und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
 - **Anschrift** — **Berlin, Deutschland**. Die vollständige Postanschrift wird auf
-  Anfrage per E-Mail mitgeteilt: [info@pirahansiah.com](mailto:info@pirahansiah.com)
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com)
+  Anfrage über LinkedIn mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **Verantwortlich für den Inhalt** — Dr. Farshid Pirahansiah (Anschrift wie oben)
 - **Web** — https://pirahansiah.com/
 
-Telefonische Erreichbarkeit wird auf Anfrage per E-Mail abgestimmt; für Erstkontakt bitte
-E-Mail oder [Terminbuchung](https://calendly.com/pirahansiah/farshid) nutzen.
+Telefonische Erreichbarkeit wird auf Anfrage über LinkedIn abgestimmt; für Erstkontakt bitte
+LinkedIn oder [Terminbuchung](https://calendly.com/pirahansiah/farshid) nutzen.
 
 ## Haftung für Inhalte
 
@@ -25569,13 +25569,13 @@ und in [ai.txt](/ai.txt).
   auf diesem Server gespeichert. Die Website wird statisch über GitHub Pages
   (GitHub Inc., USA) ausgeliefert; es gelten zusätzlich die Datenschutzhinweise von GitHub.
 - **Betroffenenrechte** — Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und
-  Datenübertragbarkeit; Kontakt über [info@pirahansiah.com](mailto:info@pirahansiah.com).
+  Datenübertragbarkeit; Kontakt über [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/).
 
 ## English summary
 
 pirahansiah.com is the personal professional site of **Dr. Farshid Pirahansiah**,
 independent consultant for computer vision and embedded edge AI. This page is the German
-legal notice (§ 5 DDG). Contact: [info@pirahansiah.com](mailto:info@pirahansiah.com). The
+legal notice (§ 5 DDG). Contact: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/). The
 site is static, has no backend or login, sets no marketing cookies without consent, and
 uses Google Analytics 4, Microsoft Clarity and Google AdSense as described in the
 [privacy policy](/farshid/content/privacy.md). Content may be quoted and used with
@@ -25806,7 +25806,7 @@ I mentor engineers and consult for teams building computer vision and edge AI sy
 
 ## Getting started
 
-Tell me what you are building and where it is stuck. Email **info@pirahansiah.com** or reach me on [LinkedIn](https://www.linkedin.com/in/pirahansiah/).
+Tell me what you are building and where it is stuck. Reach me on [LinkedIn](https://www.linkedin.com/in/pirahansiah/) — https://www.linkedin.com/in/pirahansiah/.
 
 <img src="/farshid/content/linkedin-card.jpg" alt="LinkedIn QR card for Dr. Farshid Pirahansiah — scan to connect" style="max-width: 100%; height: auto;">
 
@@ -28821,7 +28821,7 @@ Presentations and keynotes by Dr. Farshid Pirahansiah — practical talks on com
 Dr. Farshid Pirahansiah speaks on **computer vision, edge &amp; on-device AI, model optimization, and LLM engineering**. Available for talks, keynotes, workshops, and guest lectures — academic or industry.
 
 >[!tip] Request a talk
->For a speaking engagement or keynote, reach out at **info@pirahansiah.com**.
+>For a speaking engagement or keynote, reach out at **https://www.linkedin.com/in/pirahansiah/**.
 
 ---
 *Browse the [full Atlas](/farshid/content/atlas.md) for everything else.*

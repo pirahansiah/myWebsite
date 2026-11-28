@@ -345,10 +345,9 @@ PERSON_LD = {
     '@type': 'Person', '@id': PERSON_ID, 'name': 'Dr. Farshid Pirahansiah',
     'honorificPrefix': 'Dr.', 'alternateName': 'Farshid PirahanSiah',
     'url': ORIGIN + '/',
-    'jobTitle': 'Embedded Edge AI & Computer Vision Consultant',
-    'email': 'info@pirahansiah.com',
-    'description': 'Independent consultant for embedded edge AI and computer vision in Germany: '
-                   'C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson optimization for production vision systems.',
+    'jobTitle': 'Computer Vision & Edge AI Engineer',
+    'description': 'Computer vision and edge AI engineer looking for a role in Germany — Berlin and nationwide. '
+                   'C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson. Available immediately.',
     'knowsAbout': ['Computer Vision', 'Edge AI', 'Embedded AI', 'Model Optimization', 'Model Quantization',
                    'NVIDIA Jetson', 'TensorRT', 'OpenVINO', 'CUDA', 'C++', 'OpenCV',
                    'Real-time Image Processing', 'Industrial Computer Vision', 'On-device LLMs',
@@ -598,7 +597,7 @@ def write_feed(pages):
                 f'<guid isPermaLink="true">{canon}</guid>',
                 f'<pubDate>{pub}</pubDate>',
                 f'<description>{html_mod.escape(p["description"])}</description>',
-                f'<author>info@pirahansiah.com (Dr. Farshid Pirahansiah)</author>',
+                f'<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>',
                 f'<category>{html_mod.escape(p["section"])}</category>',
                 '</item>']
     out += ['</channel>', '</rss>', '']

@@ -22,7 +22,7 @@ Presentations and keynotes by Dr. Farshid Pirahansiah — practical talks on com
 Dr. Farshid Pirahansiah speaks on **computer vision, edge &amp; on-device AI, model optimization, and LLM engineering**. Available for talks, keynotes, workshops, and guest lectures — academic or industry.
 
 >[!tip] Request a talk
->For a speaking engagement or keynote, reach out at **info@pirahansiah.com**.
+>For a speaking engagement or keynote, reach out at **https://www.linkedin.com/in/pirahansiah/**.
 
 ---
 *Browse the [full Atlas](/farshid/content/atlas.md) for everything else.*

@@ -18,13 +18,13 @@ Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Compute
 und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
 - **Anschrift** — **Berlin, Deutschland**. Die vollständige Postanschrift wird auf
-  Anfrage per E-Mail mitgeteilt: [info@pirahansiah.com](mailto:info@pirahansiah.com)
-- **E-Mail** — [info@pirahansiah.com](mailto:info@pirahansiah.com)
+  Anfrage über LinkedIn mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
+- **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **Verantwortlich für den Inhalt** — Dr. Farshid Pirahansiah (Anschrift wie oben)
 - **Web** — https://pirahansiah.com/
 
-Telefonische Erreichbarkeit wird auf Anfrage per E-Mail abgestimmt; für Erstkontakt bitte
-E-Mail oder [Terminbuchung](https://calendly.com/pirahansiah/farshid) nutzen.
+Telefonische Erreichbarkeit wird auf Anfrage über LinkedIn abgestimmt; für Erstkontakt bitte
+LinkedIn oder [Terminbuchung](https://calendly.com/pirahansiah/farshid) nutzen.
 
 ## Haftung für Inhalte
 
@@ -62,13 +62,13 @@ und in [ai.txt](/ai.txt).
   auf diesem Server gespeichert. Die Website wird statisch über GitHub Pages
   (GitHub Inc., USA) ausgeliefert; es gelten zusätzlich die Datenschutzhinweise von GitHub.
 - **Betroffenenrechte** — Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und
-  Datenübertragbarkeit; Kontakt über [info@pirahansiah.com](mailto:info@pirahansiah.com).
+  Datenübertragbarkeit; Kontakt über [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/).
 
 ## English summary
 
 pirahansiah.com is the personal professional site of **Dr. Farshid Pirahansiah**,
 independent consultant for computer vision and embedded edge AI. This page is the German
-legal notice (§ 5 DDG). Contact: [info@pirahansiah.com](mailto:info@pirahansiah.com). The
+legal notice (§ 5 DDG). Contact: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/). The
 site is static, has no backend or login, sets no marketing cookies without consent, and
 uses Google Analytics 4, Microsoft Clarity and Google AdSense as described in the
 [privacy policy](/farshid/content/privacy.md). Content may be quoted and used with

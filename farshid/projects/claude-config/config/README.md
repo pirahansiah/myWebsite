@@ -1,6 +1,6 @@
 # .claude - consolidated agent workspace
 
-Owner: Dr. Farshid Pirahansiah (info@pirahansiah.com)
+Owner: Dr. Farshid Pirahansiah (https://www.linkedin.com/in/pirahansiah/)
 Rebuilt for the Claude 5.5 family: `claude-opus-5-5` (default, `xhigh`), `claude-sonnet-5-5`
 (scoped work + subagents), `claude-haiku-4-5` (trivial fan-out).
 
