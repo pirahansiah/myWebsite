@@ -633,6 +633,7 @@ body.deck-mode .presentation-panel { height: 100dvh; }
 
 /* ---- Two-part site: About Me / Knowledge Library ---- */
 .hero-icon { display: block; width: clamp(64px, 7vw, 96px); height: auto; margin: 16px 0 0; border-radius: 14px; }
+.hero-email { display: block; width: 272px; max-width: 100%; height: auto; margin: 10px 0 0; }
 .hub-lead { border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; padding: 14px 18px; margin: 4px 0 18px; background: var(--surface-2); font-size: clamp(16px, .35vw + 15px, 19px); line-height: 1.6; color: var(--ink-2); max-width: min(100%, 100ch); }
 .hub-lead strong { color: var(--ink); }
 .hub-lead-learn { border-left-color: var(--teal); }
