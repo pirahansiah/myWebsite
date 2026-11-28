@@ -99,47 +99,6 @@
         </div>
       </div>
 
-      <figure class="hero-motion" aria-labelledby="motion-title">
-        <figcaption id="motion-title">A practical path from research to deployment</figcaption>
-        <svg class="flow-diagram" viewBox="0 30 600 170" role="img" aria-labelledby="flow-title flow-desc" focusable="false">
-          <title id="flow-title">From computer vision to edge deployment</title>
-          <desc id="flow-desc">A moving signal travels through three connected stages: vision, GPU optimization, and edge deployment.</desc>
-          <defs>
-            <pattern id="flow-grid" width="20" height="20" patternUnits="userSpaceOnUse">
-              <circle cx="1" cy="1" r="1" fill="currentColor" opacity=".12"/>
-            </pattern>
-            <marker id="flow-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
-              <path class="flow-arrow-head" d="M1 1l6 3-6 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-            </marker>
-          </defs>
-          <rect width="600" height="230" fill="url(#flow-grid)" opacity=".34"/>
-          <path class="flow-route" marker-end="url(#flow-arrow)" d="M128 94 C174 48 226 48 272 94"/>
-          <path class="flow-route" marker-end="url(#flow-arrow)" d="M328 142 C370 188 430 188 472 142"/>
-          <path class="flow-trace" d="M100 118 C170 48 230 48 300 118 S430 188 500 118"/>
-          <g class="flow-node" transform="translate(100 118)">
-            <circle r="31"/>
-            <path d="M-14 -8h11l5 5h12v18h-28zM2 -2l10-5v18L2 6z"/>
-          </g>
-          <g class="flow-node" transform="translate(300 118)">
-            <circle r="31"/>
-            <rect x="-12" y="-12" width="24" height="24" rx="4"/>
-            <path d="M-17 -7h5m-5 7h5m-5 7h5m24-14h5m-5 7h5m-5 7h5M-7 -17v5m7-5v5m7-5v5m-14 24v5m7-5v5m7-5v5"/>
-          </g>
-          <g class="flow-node" transform="translate(500 118)">
-            <circle r="31"/>
-            <rect x="-11" y="-15" width="22" height="30" rx="3"/>
-            <path d="M-5 9h10"/>
-          </g>
-          <circle class="flow-packet" r="6" aria-hidden="true">
-            <animateMotion id="home-signal" begin="indefinite" dur="5.4s" repeatCount="indefinite" path="M100 118 C170 48 230 48 300 118 S430 188 500 118"/>
-          </circle>
-        </svg>
-        <ol class="motion-steps" aria-label="Engineering workflow">
-          <li><strong>See</strong><span>Computer vision</span></li>
-          <li><strong>Optimize</strong><span>GPU acceleration</span></li>
-          <li><strong>Deploy</strong><span>Edge AI</span></li>
-        </ol>
-      </figure>
     </div>
     <dl class="ledger" aria-label="Research and experience">
       <div><dt>Citations</dt><dd>142</dd></div>
@@ -333,31 +292,6 @@
         'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'
       });
     });
-  })();
-</script>
-<script>
-  // Animate the SVG signal only while the homepage graphic is visible.
-  (function(){
-    var figure=document.querySelector('.hero-motion');
-    var signal=document.getElementById('home-signal');
-    if(!figure || !signal || !('IntersectionObserver' in window)) return;
-    var reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-    var visible=false, playing=false;
-    function update(){
-      var next=visible && !document.hidden && !reduced.matches;
-      if(next===playing) return;
-      playing=next;
-      figure.classList.toggle('is-running', next);
-      if(next && signal.beginElement) signal.beginElement();
-      else if(!next && signal.endElement) signal.endElement();
-    }
-    var observer=new IntersectionObserver(function(entries){
-      visible=!!(entries[0] && entries[0].isIntersecting);
-      update();
-    }, {threshold:0.15});
-    observer.observe(figure);
-    document.addEventListener('visibilitychange', update);
-    if(reduced.addEventListener) reduced.addEventListener('change', update);
   })();
 </script>
 </body>
