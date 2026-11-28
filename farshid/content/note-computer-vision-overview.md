@@ -9,7 +9,7 @@ Overview of Dr. Farshid Pirahansiah's computer vision and AI expertise: 3D visio
 
 # Dr. Farshid Pirahansiah
 
-Computer Vision Research Engineer & Technical Lead | Berlin, Germany
+Computer Vision Research Engineer & Technical Lead | Germany
 
 ## About Me
 

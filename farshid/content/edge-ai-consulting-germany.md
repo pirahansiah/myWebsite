@@ -10,7 +10,7 @@ translation: edge-ai-beratung
 
 # Computer Vision & Edge AI Expertise in Germany
 
-I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Berlin, Germany**, and currently **looking for my next engineering role in Germany** — Berlin and nationwide, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
+I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Germany**, and currently **looking for my next engineering role in Germany** — nationwide in Germany, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
 
 The work below is what I bring to an engineering team: a model, a board, a deadline, and something that is too slow, too hot, or not reproducible on the hardware that has to ship. *Deutschsprachige Zusammenfassung:*
 [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).
@@ -101,7 +101,7 @@ few hundred kilobytes.
 
 ## Location & availability
 
-- **Based in Berlin, Germany** — open to roles in Berlin and anywhere in Germany.
+- **Based in Germany** — open to roles in Germany.
 - **Available immediately**, on-site, hybrid or remote.
 
 ## Credentials

@@ -5,7 +5,7 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 12:43:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 12:49:40 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
 <item>
@@ -45,6 +45,15 @@
 <category>Publications</category>
 </item>
 <item>
+<title>Contact</title>
+<link>https://pirahansiah.com/farshid/content/contact/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/contact/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Dr. Farshid Pirahansiah — computer vision &amp; edge AI engineer.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Site</category>
+</item>
+<item>
 <title>RISC-V for AI</title>
 <link>https://pirahansiah.com/farshid/content/course-risc-v/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-risc-v/</guid>
@@ -52,6 +61,15 @@
 <description>RISC-V for edge AI: the open instruction set, the cores and boards that matter for embedded inference (ESP32-C3/C6, K210/K230, VisionFive 2), the vector…</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Courses</category>
+</item>
+<item>
+<title>Crypto Payments — Support</title>
+<link>https://pirahansiah.com/farshid/content/crypto/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/crypto/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Support Dr. Farshid Pirahansiah&#x27;s open-source computer vision and edge AI work with cryptocurrency. Bitcoin, Ethereum, Solana, Base and BNB Smart Chain…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
 </item>
 <item>
 <title>Computer Vision &amp; Edge AI in Deutschland — Offen für Stellen</title>
@@ -94,7 +112,7 @@
 <link>https://pirahansiah.com/farshid/content/job-germany/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/job-germany/</guid>
 <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — Berlin and nationwide. 10+ years, available…</description>
+<description>Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — nationwide. 10+ years, available immediately.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
 </item>
@@ -117,6 +135,15 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
+<title>MetaMask — Connect &amp; Receive</title>
+<link>https://pirahansiah.com/farshid/content/metamask/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/metamask/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
 <title>Computer Vision</title>
 <link>https://pirahansiah.com/farshid/content/note-computer-vision-overview/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-computer-vision-overview/</guid>
@@ -133,6 +160,33 @@
 <description>Mentoring, project coaching and consulting for computer vision and edge AI engineers and teams — and the free resources I hand out along the way.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Privacy</title>
+<link>https://pirahansiah.com/farshid/content/privacy/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/privacy/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>pirahansiah.com is a wholly static site. There are no analytics scripts, no cookies, no trackers, and no server-side logging of personal data.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Site</category>
+</item>
+<item>
+<title>The New Era of Research Tools — Comprehensive Presentation</title>
+<link>https://pirahansiah.com/farshid/content/research-tools/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/research-tools/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>The new era of research tools: from passive chat to autonomous agents, AI illustration, verifiable citation finders, second brains, and agent swarms…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Talks &amp; Presentations</category>
+</item>
+<item>
+<title>Terms of Service</title>
+<link>https://pirahansiah.com/farshid/content/terms/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/terms/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Terms of service for pirahansiah.com: acceptable use of the content, intellectual property notice, disclaimers, and contact information.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
 </item>
 <item>
 <title>Complete Portfolio</title>
@@ -176,60 +230,6 @@
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/esp32-c3-oled/</guid>
 <pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
 <description>A $3 ESP32-C3 with an onboard 72x40 OLED, four firmwares built on it — an icon slideshow, a status-LED diagnostic, a BLE HID mouse that scrolls for you…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Games</title>
-<link>https://pirahansiah.com/farshid/content/game/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/game/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Play Snake, Flappy Bird and 2048 — classic arcade games in your browser or as a Telegram Mini App. High scores, haptics and a share button.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Solana Arcade — Snake &amp; Tetris</title>
-<link>https://pirahansiah.com/farshid/content/solana-games/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/solana-games/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>Play Snake and Tetris in your browser, connect a Phantom wallet, and sign your high score as a cryptographic proof on Solana. No install, no account, runs…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>HTML motion graphic</title>
-<link>https://pirahansiah.com/farshid/projects/html-motion-graphic/README.html</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/projects/html-motion-graphic/README.html</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>A standalone, dependency-free motion graphic index for the pages on pirahansiah.com. The SVG constellation, topic filters, search, selected-page…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Projects</category>
-</item>
-<item>
-<title>Markdown Motion Studio</title>
-<link>https://pirahansiah.com/farshid/projects/md-motion-studio/README.html</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/projects/md-motion-studio/README.html</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>mastermotion.py generates short, silent MP4 treatments from pages in farshid/content/: a 2D concept map, an editorial motion-graphic, and a perspective 3D…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Projects</category>
-</item>
-<item>
-<title>Cable Hub</title>
-<link>https://pirahansiah.com/farshid/content/cable-hub/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/cable-hub/</guid>
-<pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
-<description>Practical cabling notes for a laptop, a Windows PC and a Mac cluster: where Thunderbolt 5 (and USB4/Intel RDMA) actually pays off for multi-camera capture…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU</title>
-<link>https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/</guid>
-<pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
-<description>How to give Hermes Agent a fully local model on an old, GPU-less, under-8 GB machine: a 949 MB 1-bit 4B model, the fork&#x27;s llama-server, a q4_0 KV cache at…</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
 </item>

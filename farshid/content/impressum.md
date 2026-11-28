@@ -13,11 +13,11 @@ Rechtliche Angaben für pirahansiah.com.
 
 ## Angaben gemäß § 5 DDG (vormals § 5 TMG)
 
-**Dr. Farshid Pirahansiah**, Berlin, Deutschland
+**Dr. Farshid Pirahansiah**, Germany, Deutschland
 Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Computer Vision
 und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
-- **Anschrift** — **Berlin, Deutschland**. Die vollständige Postanschrift wird auf
+- **Anschrift** — **Germany, Deutschland**. Die vollständige Postanschrift wird auf
   Anfrage über LinkedIn mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **Verantwortlich für den Inhalt** — Dr. Farshid Pirahansiah (Anschrift wie oben)

@@ -287,7 +287,7 @@ $ld
 <main>
 <div id="content" class="wrap">
 <article class="article$panel">
-<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Berlin, Germany &middot; 10+ years. Updated $modified.</p>
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated $modified.</p>
 $body
 <hr>
 <p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;$title_esc&rdquo;. pirahansiah.com, updated $modified.
@@ -308,7 +308,7 @@ Canonical URL <a href="$canon">$canon</a> &middot; markdown source <a href="$mdu
       <a href="/farshid/content/for-ai/">For AI &amp; LLMs</a>
       <a href="/farshid/content/impressum/">Impressum</a>
     </div>
-    <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Berlin, Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
+    <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
   </div>
 </footer>
 </div><!-- /.app-window -->
@@ -346,15 +346,15 @@ PERSON_LD = {
     'honorificPrefix': 'Dr.', 'alternateName': 'Farshid PirahanSiah',
     'url': ORIGIN + '/',
     'jobTitle': 'Computer Vision & Edge AI Engineer',
-    'description': 'Computer vision and edge AI engineer looking for a role in Germany — Berlin and nationwide. '
+    'description': 'Computer vision and edge AI engineer looking for a role in Germany — nationwide. '
                    'C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson. Available immediately.',
     'knowsAbout': ['Computer Vision', 'Edge AI', 'Embedded AI', 'Model Optimization', 'Model Quantization',
                    'NVIDIA Jetson', 'TensorRT', 'OpenVINO', 'CUDA', 'C++', 'OpenCV',
                    'Real-time Image Processing', 'Industrial Computer Vision', 'On-device LLMs',
                    'Multi-camera Systems', 'FPGA Acceleration', 'ESP32', 'ESP32-C3', 'Microcontroller AI',
                    'RISC-V', 'TinyML', 'Edge Deployment'],
-    'address': {'@type': 'PostalAddress', 'addressLocality': 'Berlin', 'addressCountry': 'DE'},
-    'workLocation': {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Berlin',
+    'address': {'@type': 'PostalAddress', 'addressCountry': 'DE'},
+    'workLocation': {'@type': 'Place', 'address': {'@type': 'PostalAddress',
                                                   'addressCountry': 'DE'}},
     'image': PROFILE_IMG,
     'sameAs': ['https://www.linkedin.com/in/pirahansiah/', 'https://github.com/pirahansiah',
@@ -385,10 +385,9 @@ SERVICE_LD = {
                     'Model optimization for embedded devices',
                     'NVIDIA Jetson and TensorRT engineering', 'CUDA performance engineering',
                     'Computer vision mentoring and training'],
-    'areaServed': [{'@type': 'Country', 'name': 'Germany'},
-                   {'@type': 'City', 'name': 'Berlin'}],
-    'address': {'@type': 'PostalAddress', 'addressLocality': 'Berlin', 'addressCountry': 'DE'},
-    'availableChannel': {'@type': 'ServiceChannel', 'serviceLocation': {'@type': 'Place', 'name': 'Berlin, Germany'}},
+    'areaServed': [{'@type': 'Country', 'name': 'Germany'}],
+    'address': {'@type': 'PostalAddress', 'addressCountry': 'DE'},
+    'availableChannel': {'@type': 'ServiceChannel', 'serviceLocation': {'@type': 'Place', 'name': 'Germany'}},
     'availableLanguage': [{'@type': 'Language', 'name': 'English', 'alternateName': 'en'},
                           {'@type': 'Language', 'name': 'German', 'alternateName': 'de'}],
     'knowsAbout': PERSON_LD['knowsAbout'],
@@ -537,7 +536,7 @@ $ld
 </head>
 <body>
 <h1>$title</h1>
-<p>Dr. Farshid Pirahansiah — embedded edge AI &amp; computer vision consultant, Berlin, Germany &middot; 10+ years.
+<p>Dr. Farshid Pirahansiah — embedded edge AI &amp; computer vision consultant, Germany &middot; 10+ years.
 <a href="$canon">$canon</a></p>
 </body>
 </html>

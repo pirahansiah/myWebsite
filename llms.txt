@@ -80,7 +80,7 @@ Every page below links to its canonical HTML page: the full text, readable witho
 - [MetaMask — Connect & Receive](https://pirahansiah.com/farshid/content/metamask/): Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page.
 - [Mind Map: Orchestrating AI Agents](https://pirahansiah.com/farshid/content/note-llm-agents/): Mind map and guide to orchestrating multiple AI agents for complex task completion using LLMs.
 - [MLX, CoreML, and Metal for Apple Silicon](https://pirahansiah.com/farshid/content/note-apple-ml/): Guide to Numba JIT, PyCUDA-to-Metal transition, CoreML conversion, and MLX framework on Apple Silicon.
-- [Open to Work in Germany — Computer Vision & Edge AI Engineer](https://pirahansiah.com/farshid/content/job-germany/): Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — Berlin and nationwide. 10+ years, available…
+- [Open to Work in Germany — Computer Vision & Edge AI Engineer](https://pirahansiah.com/farshid/content/job-germany/): Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — nationwide. 10+ years, available immediately.
 - [Optical Flow: Challenges and Solutions](https://pirahansiah.com/farshid/content/note-optical-flow/): Comprehensive guide to optical flow challenges including illumination changes, occlusions, fast motion, and their solutions.
 - [Product — Embedded CV & Edge AI](https://pirahansiah.com/farshid/content/product/): Embedded computer vision and edge AI systems portfolio.
 - [Prompt Engineering Templates](https://pirahansiah.com/farshid/content/note-prompt-templates/): Reusable prompt templates for text simplification, mind maps, and structured content processing.

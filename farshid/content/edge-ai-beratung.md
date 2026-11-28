@@ -10,7 +10,7 @@ translation: edge-ai-consulting-germany
 
 # Computer Vision & Edge AI in Deutschland — offen für Stellen
 
-Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Berlin, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Berlin und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
+Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Germany, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Germany und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 
 Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, eine Platine, ein Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware nicht reproduzierbar läuft. *English version:* [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).
 
@@ -92,7 +92,7 @@ paar hundert Kilobyte beträgt.
 
 ## Standort & Verfügbarkeit
 
-- **Ansässig in Berlin, Deutschland** — offen für Stellen in Berlin und bundesweit.
+- **Ansässig in Germany, Deutschland** — offen für Stellen in Germany und bundesweit.
 - **Sofort verfügbar**, vor Ort, hybrid oder remote.
 
 ## Nachweise

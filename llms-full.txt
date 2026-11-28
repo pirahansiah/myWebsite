@@ -280,7 +280,7 @@ The single index of everything on pirahansiah.com — every publication, course,
 ## Contact
 URL: https://pirahansiah.com/farshid/content/contact/
 Markdown source: https://pirahansiah.com/farshid/content/contact.md
-Cite as: Pirahansiah, F. "Contact". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/contact/
+Cite as: Pirahansiah, F. "Contact". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/contact/
 
 # Contact
 
@@ -457,7 +457,7 @@ Something out of date, mis-attributed, or missing? Reach me on LinkedIn: **https
 ## Privacy
 URL: https://pirahansiah.com/farshid/content/privacy/
 Markdown source: https://pirahansiah.com/farshid/content/privacy.md
-Cite as: Pirahansiah, F. "Privacy". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/privacy/
+Cite as: Pirahansiah, F. "Privacy". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/privacy/
 
 # Privacy
 
@@ -12410,7 +12410,7 @@ Cite as: Pirahansiah, F. "About Me". pirahansiah.com, updated 2026-11-28. https:
 
 # About Me
 
-<div class="hub-lead hub-lead-about"><strong>The person behind the work.</strong> 10+ years across computer vision research, embedded systems and edge AI — from camera calibration and patents to production vision pipelines on Jetson, CUDA and microcontrollers. Based in Berlin, Germany.</div>
+<div class="hub-lead hub-lead-about"><strong>The person behind the work.</strong> 10+ years across computer vision research, embedded systems and edge AI — from camera calibration and patents to production vision pipelines on Jetson, CUDA and microcontrollers. Based in Germany.</div>
 
 <div class="hub-stats"><span><b>10+</b> years in the field</span><span><b>21</b> research outputs</span><span><b>3</b> patents</span><span><b>142</b> citations · h-index 8</span></div>
 
@@ -12420,7 +12420,7 @@ Cite as: Pirahansiah, F. "About Me". pirahansiah.com, updated 2026-11-28. https:
 |---|---|---|
 | 2024–2027 | Senior C++ Computer Vision Engineer, Heidelberg | Real-time multi-camera vision, interaction, embedded AI |
 | 2021–2024 | Technical Lead, R&D Medical Image Processing, Teltow | Ophthalmological imaging, R&D |
-| 2019–2021 | Computer Vision Research Engineer, Berlin | Edge tracking, IoT, AWS inference |
+| 2019–2021 | Computer Vision Research Engineer, Germany | Edge tracking, IoT, AWS inference |
 | 2016–2019 | Senior Researcher, Computer Vision & Deep Learning, Kuala Lumpur | Facial analysis, smart parking, video analytics |
 | 2012–2015 | Ph.D. Fellow / Teaching Assistant, UKM | Research and teaching in CV and OpenCV |
 
@@ -12462,7 +12462,7 @@ Reported research output: 21 items — 3 patents, 2 book chapters, 6 journal art
 
 ## Looking for a role in Germany
 
-I am currently looking for my next computer vision / edge AI engineering role — Berlin and anywhere in Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
+I am currently looking for my next computer vision / edge AI engineering role — Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
 
 **Looking for tutorials and course material instead?** Go to the [Knowledge Library](/farshid/content/learn.md) — LLMs, courses, conferences, books and notes, organized as source material for posts and tutorials.
 
@@ -14161,7 +14161,7 @@ Overview of Dr. Farshid Pirahansiah's computer vision and AI expertise: 3D visio
 
 # Dr. Farshid Pirahansiah
 
-Computer Vision Research Engineer & Technical Lead | Berlin, Germany
+Computer Vision Research Engineer & Technical Lead | Germany
 
 ## About Me
 
@@ -14255,7 +14255,7 @@ I offer personalized coaching, tutoring, and consulting in computer vision and A
 ## Crypto Payments — Support
 URL: https://pirahansiah.com/farshid/content/crypto/
 Markdown source: https://pirahansiah.com/farshid/content/crypto.md
-Cite as: Pirahansiah, F. "Crypto Payments — Support". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/crypto/
+Cite as: Pirahansiah, F. "Crypto Payments — Support". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/crypto/
 
 > **Crypto Payments** — Support open-source computer vision and edge AI work with cryptocurrency. — https://pirahansiah.com/crypto/
 Support Dr. Farshid Pirahansiah's open-source computer vision and edge AI work with cryptocurrency. Bitcoin, Ethereum, Solana, Base and BNB Smart Chain wallet addresses.
@@ -16740,7 +16740,7 @@ All components run locally without any cloud services, online dependencies, or A
 ## MetaMask — Connect & Receive
 URL: https://pirahansiah.com/farshid/content/metamask/
 Markdown source: https://pirahansiah.com/farshid/content/metamask.md
-Cite as: Pirahansiah, F. "MetaMask — Connect & Receive". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/metamask/
+Cite as: Pirahansiah, F. "MetaMask — Connect & Receive". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/metamask/
 
 > **MetaMask Connect** — Connect your wallet, receive, or send crypto automatically. — https://pirahansiah.com/metamask/
 Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page.
@@ -17045,7 +17045,7 @@ Cite as: Pirahansiah, F. "Open to Work in Germany — Computer Vision & Edge AI 
 
 # Open to Work in Germany
 
-<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Berlin, open to roles in Berlin and across Germany, available immediately.</div>
+<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Germany, open to roles across Germany, available immediately.</div>
 
 ## What I do
 
@@ -17061,7 +17061,7 @@ I build computer-vision and AI systems that survive contact with real hardware: 
 
 ## Roles I am open to
 
-Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany, Berlin included, on-site or hybrid.
+Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany included, on-site or hybrid.
 
 ## Evidence
 
@@ -19884,7 +19884,7 @@ You need to carefully manage two variables: dilution and cash runway.
    - Enough time to reach the next milestone without fundraising distractions.
    - Avoid raising too much too early, especially if your valuation is still developing.
 
-**Example for Germany**: If your Berlin-based SaaS startup needs €1.5 million for 18 months to double MRR and expand to DACH markets, raising that at a €6 million pre-money valuation would lead to 20% dilution. Raising more now (e.g., €3 million) could lead to over 30% dilution and might not be necessary yet.
+**Example for Germany**: If your Germany-based SaaS startup needs €1.5 million for 18 months to double MRR and expand to DACH markets, raising that at a €6 million pre-money valuation would lead to 20% dilution. Raising more now (e.g., €3 million) could lead to over 30% dilution and might not be necessary yet.
 
 ### Step 3: Justify Your Valuation
 
@@ -20132,7 +20132,7 @@ Founding a startup with family might sound ideal—built-in trust, shared values
 
 **Case Study: A Weekend That Derailed a Startup**
 
-At a Berlin-based AI startup, a husband-and-wife co-founding team held a Friday all-hands meeting, setting a clear directive: the entire team would focus on “Initiative A” in the coming week. The team left aligned, energized, and prepared.
+At a Germany-based AI startup, a husband-and-wife co-founding team held a Friday all-hands meeting, setting a clear directive: the entire team would focus on “Initiative A” in the coming week. The team left aligned, energized, and prepared.
 
 But over the weekend, the founders—discussing strategy at home—shifted course. By Monday morning, without consulting the team, they announced a sudden pivot to “Initiative B.” Confusion ensued.
 
@@ -20198,7 +20198,7 @@ Startups thrive on trust, momentum, and clarity. Founding with family doesn’t 
 - **EXIST Business Startup Grant** – www.exist.de
 - **German Accelerator Programs** – www.germanaccelerator.com
 - **Fraunhofer Venture** – www.venture.fraunhofer.de
-- **Berlin Founders Fund** – www.berlinfoundersfund.com
+- **Germany Founders Fund** – www.berlinfoundersfund.com
 
 ## Mind Map Visualization
 
@@ -20322,7 +20322,7 @@ If your product is currently a Booster, try to find deeper user pain or add feat
    - [Artikel über Problem-Solution-Fit](https://www.gruenderszene.de/lexikon/begriffe/problem-solution-fit)
    - Praxisnahe Tipps zur Erkennung echter Marktbedürfnisse
 
-3. **Hochschule für Wirtschaft und Recht Berlin**
+3. **Hochschule für Wirtschaft und Recht Germany**
    - [Entrepreneurship-Center](https://www.hwr-berlin.de/forschung/forschungsprofil/entrepreneurship/)
    - Forschungsberichte zur Produktvalidierung
 
@@ -20772,7 +20772,7 @@ Those who answer that question best will shape the future of venture—leaner, f
    - [AI-Ökosystem in Deutschland](https://deutschestartups.org/themen/ki/)
    - Berichte über die Entwicklung des deutschen KI-Startup-Ökosystems
 
-8. **Berlin Institute for the Foundations of Learning and Data (BIFOLD)**
+8. **Germany Institute for the Foundations of Learning and Data (BIFOLD)**
    - [KI-Forschung und Anwendung](https://bifold.berlin/)
    - Wissenschaftliche Perspektiven zu KI-Produktivitätssteigerungen
 
@@ -21141,7 +21141,7 @@ In 2025, raising money is still one of the hardest parts of building a startup. 
    - [Artikel zur Startup-Finanzierung](https://www.gruenderszene.de/themen/finanzierung)
    - Aktuelle Entwicklungen und Erfahrungsberichte
 
-7. **Berlin Valley**
+7. **Germany Valley**
    - [Investor-Relations für Startups](https://berlinvalley.com/category/funding/)
    - Einblicke in die deutsche Venture-Capital-Szene
 
@@ -21352,7 +21352,7 @@ By clearly defining your goals, using modern tools, and building trust within th
    - [Angel Investing in Deutschland](https://www.business-angels.de/)
    - Verbindung zu frühen Investoren und Pre-Seed-Deals
 
-7. **Berlin Valley**
+7. **Germany Valley**
    - [Trends im deutschen VC-Markt](https://berlinvalley.com/)
    - Aktuelle Entwicklungen in der deutschen Startup-Landschaft
 
@@ -21458,7 +21458,7 @@ Ignite is a self-paced startup training program designed to guide entrepreneurs 
    - [KI-Forschung und Anwendung](https://appliedai.de/resources/)
    - Ressourcen zur praktischen Umsetzung von KI in deutschen Unternehmen
 
-6. **Berlin Institute for the Foundations of Learning and Data (BIFOLD)**
+6. **Germany Institute for the Foundations of Learning and Data (BIFOLD)**
    - [KI-Forschungstrends](https://bifold.berlin/news/)
    - Wissenschaftliche Perspektiven zur KI-Entwicklung in Deutschland
 
@@ -21811,7 +21811,7 @@ After all, in AI as in any tech field, building a lasting advantage usually depe
    - [Praxisorientierte KI-Forschung](https://www.dfki.de/web/forschung/projekte-publikationen)
    - Anwendungsorientierte Forschung zu KI-Technologien
 
-6. **Berlin Institute for the Foundations of Learning and Data (BIFOLD)**
+6. **Germany Institute for the Foundations of Learning and Data (BIFOLD)**
    - [Grundlagenforschung und Anwendung](https://bifold.berlin/research/)
    - Verbindung von Modellentwicklung und praktischen Anwendungen
 
@@ -22002,7 +22002,7 @@ By focusing on genuine connections and clear communication, you create the found
    - [Leitfaden für psychologisches Marketing](https://www.bvdw.org/publikationen/)
    - Praktische Tipps zur ethischen Anwendung von Psychologie in der Werbung
 
-3. **Hochschule für Wirtschaft und Recht Berlin**
+3. **Hochschule für Wirtschaft und Recht Germany**
    - [Marketing-Psychologie Kurse](https://www.hwr-berlin.de/studium/studiengaenge/detail/marketingmanagement/)
    - Bildungsressourcen zu psychologischen Marketingstrategien
 
@@ -22215,7 +22215,7 @@ A metrics-driven approach ensures that you're growing in a sustainable way that'
    - [Startup-Bewertung und Kennzahlen](https://www.pwc.de/de/startups.html)
    - Professionelle Bewertungsmaßstäbe und Industriestandards
 
-8. **Berlin Valley**
+8. **Germany Valley**
    - [SaaS-Metrik-Benchmarks](https://berlinvalley.com/)
    - Vergleichswerte aus dem deutschen Startup-Ökosystem
 
@@ -22382,7 +22382,7 @@ Raising capital is not just about numbers—it's about strategy, timing, and mar
    - [Finanzierungsberatung für Gründer](https://www.ihk.de/themenfelder/innovation-und-umwelt/innovation/ihk-startup-initiative)
    - Kostenlose Beratungsangebote der Industrie- und Handelskammern
 
-8. **Berlin Valley**
+8. **Germany Valley**
    - [Bewertungstrends in der deutschen Startup-Szene](https://berlinvalley.com/category/funding/)
    - Aktuelle Einblicke in Bewertungen und Rundengröße im deutschen Ökosystem
 
@@ -22539,7 +22539,7 @@ The winning investors will be those who find the right balance between smart (ye
    - [Due-Diligence-Praktiken](https://www.htgf.de/de/blog/)
    - Einblicke in beschleunigte Prüfverfahren von Deutschlands führendem Seed-Investor
 
-4. **Berlin Valley**
+4. **Germany Valley**
    - [Angel-Investment-Trends in Deutschland](https://berlinvalley.com/category/funding/)
    - Aktuelle Entwicklungen in der deutschen Startup-Finanzierungslandschaft
 
@@ -23545,7 +23545,7 @@ You need to carefully manage two variables: dilution and cash runway.
    * Enough time to reach the next milestone without fundraising distractions
    * Avoid raising too much too early, especially if your valuation is still developing
 
-**Example for Germany**: If your Berlin-based SaaS startup needs €1.5 million for 18 months to double Monthly Recurring Revenue (MRR) and expand to German-speaking countries, raising that at a €6 million pre-money valuation would lead to 20% dilution. Raising more now (e.g., €3 million) could lead to over 30% dilution and might not be necessary yet.
+**Example for Germany**: If your Germany-based SaaS startup needs €1.5 million for 18 months to double Monthly Recurring Revenue (MRR) and expand to German-speaking countries, raising that at a €6 million pre-money valuation would lead to 20% dilution. Raising more now (e.g., €3 million) could lead to over 30% dilution and might not be necessary yet.
 
 ### Step 3: Justify Your Valuation
 
@@ -23944,7 +23944,7 @@ By focusing on genuine connections and clear communication, you create the found
 ## Terms of Service
 URL: https://pirahansiah.com/farshid/content/terms/
 Markdown source: https://pirahansiah.com/farshid/content/terms.md
-Cite as: Pirahansiah, F. "Terms of Service". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/terms/
+Cite as: Pirahansiah, F. "Terms of Service". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/terms/
 
 > **Terms of Service** — Terms of Service — https://www.pirahansiah.com/terms/
 Terms of service for pirahansiah.com: acceptable use of the content, intellectual property notice, disclaimers, and contact information.
@@ -25278,7 +25278,7 @@ Cite as: Pirahansiah, F. "Computer Vision & Edge AI Expertise in Germany — Ope
 
 # Computer Vision & Edge AI Expertise in Germany
 
-I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Berlin, Germany**, and currently **looking for my next engineering role in Germany** — Berlin and nationwide, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
+I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Germany**, and currently **looking for my next engineering role in Germany** — nationwide in Germany, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
 
 The work below is what I bring to an engineering team: a model, a board, a deadline, and something that is too slow, too hot, or not reproducible on the hardware that has to ship. *Deutschsprachige Zusammenfassung:*
 [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).
@@ -25369,7 +25369,7 @@ few hundred kilobytes.
 
 ## Location & availability
 
-- **Based in Berlin, Germany** — open to roles in Berlin and anywhere in Germany.
+- **Based in Germany** — open to roles in Germany.
 - **Available immediately**, on-site, hybrid or remote.
 
 ## Credentials
@@ -25401,7 +25401,7 @@ Cite as: Pirahansiah, F. "Computer Vision & Edge AI in Deutschland — Offen fü
 
 # Computer Vision & Edge AI in Deutschland — offen für Stellen
 
-Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Berlin, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Berlin und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
+Ich bin **Dr. Farshid Pirahansiah** — Computer-Vision- und Edge-AI-Entwickler in **Germany, Deutschland**, und **auf der Suche nach meiner nächsten Entwicklerrolle in Deutschland**: Germany und bundesweit, vor Ort, hybrid oder remote, sofort verfügbar. **10+ Jahre** Berufserfahrung, **21 Publikationen**, **3 Patente**.
 
 Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, eine Platine, ein Termin — und ein System, das zu langsam, zu heiß oder auf der Zielhardware nicht reproduzierbar läuft. *English version:* [Computer Vision & Edge AI Expertise in Germany](/farshid/content/edge-ai-consulting-germany.md).
 
@@ -25483,7 +25483,7 @@ paar hundert Kilobyte beträgt.
 
 ## Standort & Verfügbarkeit
 
-- **Ansässig in Berlin, Deutschland** — offen für Stellen in Berlin und bundesweit.
+- **Ansässig in Germany, Deutschland** — offen für Stellen in Germany und bundesweit.
 - **Sofort verfügbar**, vor Ort, hybrid oder remote.
 
 ## Nachweise
@@ -25520,11 +25520,11 @@ Rechtliche Angaben für pirahansiah.com.
 
 ## Angaben gemäß § 5 DDG (vormals § 5 TMG)
 
-**Dr. Farshid Pirahansiah**, Berlin, Deutschland
+**Dr. Farshid Pirahansiah**, Germany, Deutschland
 Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Computer Vision
 und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
-- **Anschrift** — **Berlin, Deutschland**. Die vollständige Postanschrift wird auf
+- **Anschrift** — **Germany, Deutschland**. Die vollständige Postanschrift wird auf
   Anfrage über LinkedIn mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **Verantwortlich für den Inhalt** — Dr. Farshid Pirahansiah (Anschrift wie oben)
@@ -28802,7 +28802,7 @@ hermes skills list
 ## The New Era of Research Tools — Comprehensive Presentation
 URL: https://pirahansiah.com/farshid/content/research-tools/
 Markdown source: https://pirahansiah.com/farshid/content/research-tools.md
-Cite as: Pirahansiah, F. "The New Era of Research Tools — Comprehensive Presentation". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/content/research-tools/
+Cite as: Pirahansiah, F. "The New Era of Research Tools — Comprehensive Presentation". pirahansiah.com, updated 2026-11-28. https://pirahansiah.com/farshid/content/research-tools/
 
 # Research Tools — Talks, Presentations &amp; Keynotes
 

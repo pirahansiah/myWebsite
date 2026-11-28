@@ -7,7 +7,7 @@ description: "Dr. Farshid Pirahansiah — 10+ years in computer vision and edge 
 
 # About Me
 
-<div class="hub-lead hub-lead-about"><strong>The person behind the work.</strong> 10+ years across computer vision research, embedded systems and edge AI — from camera calibration and patents to production vision pipelines on Jetson, CUDA and microcontrollers. Based in Berlin, Germany.</div>
+<div class="hub-lead hub-lead-about"><strong>The person behind the work.</strong> 10+ years across computer vision research, embedded systems and edge AI — from camera calibration and patents to production vision pipelines on Jetson, CUDA and microcontrollers. Based in Germany.</div>
 
 <div class="hub-stats"><span><b>10+</b> years in the field</span><span><b>21</b> research outputs</span><span><b>3</b> patents</span><span><b>142</b> citations · h-index 8</span></div>
 
@@ -17,7 +17,7 @@ description: "Dr. Farshid Pirahansiah — 10+ years in computer vision and edge 
 |---|---|---|
 | 2024–2027 | Senior C++ Computer Vision Engineer, Heidelberg | Real-time multi-camera vision, interaction, embedded AI |
 | 2021–2024 | Technical Lead, R&D Medical Image Processing, Teltow | Ophthalmological imaging, R&D |
-| 2019–2021 | Computer Vision Research Engineer, Berlin | Edge tracking, IoT, AWS inference |
+| 2019–2021 | Computer Vision Research Engineer, Germany | Edge tracking, IoT, AWS inference |
 | 2016–2019 | Senior Researcher, Computer Vision & Deep Learning, Kuala Lumpur | Facial analysis, smart parking, video analytics |
 | 2012–2015 | Ph.D. Fellow / Teaching Assistant, UKM | Research and teaching in CV and OpenCV |
 
@@ -59,6 +59,6 @@ Reported research output: 21 items — 3 patents, 2 book chapters, 6 journal art
 
 ## Looking for a role in Germany
 
-I am currently looking for my next computer vision / edge AI engineering role — Berlin and anywhere in Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
+I am currently looking for my next computer vision / edge AI engineering role — Germany, on-site or hybrid, available immediately. See the [job search page](/farshid/content/job-germany.md) for the role types and areas of work, or the [full CV](/farshid/content/computer-vision.md) and [contact page](/farshid/content/contact.md).
 
 **Looking for tutorials and course material instead?** Go to the [Knowledge Library](/farshid/content/learn.md) — LLMs, courses, conferences, books and notes, organized as source material for posts and tutorials.

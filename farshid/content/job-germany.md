@@ -2,12 +2,12 @@
 layout: farshid_default
 title: "Open to Work in Germany — Computer Vision & Edge AI Engineer"
 permalink: /job-germany/
-description: "Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — Berlin and nationwide. 10+ years, available immediately."
+description: "Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — nationwide. 10+ years, available immediately."
 ---
 
 # Open to Work in Germany
 
-<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Berlin, open to roles in Berlin and across Germany, available immediately.</div>
+<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Germany, open to roles across Germany, available immediately.</div>
 
 ## What I do
 
@@ -23,7 +23,7 @@ I build computer-vision and AI systems that survive contact with real hardware: 
 
 ## Roles I am open to
 
-Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany, Berlin included, on-site or hybrid.
+Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany included, on-site or hybrid.
 
 ## Evidence
 
