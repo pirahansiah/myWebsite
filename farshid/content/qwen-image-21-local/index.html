@@ -361,9 +361,9 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-27.</p>
-<h1 id="qwen-image-21-on-an-8-gb-laptop-gpu-install-configure-and-the-one-node-that-broke-it">Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</h1>
-<p>This page records the full setup, configuration, and testing of <strong>Qwen-Image-2.1</strong> as a local text-to-image generator on a Windows laptop with an 8 GB GPU. It ends with a working one-command script that turns a text file into an image.</p>
-<p>It also records a failure worth reading. The pipeline loaded without error, ran to completion in 120 seconds, and produced pure noise on every prompt. The cause was one wrong node type. The diagnosis is included because the same class of error will appear in other GGUF-plus-safetensors pipelines.</p>
+<h1 id="qwen-image-21-on-an-8-gb-laptop-gpu-install-configure-and-the-one-node-that-broke-it"><a href="https://en.wikipedia.org/wiki/Qwen">Qwen-Image</a>-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</h1>
+<p>This page records the full setup, configuration, and testing of <strong><a href="https://qwenlm.github.io/">Qwen-Image</a>-2.1</strong> as a local text-to-image generator on a Windows laptop with an 8 GB GPU. It ends with a working one-command script that turns a text file into an image.</p>
+<p>It also records a failure worth reading. The pipeline loaded without error, ran to completion in 120 seconds, and produced pure noise on every prompt. The cause was one wrong node type. The diagnosis is included because the same class of error will appear in other <a href="https://github.com/ggml-org/ggml">GGUF</a>-plus-safetensors pipelines.</p>
 <p>The companion page for language models on the same hardware is <a href="https://pirahansiah.com/farshid/content/localAI/">Tips and tricks to run a local model for Hermes Agent on your laptop</a>.</p>
 <h2 id="the-target-hardware">The target hardware</h2>
 <table>
@@ -384,7 +384,7 @@
 </tr>
 <tr>
 <td>Driver</td>
-<td>596.08, CUDA 13.2 capable</td>
+<td>596.08, <a href="https://en.wikipedia.org/wiki/CUDA">CUDA</a> 13.2 capable</td>
 </tr>
 <tr>
 <td>RAM</td>
@@ -450,7 +450,7 @@
 <tr>
 <td><code>qwen-image-2.1-Q4_K_M.gguf</code></td>
 <td>4.29 GiB</td>
-<td>the transformer</td>
+<td>the <a href="https://en.wikipedia.org/wiki/Transformer_(deep_learning)">transformer</a></td>
 </tr>
 <tr>
 <td><code>qwen3vl_8b_int8_convrot.safetensors</code></td>
@@ -483,7 +483,7 @@
     output\                           &lt;- images land here
     server.log
 </code></pre>
-<p>A file named <code>extra_model_paths.yaml</code> in the ComfyUI folder points ComfyUI at <code>D:\ollama\qwen-image-2.1</code>, so the 14 GB of weights are not duplicated into the ComfyUI tree.</p>
+<p>A file named <code>extra_model_paths.yaml</code> in the <a href="https://www.comfy.org/">ComfyUI</a> folder points ComfyUI at <code>D:\ollama\qwen-image-2.1</code>, so the 14 GB of weights are not duplicated into the ComfyUI tree.</p>
 <h3 id="the-archgguf-file">The <code>-arch.gguf</code> file</h3>
 <p>The downloaded GGUF had no <code>general.architecture</code> key in its header. ComfyUI's GGUF loader reads that key to identify the model. Without it, the loader falls back to guessing from tensor names and logs a compatibility-mode warning.</p>
 <p>The fix is to declare the key. A two-key header was written for <code>general.architecture = qwen_image21</code> and <code>general.name = qwen_image21</code>, producing the <code>-arch.gguf</code> file. Both files hold the same 297 tensors; only the header differs.</p>
@@ -493,7 +493,7 @@ r = GGUFReader(&quot;qwen-image-2.1-Q4_K_M-arch.gguf&quot;)
 print(r.fields[&quot;general.architecture&quot;])   # must print a ReaderField, not None
 </code></pre>
 <h2 id="install">Install</h2>
-<p>Python 3.11 virtual environment, then PyTorch with <strong>cu130</strong>.</p>
+<p><a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> 3.11 virtual environment, then PyTorch with <strong>cu130</strong>.</p>
 <pre><code class="language-bash">cd /d/ollama
 git clone https://github.com/comfyanonymous/ComfyUI comfyui
 cd comfyui
@@ -561,7 +561,7 @@ cd ..
 </thead>
 <tbody>
 <tr>
-<td>transformer</td>
+<td><a href="https://huggingface.co/docs/transformers/index">transformer</a></td>
 <td><code>UnetLoaderGGUF</code></td>
 <td><code>qwen-image-2.1-Q4_K_M-arch.gguf</code></td>
 </tr>
@@ -800,8 +800,8 @@ IMAGE: D:\ollama\comfyui\output\image_00001_.png
 <li>Licence: Qwen Research License. Commercial use requires separate permission from Qwen.</li>
 </ul>
 <hr>
-<p>(base) PS D:\ollama&gt; python ./gen.py
-prompt file : D:\ollama\im.txt
+<p>(base) PS D:[ollama](https://en.wikipedia.org/wiki/Ollama)&gt; python ./gen.py
+prompt file : D:[ollama](https://ollama.com/)\im.txt
 prompt      : a red apple on a wooden table, studio lighting, photorealistic
 size        : 1024x1024   steps: 25   cfg: 1.0   seed: 2042660899
 queued      : 

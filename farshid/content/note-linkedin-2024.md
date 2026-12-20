@@ -5,13 +5,13 @@ permalink: /notes/docs/linkedin-2024/
 description: "Highlights from 2024 LinkedIn posts covering camera calibration, C++, NVIDIA optimization, and robotics."
 ---
 
-> **Top LinkedIn Posts 2024** — Highlights from 2024 LinkedIn posts covering camera calibration, C++, NVIDIA optimization, and robotics. — https://www.pirahansiah.com/farshid/content/note-linkedin-2024.md
-Highlights from 2024 LinkedIn posts covering camera calibration, C++, NVIDIA optimization, and robotics.
+> **Top LinkedIn Posts 2024** — Highlights from 2024 LinkedIn posts covering [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning), [C++](https://en.wikipedia.org/wiki/C%2B%2B), NVIDIA optimization, and [robotics](https://en.wikipedia.org/wiki/Robotics). — https://www.pirahansiah.com/farshid/content/note-linkedin-2024.md
+Highlights from 2024 LinkedIn posts covering [camera calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html), [C++](https://isocpp.org/), NVIDIA optimization, and [robotics](https://www.ieee-ras.org/).
 
 
 
 
-Over the past year, my standout posts have featured camera calibration, Python, C++, OpenCV, NVIDIA optimizations, advanced C++ techniques, AI integration in robotics with LLMs, computer vision, and machine learning. Explore more: 
+Over the past year, my standout posts have featured camera calibration, Python, C++, OpenCV, NVIDIA optimizations, advanced C++ techniques, [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) integration in robotics with LLMs, [computer vision](https://en.wikipedia.org/wiki/Computer_vision), and machine learning. Explore more: 
 [Link](https://www.pirahansiah.com/farshid/content/note-linkedin-2024.md )
 
 # My Top LinkedIn Posts from the Past Year
@@ -33,7 +33,7 @@ Over the past year, my standout posts have featured camera calibration, Python, 
 
 [**Camera Calibration Post**](https://www.linkedin.com/posts/pirahansiah_camera-calibration-geometric-analysis-calibration-activity-7189576372879540225-z0Yk)
 
-In this post, I delved into advanced methods of camera calibration, focusing on geometric analysis and calibration patterns using tools like **MATLAB**, **Python**, and **OpenCV**. I highlighted a **C++** algorithm implemented for high-speed, high-accuracy corner detection within calibration patterns, emphasizing rotation and orientation. The process was further refined using subpixel accuracy and noise reduction techniques, enhancing precision in computer vision applications.
+In this post, I delved into advanced methods of camera calibration, focusing on geometric analysis and calibration patterns using tools like **MATLAB**, **Python**, and **OpenCV**. I highlighted a **C++** algorithm implemented for high-speed, high-accuracy corner detection within calibration patterns, emphasizing rotation and orientation. The process was further refined using subpixel accuracy and noise reduction techniques, enhancing precision in [computer vision](https://www.thecvf.com/) applications.
 
 ---
 
@@ -41,7 +41,7 @@ In this post, I delved into advanced methods of camera calibration, focusing on 
 
 [**Optimization Methods Post**](https://www.linkedin.com/posts/pirahansiah_optimizing-nvidia-gpus-for-deep-learning-activity-7241393350568820736-_xSd)
 
-Optimizing **NVIDIA GPUs** for deep learning has been a crucial topic, especially in multi-GPU setups. In this post, I explored how leveraging **CUDA** and **cuDNN** can lead to high-performance AI applications such as video analytics, face recognition, and smart systems. By optimizing GPU resources, we can achieve significant performance gains in complex computer vision tasks.
+Optimizing **NVIDIA GPUs** for deep learning has been a crucial topic, especially in multi-GPU setups. In this post, I explored how leveraging **CUDA** and **cuDNN** can lead to high-performance [AI](https://www.aaai.org/) applications such as video analytics, face recognition, and smart systems. By optimizing GPU resources, we can achieve significant performance gains in complex computer vision tasks.
 
 ---
 

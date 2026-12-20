@@ -323,27 +323,27 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>PSNR-based thresholding method for image segmentation in automated visual inspection.</p>
+<p><a href="https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio">PSNR</a>-based <a href="https://en.wikipedia.org/wiki/Thresholding_(image_processing)">thresholding</a> method for <a href="https://en.wikipedia.org/wiki/Image_segmentation">image segmentation</a> in automated visual inspection.</p>
 <p>PEAK_SIGNAL-TO-NOISE_RATIO_BASED_ON_THRESHOLD_METHOD_FOR_IMAGE_SEGMENTATION</p>
 <p>https://www.pirahansiah.com/notes/pubs/journals/PEAK_SIGNAL-TO-NOISE_RATIO_BASED_ON_THRESHOLD_METHOD_FOR_IMAGE_SEGMENTATION/</p>
 <p><a href="https://podcasters.spotify.com/pod/show/pirahansiah/episodes/PEAK-SIGNAL-TO-NOISE-RATIO-BASED-ON-THRESHOLD-METHOD-FOR-IMAGE-SEGMENTATION-e2prep9">spotify</a></p>
 <p><a href="http://www.jatit.org/volumes/Vol57No2/4Vol57No2.pdf">PDF Download</a></p>
 <p><img alt="PEAK SIGNAL-TO-NOISE RATIO BASED ON THRESHOLD METHOD FOR IMAGE SEGMENTATION" src="https://pirahansiah.com/farshid/content/psnr-threshold-segmentation.png"></p>
 <p><img src="https://pirahansiah.com/farshid/content/psnr-threshold-segmentation.png" alt="PEAK SIGNAL-TO-NOISE RATIO BASED ON THRESHOLD METHOD FOR IMAGE SEGMENTATION" style="max-width: 100%; height: auto;"></p>
-<h1 id="mind-map-peak-signal-to-noise-ratio-based-on-threshold-method-for-image-segmentation">Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for Image Segmentation</h1>
+<h1 id="mind-map-peak-signal-to-noise-ratio-based-on-threshold-method-for-image-segmentation">Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for <a href="https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html">Image Segmentation</a></h1>
 <h2 id="1-introduction">1. Introduction</h2>
 <ul>
-<li><strong>Importance of Thresholding</strong>: Separates objects from the background, crucial in image processing and pattern recognition.</li>
+<li><strong>Importance of <a href="https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html">Thresholding</a></strong>: Separates objects from the background, crucial in image processing and <a href="https://www.iapr.org/">pattern recognition</a>.</li>
 <li><strong>Types of Thresholding</strong>:</li>
 <li><strong>Single Thresholding</strong>: Produces binary images (0 and 1).</li>
 <li><strong>Multilevel Thresholding</strong>: Produces images with pixel values between 0 and 255.</li>
-<li><strong>Objective</strong>: Develop a new algorithm using Peak Signal-to-Noise Ratio (PSNR) for image segmentation.</li>
+<li><strong>Objective</strong>: Develop a new algorithm using Peak Signal-to-Noise Ratio (<a href="https://scikit-image.org/docs/stable/api/skimage.metrics.html">PSNR</a>) for image segmentation.</li>
 </ul>
 <h2 id="2-thresholding-techniques">2. Thresholding Techniques</h2>
 <h3 id="21-single-thresholding">2.1 Single Thresholding</h3>
 <ul>
 <li><strong>Definition</strong>: Uses a single threshold value to convert the image into binary.</li>
-<li><strong>Goal</strong>: Maximize segmentation accuracy and reduce storage requirements.</li>
+<li><strong>Goal</strong>: Maximize segmentation <a href="https://en.wikipedia.org/wiki/Accuracy_and_precision">accuracy</a> and reduce storage requirements.</li>
 <li><strong>Methods</strong>:</li>
 <li><strong>Kittler and Illingworth’s MET</strong>.</li>
 <li><strong>Potential Difference</strong>.</li>
@@ -361,7 +361,7 @@
 <li><strong>Goal</strong>: Selects peak threshold values based on object count.</li>
 <li><strong>Method</strong>: Abdullah’s Multi-Threshold Algorithm.</li>
 </ul>
-<h3 id="24-otsus-method">2.4 Otsu’s Method</h3>
+<h3 id="24-otsus-method">2.4 <a href="https://en.wikipedia.org/wiki/Otsu%27s_method">Otsu’s Method</a></h3>
 <ul>
 <li><strong>Definition</strong>: Unsupervised, nonparametric method for automatic threshold selection.</li>
 <li><strong>Goal</strong>: Maximizes the variance between classes to select optimal thresholds.</li>
@@ -395,7 +395,7 @@ where <code>MSE</code> is the mean squared error and <code>MAX</code> is the max
 <h2 id="5-application-areas">5. Application Areas</h2>
 <ul>
 <li><strong>Automated Visual Inspection</strong>.</li>
-<li><strong>License Plate Recognition</strong>.</li>
+<li><strong><a href="https://github.com/openalpr/openalpr">License Plate Recognition</a></strong>.</li>
 <li><strong>Handwritten Image Segmentation</strong>.</li>
 <li><strong>Image Processing in Mobile Devices</strong> (with resource limitations).</li>
 </ul>

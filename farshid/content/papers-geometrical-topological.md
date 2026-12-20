@@ -22,7 +22,7 @@ https://www.pirahansiah.com/notes/pubs/papers/An_evaluation_of_classification_te
 # An Evaluation of Classification Techniques Using Enhanced Geometrical Topological Feature Analysis
 
 ## 1. Introduction
-   - **Objective**: Evaluation of classification techniques for the Malaysian License Plate Recognition (LPR) system.
+   - **Objective**: Evaluation of classification techniques for the Malaysian [License Plate Recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) ([official](https://github.com/openalpr/openalpr)) (LPR) system.
    - **Applications of LPR**:
      - Law enforcement
      - Border protection
@@ -32,17 +32,17 @@ https://www.pirahansiah.com/notes/pubs/papers/An_evaluation_of_classification_te
 
 ## 2. Image Classification Techniques
    - **Artificial Immune Recognition System (AIRS)**:
-     - Mimics biological immune systems for pattern recognition.
-   - **Neural Networks (NN)**:
-     - Machine learning technique that models the human brain to classify images.
+     - Mimics biological immune systems for [pattern recognition](https://en.wikipedia.org/wiki/Pattern_recognition) ([official](https://www.iapr.org/)).
+   - **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) (NN)**:
+     - [Machine learning](https://scikit-learn.org/) technique that models the human brain to classify images.
    - **Bayesian Networks (BN)**:
      - Probabilistic graphical models to classify data based on probability distributions.
-   - **Support Vector Machine (SVM)**:
+   - **[Support Vector Machine](https://en.wikipedia.org/wiki/Support_vector_machine) (SVM)**:
      - Uses geometric representations to classify data.
 
 ## 3. Enhanced Geometrical Topological Feature Analysis
    - **Proposed Approach**:
-     - Focuses on improving image classification accuracy for Malaysian license plates.
+     - Focuses on improving image classification [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) for Malaysian license plates.
      - Uses topological features from license plate characters and numbers.
    - **Input Features**:
      - Character shapes
@@ -55,7 +55,7 @@ https://www.pirahansiah.com/notes/pubs/papers/An_evaluation_of_classification_te
 
 ## 5. Results
    - **Best Performing Technique**: Support Vector Machine (SVM)
-     - Outperforms AIRS, Neural Networks, and Bayesian Networks in accuracy for Malaysian LPR.
+     - Outperforms AIRS, [Neural Networks](https://pytorch.org/), and Bayesian Networks in accuracy for Malaysian LPR.
    - **Performance Factors**:
      - Environmental conditions (weather, lighting)
      - Character variability (font, size)

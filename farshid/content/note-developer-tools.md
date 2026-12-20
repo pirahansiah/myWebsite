@@ -7,13 +7,13 @@ description: "Curated developer tools, shell essentials, Docker tips, and GitHub
 
 # Developer Tools & Setup Guide
 
-Curated developer tools, shell essentials, Docker tips, and GitHub tricks.
+Curated developer tools, [shell](https://en.wikipedia.org/wiki/Unix_shell) essentials, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) tips, and [GitHub](https://en.wikipedia.org/wiki/GitHub) tricks.
 
 ## Recommended Tools
 
 - [NeoHtop](https://github.com/Abdenasser/neohtop) — Modern htop alternative
-- [Cap](https://github.com/CapSoftware/Cap) — Open source Loom alternative for screen recordings
-- [RustDesk](https://rustdesk.com/) — Open source remote desktop
+- [Cap](https://github.com/CapSoftware/Cap) — [Open source](https://en.wikipedia.org/wiki/Open-source_software) Loom alternative for screen recordings
+- [RustDesk](https://rustdesk.com/) — [Open source](https://opensource.org/) remote desktop
 - [Helix Editor](https://github.com/helix-editor/helix) — Post-modern modal editor
 - [Blender MCP](https://github.com/ahujasid/blender-mcp) — Blender + MCP integration
 - [RX Resume](https://rxresu.me/) — Resume builder
@@ -21,12 +21,12 @@ Curated developer tools, shell essentials, Docker tips, and GitHub tricks.
 - [CUDA Codes](https://github.com/Maharshi-Pandya/cudacodes) — CUDA flash attention algorithms
 - [Intel RealSense HDR](https://dev.intelrealsense.com/docs/high-dynamic-range-with-stereoscopic-depth-cameras) — HDR depth cameras
 - [Apple ML-GBC](https://github.com/apple/ml-gbc) — Apple ML framework
-- [Python CLI](https://github.com/mohsen12999/my-python-cli) — Python CLI tool
+- [Python CLI](https://github.com/mohsen12999/my-python-cli) — [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) CLI tool
 - [Data Structures for Image Processing](https://newsletter.francofernando.com/p/data-structures-for-image-processing) — Newsletter
 
 ---
 
-## Shell Essentials
+## [Shell](https://www.gnu.org/software/bash/) Essentials
 
 ### Echo & Variables
 - `echo "value is $foo"` → value is bar (variable expanded)
@@ -70,7 +70,7 @@ mcd () {
 source mcd.sh
 ```
 
-### Python One-Liner
+### [Python](https://www.python.org/) One-Liner
 ```python
 #!/usr/bin/env python
 import sys
@@ -94,7 +94,7 @@ for arg in reversed(sys.argv[1:]):
 
 ---
 
-## Docker Tips
+## [Docker](https://www.docker.com/) Tips
 
 ### Shrink WSL Disk
 ```bash
@@ -106,7 +106,7 @@ compact disk
 
 ---
 
-## GitHub Tips
+## [GitHub](https://github.com/) Tips
 
 ### Quick Access
 - Press `.` on any GitHub repo to open web-based VS Code editor

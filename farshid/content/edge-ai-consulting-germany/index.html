@@ -339,13 +339,13 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-11-28.</p>
-<h1 id="computer-vision-edge-ai-expertise-in-germany">Computer Vision &amp; Edge AI Expertise in Germany</h1>
-<p>I am <strong>Dr. Farshid Pirahansiah</strong>: a computer vision and edge AI engineer based in <strong>Germany</strong>, and currently <strong>looking for my next engineering role in Germany</strong> — nationwide in Germany, on-site or hybrid, available immediately. <strong>10+ years</strong>, <strong>21 publications</strong>, <strong>3 patents</strong>, and a working rule: the model only counts once it runs on the device in front of the customer.</p>
+<h1 id="computer-vision-edge-ai-expertise-in-germany"><a href="https://en.wikipedia.org/wiki/Computer_vision">Computer Vision</a> &amp; Edge AI Expertise in Germany</h1>
+<p>I am <strong>Dr. Farshid Pirahansiah</strong>: a <a href="https://www.thecvf.com/">computer vision</a> and edge AI engineer based in <strong>Germany</strong>, and currently <strong>looking for my next engineering role in Germany</strong> — nationwide in Germany, on-site or hybrid, available immediately. <strong>10+ years</strong>, <strong>21 publications</strong>, <strong>3 patents</strong>, and a working rule: the model only counts once it runs on the device in front of the customer.</p>
 <p>The work below is what I bring to an engineering team: a model, a board, a deadline, and something that is too slow, too hot, or not reproducible on the hardware that has to ship. <em>Deutschsprachige Zusammenfassung:</em>
 <a href="https://pirahansiah.com/farshid/content/edge-ai-beratung/">Edge AI &amp; Computer Vision in Deutschland</a>.</p>
 <h2 id="what-i-bring-to-a-team-in-germany">What I bring to a team in Germany</h2>
 <ul>
-<li><strong>Production-ready vision pipelines</strong> — camera capture, calibration, pre/post-processing
+<li><strong>Production-ready vision pipelines</strong> — <a href="https://en.wikipedia.org/wiki/Camera">camera</a> capture, calibration, pre/post-processing
   and inference wired into a system that keeps its frame rate under load.</li>
 <li><strong>Hardware-level optimization</strong> — quantization, kernel- and graph-level tuning, and a
   realistic measurement of what the target device can actually do.</li>
@@ -368,8 +368,8 @@
 <td>NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 FPGA</td>
 </tr>
 <tr>
-<td>GPU &amp; runtime</td>
-<td>CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon</td>
+<td><a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> &amp; runtime</td>
+<td>CUDA, <a href="https://developer.nvidia.com/tensorrt">TensorRT</a>, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon</td>
 </tr>
 <tr>
 <td>Precision &amp; compression</td>
@@ -380,8 +380,8 @@
 <td>C++17/20, OpenCV, G-API, PyTorch → TensorRT deployment, Python/Numba/Cython hotspots</td>
 </tr>
 <tr>
-<td>Microcontrollers &amp; RISC-V</td>
-<td>ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), RISC-V RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs)</td>
+<td>Microcontrollers &amp; <a href="https://en.wikipedia.org/wiki/RISC-V">RISC-V</a></td>
+<td><a href="https://en.wikipedia.org/wiki/ESP32">ESP32</a> / <a href="https://www.espressif.com/en/products/socs/esp32">ESP32-C3</a> (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), <a href="https://riscv.org/">RISC-V</a> RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs)</td>
 </tr>
 <tr>
 <td>Systems</td>
@@ -396,7 +396,7 @@ before we ever talk.</p>
 <h3 id="our-detector-runs-at-4-fps-on-the-jetson-we-already-bought">"Our detector runs at 4 FPS on the Jetson we already bought"</h3>
 <p>An FP32 PyTorch model on an embedded device is the classic case. The work: build a
 TensorRT engine for the exact target, calibrate INT8 on your own images, move
-pre-processing onto the GPU so the CPU stops being the bottleneck, and batch what can be
+pre-processing onto the <a href="https://www.nvidia.com/">GPU</a> so the CPU stops being the bottleneck, and batch what can be
 batched. See <a href="https://pirahansiah.com/farshid/content/note-cuda-vscode/">CUDA development on Windows</a> and
 <a href="https://pirahansiah.com/farshid/content/note-pycuda/">How PyCUDA compiles and runs C kernels</a> for the
 toolchain side, and the

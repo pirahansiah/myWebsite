@@ -5,13 +5,13 @@ permalink: /notes/docs/llm-blog/
 description: "Blog posts on RAG vs CAG, multi-agent architectures, AI's impact on jobs, and the future of software development."
 ---
 
-Blog posts on RAG vs CAG, multi-agent architectures, AI's impact on jobs, and the future of software development.
+Blog posts on [RAG](https://en.wikipedia.org/wiki/Retrieval-augmented_generation) vs CAG, multi-agent architectures, [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)'s impact on jobs, and the future of software development.
 
 # 2025
 
 ## May
 
-### RAG vs. CAG: Choosing the Right Approach for Your AI Projects
+### RAG vs. CAG: Choosing the Right Approach for Your [AI](https://www.aaai.org/) Projects
 
 ```
                     AI Text Generation Methods
@@ -29,7 +29,7 @@ up-to-date  complex- response architec-adaptive components  pruning
                                                reasoning  inference
 ```
 
-**Ultra-Brief Summary:** Compare RAG (retrieval-based, updated info, complex) with CAG (cache-based, faster, simpler) approaches, plus three new LLM methods: self-adaptive Transformer², modular MML, and efficient Mosaic pruning.
+**Ultra-Brief Summary:** Compare RAG (retrieval-based, updated info, complex) with CAG (cache-based, faster, simpler) approaches, plus three new [LLM](https://en.wikipedia.org/wiki/Large_language_model) methods: self-adaptive Transformer², modular MML, and efficient Mosaic pruning.
 
 ### Retrieval-Augmented Generation (RAG)
 RAG joins a language model with a retrieval system that gets relevant documents from a knowledge base before creating responses. This works very well with large or frequently updated information sets because it can access the newest information.
@@ -54,7 +54,7 @@ CAG skips the retrieval step by loading important information into the model's c
 
 **How to choose:** Pick RAG when you need real-time access to large or changing information. Choose CAG when your data is stable and you need quick responses.
 
-### Emerging Methods in Large Language Models
+### Emerging Methods in [Large Language Models](https://huggingface.co/)
 
 **1. Transformer-Squared: Self-Adaptive LLMs** — Lets LLMs adjust to new tasks in real-time by changing parts of their weight matrices.
 
@@ -66,7 +66,7 @@ CAG skips the retrieval step by loading important information into the model's c
 
 ## April
 
-- **VSCode: C++, CUDA, Windows** — [Set up C++, CUDA in VS Code with nvcc, MSVC paths, IntelliSense, and debugging](https://www.pirahansiah.com/farshid/content/note-cuda-vscode.md)
+- **VSCode: C++, [CUDA](https://developer.nvidia.com/cuda-zone), Windows** — [Set up C++, CUDA in VS Code with nvcc, MSVC paths, IntelliSense, and debugging](https://www.pirahansiah.com/farshid/content/note-cuda-vscode.md)
 - **The New Era of SEO: Optimizing Websites for LLMs** — [Structured data, Q&A formats, and authoritative citations for LLM-driven search](https://www.pirahansiah.com/farshid/content/note-seo-for-llms.md)
 - **The All-Local Video Avatar Generator** — [Create talking video avatars locally using Ollama LLM, Piper TTS, and Wav2Lip](https://www.pirahansiah.com/farshid/content/note-llm-avatar.md)
 - **Computer Vision Coaching and Tutoring Service** — [Personalized online tutoring from fundamentals to advanced techniques](https://www.pirahansiah.com/farshid/content/note-coaching-roadmap.md)
@@ -87,9 +87,9 @@ Leveraging CUDA for High-Performance GPU Computing with PyCUDA and Numba.
 
 <img src="/farshid/content/agent-orchestration-map.png" alt="Mind Map Orchestrating Agents" style="max-width: 100%; height: auto;">
 
-## Orchestrating AI Agents
+## Orchestrating [AI Agents](https://en.wikipedia.org/wiki/Intelligent_agent)
 
-Coordinating multiple AI agents for complex tasks like research, planning, and multi-step processes. By breaking tasks into subtasks, agents work together efficiently.
+Coordinating multiple [AI agents](https://www.ibm.com/think/topics/ai-agents) for complex tasks like research, planning, and multi-step processes. By breaking tasks into subtasks, agents work together efficiently.
 
 **Key Frameworks:**
 - [LangChain](https://github.com/hwchase17/langchain) — Agent logic, memory, tool usage
@@ -173,13 +173,13 @@ A **Multi-Agent Swarm Architecture** entails multiple (semi)autonomous agents co
 
 ## Relevant LLMs
 
-- **Meta's Llama** — Open-source, multiple parameter sizes, fine-tunable. Coordinate via LangChain or Ray.
+- **Meta's Llama** — Open-source, multiple parameter sizes, fine-tunable. Coordinate via [LangChain](https://en.wikipedia.org/wiki/LangChain) or Ray.
 - **Mistral AI's Mistral** — Efficient 7B model. Multiple instances can run in parallel for swarm behavior.
 - **Anthropic's Claude** — Commercial API, large context windows. Integrate as agents within an orchestrator.
 
 ## Frameworks & Techniques
 
-- **LangChain** — Agent logic with memory modules and tool integration
+- **[LangChain](https://www.langchain.com/)** — Agent logic with memory modules and tool integration
 - **Ray** — Scalable distributed computing for LLM workers
 - **PettingZoo** — Multi-agent reinforcement learning environments
 - **Auto-GPT / BabyAGI / AgentGPT** — Autonomous task planning and execution

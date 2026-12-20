@@ -8,16 +8,16 @@ lang: en
 translation: edge-ai-beratung
 ---
 
-# Computer Vision & Edge AI Expertise in Germany
+# [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision) & Edge AI Expertise in Germany
 
-I am **Dr. Farshid Pirahansiah**: a computer vision and edge AI engineer based in **Germany**, and currently **looking for my next engineering role in Germany** — nationwide in Germany, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
+I am **Dr. Farshid Pirahansiah**: a [computer vision](https://www.thecvf.com/) and edge AI engineer based in **Germany**, and currently **looking for my next engineering role in Germany** — nationwide in Germany, on-site or hybrid, available immediately. **10+ years**, **21 publications**, **3 patents**, and a working rule: the model only counts once it runs on the device in front of the customer.
 
 The work below is what I bring to an engineering team: a model, a board, a deadline, and something that is too slow, too hot, or not reproducible on the hardware that has to ship. *Deutschsprachige Zusammenfassung:*
 [Edge AI & Computer Vision in Deutschland](/farshid/content/edge-ai-beratung.md).
 
 ## What I bring to a team in Germany
 
-- **Production-ready vision pipelines** — camera capture, calibration, pre/post-processing
+- **Production-ready vision pipelines** — [camera](https://en.wikipedia.org/wiki/Camera) capture, calibration, pre/post-processing
   and inference wired into a system that keeps its frame rate under load.
 - **Hardware-level optimization** — quantization, kernel- and graph-level tuning, and a
   realistic measurement of what the target device can actually do.
@@ -31,10 +31,10 @@ The work below is what I bring to an engineering team: a model, a board, a deadl
 | Layer | What I work with |
 |---|---|
 | Edge accelerators | NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 FPGA |
-| GPU & runtime | CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon |
+| [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) & runtime | CUDA, [TensorRT](https://developer.nvidia.com/tensorrt), cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML on Apple silicon |
 | Precision & compression | INT8 / FP16 quantization, calibration, layer fusion, structured pruning, KV-cache and memory budgeting |
 | Vision & C++ | C++17/20, OpenCV, G-API, PyTorch → TensorRT deployment, Python/Numba/Cython hotspots |
-| Microcontrollers & RISC-V | ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), RISC-V RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs) |
+| Microcontrollers & [RISC-V](https://en.wikipedia.org/wiki/RISC-V) | [ESP32](https://en.wikipedia.org/wiki/ESP32) / [ESP32-C3](https://www.espressif.com/en/products/socs/esp32) (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML), [RISC-V](https://riscv.org/) RV32/RV64 targets (ESP32-C3/C6 cores, K210/K230-class vision SoCs) |
 | Systems | real-time pipelines, multi-camera synchronization, RDMA/Thunderbolt capture, thermal and power limits, MIPI/GStreamer |
 
 ## Problems I have worked on
@@ -47,7 +47,7 @@ before we ever talk.
 
 An FP32 PyTorch model on an embedded device is the classic case. The work: build a
 TensorRT engine for the exact target, calibrate INT8 on your own images, move
-pre-processing onto the GPU so the CPU stops being the bottleneck, and batch what can be
+pre-processing onto the [GPU](https://www.nvidia.com/) so the CPU stops being the bottleneck, and batch what can be
 batched. See [CUDA development on Windows](/farshid/content/note-cuda-vscode.md) and
 [How PyCUDA compiles and runs C kernels](/farshid/content/note-pycuda.md) for the
 toolchain side, and the

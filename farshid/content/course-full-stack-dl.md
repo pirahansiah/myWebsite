@@ -5,7 +5,7 @@ permalink: /notes/courses/full-stack-dl/
 description: "Full Stack Deep Learning course notes covering ML production from data to deployment."
 ---
 
-Full Stack Deep Learning course notes covering ML production from data to deployment.
+[Full Stack Deep Learning](https://fullstackdeeplearning.com/) [course](https://en.wikipedia.org/wiki/Course_(education)) notes covering ML production from data to deployment.
 
 # Full Stack Deep Learning
 
@@ -13,11 +13,11 @@ Full Stack Deep Learning (fullstackdeeplearning.com) — Notes for week 1 to wee
 
 Reference: [https://fullstackdeeplearning.com/spring2021](https://fullstackdeeplearning.com/spring2021)
 
-## Underfitting vs Overfitting
+## [Underfitting](https://en.wikipedia.org/wiki/Overfitting) vs [Overfitting](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)
 
 **Underfitting (reducing bias):**
 - Bigger model
-- Reduce regularization
+- Reduce [regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics))
 - Error analysis
 - Different model architecture
 - Tune hyper-parameters
@@ -25,9 +25,9 @@ Reference: [https://fullstackdeeplearning.com/spring2021](https://fullstackdeepl
 
 **Overfitting (reducing variance):**
 - Add more training data
-- Add normalization (batch norm, layer norm)
-- Add data augmentation
-- Increase regularization (dropout, L2, weight decay)
+- Add normalization ([batch norm](https://en.wikipedia.org/wiki/Batch_normalization), [layer norm](https://www.tensorflow.org/api_docs/python/tf/keras/layers/BatchNormalization))
+- Add [data augmentation](https://en.wikipedia.org/wiki/Data_augmentation) ([official](https://keras.io/api/layers/preprocessing_layers/))
+- Increase [regularization](https://scikit-learn.org/stable/modules/linear_model.html) (dropout, L2, weight decay)
 - Error analysis
 - Choose different model architecture
 - Tune hyper-parameters

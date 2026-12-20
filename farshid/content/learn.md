@@ -7,11 +7,11 @@ description: "Tutorial source material for LinkedIn posts: LLMs, courses, confer
 
 # Knowledge Library
 
-<div class="hub-lead hub-lead-learn"><strong>Read it. Distill it. Post it.</strong> This is the working library behind the technical posts — LLM guides, courses, conferences, books, presentations and field notes. Every card links to full source material you can turn into a tutorial or a LinkedIn thread.</div>
+<div class="hub-lead hub-lead-learn"><strong>Read it. Distill it. Post it.</strong> This is the working library behind the technical posts — <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> guides, <a href="https://en.wikipedia.org/wiki/Course_(education)">courses</a>, <a href="https://en.wikipedia.org/wiki/Conference">conferences</a>, <a href="https://en.wikipedia.org/wiki/Book">books</a>, presentations and field notes. Every card links to full source material you can turn into a tutorial or a <a href="https://en.wikipedia.org/wiki/LinkedIn">LinkedIn</a> thread.</div>
 
-<div class="hub-stats"><span><b>18</b> courses</span><span><b>7</b> books &amp; chapters</span><span><b>13</b> talks &amp; decks</span><span><b>45+</b> notes &amp; guides</span></div>
+<div class="hub-stats"><span><b>18</b> <a href="https://www.coursera.org/">courses</a></span><span><b>7</b> books &amp; chapters</span><span><b>13</b> talks &amp; decks</span><span><b>45+</b> notes &amp; guides</span></div>
 
-## LLMs, agents & local inference
+## [LLMs](https://huggingface.co/), agents & local inference
 
 <div class="hub-grid">
 
@@ -91,7 +91,7 @@ description: "Tutorial source material for LinkedIn posts: LLMs, courses, confer
 
 </div>
 
-## Turn a page into a LinkedIn post
+## Turn a page into a [LinkedIn](https://www.linkedin.com/) post
 
 1. Pick one card above and use its page as the single source — do not invent results.
 2. Lead with the mechanism or the failure, then one concrete number or setting from the page.

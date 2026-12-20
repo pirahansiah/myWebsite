@@ -10,11 +10,11 @@ description: "Mac as LLM inference only"
 # Mac as LLM inference only 
 
 
-The best approach is to turn the Mac into a **headless inference appliance**: macOS remains installed for Metal/MLX, but you avoid running a normal desktop session.
+The best approach is to turn the Mac into a **headless inference appliance**: [macOS](https://en.wikipedia.org/wiki/MacOS) remains installed for [Metal](https://en.wikipedia.org/wiki/Metal_(API))/MLX, but you avoid running a normal desktop session.
 
 Do not chase the “free RAM” number. Apple notes that unused RAM does not inherently improve performance; **Memory Pressure** and growing swap usage are the useful indicators. ([Apple Support][1])
 
-## 1. Use a dedicated macOS account
+## 1. Use a dedicated [macOS](https://www.apple.com/macos/) account
 
 Create a standard user named something like `llm`.
 
@@ -49,13 +49,13 @@ Especially remove or uninstall:
 
 Uninstalling unused software is better than merely closing its window because helper processes may continue running.
 
-## 3. Enable SSH and disable other sharing
+## 3. Enable [SSH](https://en.wikipedia.org/wiki/SSH) and disable other sharing
 
 Open:
 
 **System Settings → General → Sharing**
 
-Enable only **Remote Login**, and restrict access to the dedicated `llm` user. Remote Login provides SSH access without requiring a normal desktop workflow. ([Apple Support][4])
+Enable only **Remote Login**, and restrict access to the dedicated `llm` user. Remote Login provides [SSH](https://www.openssh.com/) access without requiring a normal desktop workflow. ([Apple Support][4])
 
 Disable unnecessary services such as:
 
@@ -99,7 +99,7 @@ caffeinate -dimsu /opt/homebrew/bin/llama-server \
   --port 8080
 ```
 
-Current `llama.cpp` builds enable Metal by default on macOS, and `--n-gpu-layers all` requests that all possible layers be stored for GPU processing. ([GitHub][5])
+Current `llama.cpp` builds enable [Metal](https://developer.apple.com/metal/) by default on macOS, and `--n-gpu-layers all` requests that all possible layers be stored for GPU processing. ([GitHub][5])
 
 Detach from `tmux` with:
 
@@ -186,5 +186,5 @@ The realistic goal is not allocating 99% manually. It is increasing model size o
 [2]: https://support.apple.com/en-us/102179?utm_source=chatgpt.com "How to turn off iCloud Photos"
 [3]: https://support.apple.com/en-my/guide/mac-help/mtusr003/mac "Change Login Items & Extensions settings on Mac – Apple Support (MY)"
 [4]: https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac "Allow a remote computer to access your Mac - Apple Support"
-[5]: https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md "llama.cpp/docs/build.md at master · ggml-org/llama.cpp · GitHub"
+[5]: https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md "[llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp)/docs/build.md at master · ggml-org/llama.cpp · [GitHub](https://en.wikipedia.org/wiki/GitHub)"
 [6]: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md "llama.cpp/tools/server/README.md at master · ggml-org/llama.cpp · GitHub"

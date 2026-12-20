@@ -5,19 +5,19 @@ permalink: /notes/pubs/books/new-developer-era/
 description: "Introduction to the new developer era, AI agents, and multi-agent systems."
 ---
 
-Introduction to the new developer era, AI agents, and multi-agent systems.
+Introduction to the new developer era, [AI agents](https://en.wikipedia.org/wiki/Intelligent_agent), and multi-agent systems.
 
 reference index: [[index]]
-tags: [ai-agents, multi-agent-systems, llm, deep-learning]
+tags: [ai-agents, multi-agent-systems, [llm](https://huggingface.co/), deep-learning]
 hashtags: "#aiagents #multiagent #llm #deeplearning"
 
-# The New Developer Era: Transforming Your Career and Building Production Ready AI Agents in 2027
+# The New Developer Era: Transforming Your Career and Building Production Ready [AI Agents](https://www.ibm.com/think/topics/ai-agents) in 2027
 
 - **Title Page**  
     - *The New Developer Era: Transforming Your Career and Building Production Ready AI Agents in 2027; Agents will replace all software*  
     - **Author Name**
         **Dr. Farshid Pirahansiah**  
-        Lead LLM/AI/Computer Vision Engineer & Researcher  
+        Lead LLM/[AI](https://en.wikipedia.org/wiki/Artificial_intelligence)/Computer Vision Engineer & Researcher  
         [LinkedIn: linkedin.com/in/pirahansiah](https://linkedin.com/in/pirahansiah)
 
     - **Publication Details** 
@@ -35,14 +35,14 @@ hashtags: "#aiagents #multiagent #llm #deeplearning"
   - ## **Dedication / Acknowledgments**
         In particular, I want to extend my gratitude to the research community—friends, collaborators, and colleagues across institutions—for their generous guidance and thoughtful insights. Your open discussions, critical feedback, and passion for innovation have shaped my professional growth and helped bring this project to life.  
 
-        Finally, I am grateful to the institutions, academic networks, and open-source communities whose resources and platforms allowed me to translate ideas into reality. Your collective contributions continue to inspire me every day, reminding me that genuine progress flourishes when knowledge is freely shared.
+        Finally, I am grateful to the institutions, academic networks, and [open-source](https://en.wikipedia.org/wiki/Open-source_software) communities whose resources and platforms allowed me to translate ideas into reality. Your collective contributions continue to inspire me every day, reminding me that genuine progress flourishes when knowledge is freely shared.
 - **Table of Contents**  
 - 1. **Introduction**
   - 1.1. The Silent Tsunami: Greatest Wealth Transfer in History  
   - 1.2. Why Most Jobs Will Become Obsolete  
   - 1.3. Historical Perspective on Technological Revolutions
 - 2. **AI Agents in the Workplace**
-  - 2.1. The AI-Powered Workplace of the Future  
+  - 2.1. The [AI](https://www.aaai.org/)-Powered Workplace of the Future  
   - 2.2. Key Abilities of AI Agents  
   - 2.3. Continuous Learning and Improvement  
   - 2.4. Human Capital Transformation & New Roles
@@ -110,7 +110,7 @@ My own experience stretches from academic research in computer vision to hands-o
 
 ## 1.1. The Silent Tsunami: Greatest Wealth Transfer in History  
 
-In an era defined by the rapid rise of AI and automation, a monumental shift is quietly overtaking the global workforce. Dubbed the “Silent Tsunami,” this phenomenon refers to the unprecedented transfer of wealth and power fueled by advanced machine learning, multi-agent systems, and AI-driven innovations. As industries embrace automated solutions at scale—spanning from administrative tasks to cutting-edge research and development—traditional roles are being redefined or replaced faster than any previous technological revolution in human history.
+In an era defined by the rapid rise of AI and automation, a monumental shift is quietly overtaking the global workforce. Dubbed the “Silent Tsunami,” this phenomenon refers to the unprecedented transfer of wealth and power fueled by advanced [machine learning](https://en.wikipedia.org/wiki/Machine_learning), multi-agent systems, and AI-driven innovations. As industries embrace automated solutions at scale—spanning from administrative tasks to cutting-edge research and development—traditional roles are being redefined or replaced faster than any previous technological revolution in human history.
 
 ### **Why Now?**
 1. **Accelerating AI Capabilities**: Large Language Models (LLMs) and distributed AI ecosystems can now execute sophisticated tasks—from real-time data analytics to complete project orchestration—without direct human intervention.  
@@ -134,7 +134,7 @@ At its core, this Silent Tsunami offers both unprecedented challenges and immens
 
 The fundamental reason most jobs face the risk of obsolescence is the exponential rise in AI-driven automation. As AI technologies become more sophisticated, tasks once deemed too complex or nuanced for machines—such as administrative oversight, data analysis, and even creative problem-solving—are now being handled more efficiently by intelligent systems. Large Language Models (LLMs) and multi-agent architectures have reached a point where they can simultaneously manage multiple tasks, learn from vast datasets, and adapt their performance in real time. This level of automation drastically reduces the need for human intervention in many routine workflows.
 
-Another factor is **economies of scale**. Companies quickly realize that automating labor-intensive processes not only saves time but also cuts costs. Whether it’s manufacturing, logistics, or customer support, the allure of higher efficiency and lower overhead pushes organizations to adopt AI solutions at an ever-increasing rate. As machine learning models become more accessible—thanks to cloud services and open-source frameworks—even smaller businesses can harness these tools, accelerating the shift toward a workforce that relies on fewer human employees.
+Another factor is **economies of scale**. Companies quickly realize that automating labor-intensive processes not only saves time but also cuts costs. Whether it’s manufacturing, logistics, or customer support, the allure of higher efficiency and lower overhead pushes organizations to adopt AI solutions at an ever-increasing rate. As [machine learning](https://scikit-learn.org/) models become more accessible—thanks to cloud services and [open-source](https://opensource.org/) frameworks—even smaller businesses can harness these tools, accelerating the shift toward a workforce that relies on fewer human employees.
 
 Lastly, **market dynamics and global competition** play a significant role. Enterprises that fail to integrate AI risk being outperformed by competitors who leverage automation to innovate faster. This domino effect inevitably forces entire industries to transition, leaving behind those ill-equipped for rapid change. As a result, the world faces a silent but unstoppable wave of job displacement, necessitating a complete reimagining of career paths, skill sets, and human-AI collaboration.
 
@@ -365,7 +365,7 @@ To excel in this transformed landscape, individuals must cultivate a blend of te
    - **Hackathons and Competitions**: Participating in events that challenge and expand your technical and creative abilities.
 
 3. **Networking and Community Engagement**
-   - **Professional Networks**: Joining industry groups, attending conferences, and connecting with peers to exchange knowledge and opportunities.
+   - **Professional Networks**: Joining industry groups, attending [conferences](https://en.wikipedia.org/wiki/Conference), and connecting with peers to exchange knowledge and opportunities.
    - **Mentorship**: Seeking guidance from experienced professionals who can provide insights and support in navigating career transitions.
 
 ### **Why It Matters**

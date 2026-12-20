@@ -14,7 +14,7 @@ This site exists for three reasons:
 
 ## 1. A public engineering notebook
 
-Working in computer vision and edge AI means constantly accumulating small experiments, hard-won configuration details, and notes on new tools. Publishing those notes keeps them organized and makes them useful to others facing the same problems.
+Working in [computer vision](https://en.wikipedia.org/wiki/Computer_vision) ([official](https://www.thecvf.com/)) and [edge AI](https://en.wikipedia.org/wiki/Edge_computing) ([official](https://www.ibm.com/think/topics/edge-computing)) means constantly accumulating small experiments, hard-won configuration details, and notes on new tools. Publishing those notes keeps them organized and makes them useful to others facing the same problems.
 
 ## 2. A portfolio of real work
 
@@ -22,7 +22,7 @@ Papers, patents, books, and talks are collected here so that the technical work 
 
 ## 3. A place to share what works
 
-Many pages document specific solutions: deployment on Jetson and Hailo devices, CUDA kernel tuning, optical flow methods, LLM orchestration, and model optimization. Sharing these reduces duplicated effort across the community.
+Many pages document specific solutions: deployment on [Jetson](https://en.wikipedia.org/wiki/Nvidia_Jetson) ([official](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/)) and Hailo devices, CUDA kernel tuning, [optical flow](https://en.wikipedia.org/wiki/Optical_flow) ([official](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html)) methods, LLM [orchestration](https://en.wikipedia.org/wiki/Orchestration_(computing)) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration)), and model optimization. Sharing these reduces duplicated effort across the community.
 
 ## Principles
 

@@ -5,14 +5,14 @@ permalink: /notes/docs/llm-agents/
 description: "Mind map and guide to orchestrating multiple AI agents for complex task completion using LLMs."
 ---
 
-Mind map and guide to orchestrating multiple AI agents for complex task completion using LLMs.
+[Mind map](https://en.wikipedia.org/wiki/Mind_map) and guide to orchestrating multiple [AI agents](https://en.wikipedia.org/wiki/Intelligent_agent) for complex task completion using [LLMs](https://en.wikipedia.org/wiki/Large_language_model) ([official](https://huggingface.co/)).
 
 <img src="/farshid/content/agent-orchestration-map.png" alt="Mind Map Orchestrating Agents" style="max-width: 100%; height: auto;">
 
 # Mind Map: Orchestrating Agents
 
 ## 1. Introduction
-- **Concept**: Coordination of multiple AI agents to perform complex tasks
+- **Concept**: Coordination of multiple [AI agents](https://www.ibm.com/think/topics/ai-agents) to perform complex tasks
 - **Goal**: To achieve tasks that are too complicated for a single agent to handle
 - **Example Tasks**: Research, planning, multi-step processes
 
@@ -39,7 +39,7 @@ Mind map and guide to orchestrating multiple AI agents for complex task completi
 - **Importance**: Enables agents to work together
 - **Methods**:
   - Message passing between agents
-  - API calls between different AI models or functions
+  - API calls between different [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) models or functions
   - Shared memory or database for information exchange
 
 ## 3. Orchestrating Multiple Agents
@@ -75,7 +75,7 @@ Mind map and guide to orchestrating multiple AI agents for complex task completi
 - **Improved Decision-Making**: The orchestrator can dynamically adjust strategies based on agent performance
 
 ## 6. Challenges
-- **Coordination Complexity**: Managing multiple agents requires careful orchestration
+- **Coordination Complexity**: Managing multiple agents requires careful [orchestration](https://en.wikipedia.org/wiki/Orchestration_(computing)) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration))
 - **Communication Overhead**: Communication between agents can slow down processes
 - **Error Handling**: Failure of one agent could affect the entire task
 - **Resource Management**: Allocating resources effectively across agents
@@ -87,4 +87,4 @@ Mind map and guide to orchestrating multiple AI agents for complex task completi
 
 ## 8. Conclusion
 - **Summary**: Orchestrating multiple agents can be powerful for complex tasks
-- **Outlook**: As AI evolves, more complex and nuanced orchestrations will become possible
+- **Outlook**: As [AI](https://www.aaai.org/) evolves, more complex and nuanced orchestrations will become possible

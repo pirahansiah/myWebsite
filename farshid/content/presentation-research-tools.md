@@ -17,13 +17,13 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
         <h2>From Passive Chat to Autonomous Research Workflows</h2>
         <div class="strip">
           <div class="metric"><div class="n b">16</div><div class="l">Hermes research skills</div></div>
-          <div class="metric"><div class="n p">6+</div><div class="l">AI citation finders</div></div>
+          <div class="metric"><div class="n p">6+</div><div class="l"><a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a> citation finders</div></div>
           <div class="metric"><div class="n g">99%</div><div class="l">token reduction possible</div></div>
           <div class="metric"><div class="n o">∞</div><div class="l">parallel subagents</div></div>
         </div>
         <p style="color:#6b7280; margin-top:1em; font-size: 0.9em">
           <strong>Dr. Farshid Pirahansiah</strong><br>
-          <span style="color:#1a56db">AI & Computer Vision Engineer • pirahansiah.com</span>
+          <span style="color:#1a56db"><a href="https://www.aaai.org/">AI</a> & Computer Vision Engineer • pirahansiah.com</span>
         </p>
       </section>
 
@@ -98,8 +98,8 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>factcheck</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Verifies claims against sources; labels each supported/contradicted/unverifiable</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><span class="tag">NEW</span></td></tr>
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>question-storm</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Generates diverse, prioritized research questions across levels</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><span class="tag">NEW</span></td></tr>
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>cite</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Formats references in a citation style (APA/MLA/IEEE/BibTeX); finds real sources</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><span class="tag">NEW</span></td></tr>
-              <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>arxiv</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Search arXiv papers by keyword/author/category</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
-              <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>llm-wiki</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Build/query interlinked markdown knowledge base</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
+              <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>arxiv</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Search <a href="https://arxiv.org/">arXiv</a> papers by keyword/author/category</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
+              <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>llm-wiki</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Build/query interlinked <a href="https://en.wikipedia.org/wiki/Markdown">markdown</a> knowledge base</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>grounded-citations</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Ground answers in cited verifiable sources</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>reference-curation</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Audit/curate doc reference links</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
               <tr><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec"><code>polymarket</code></td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">Query Polymarket markets/prices</td><td style="padding:3px 8px; border-bottom:1px solid #e6e8ec">existing</td></tr>
@@ -129,7 +129,7 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
             <p>• <strong>h-index 6</strong> · <strong>12 publications</strong> · <strong>73 citations</strong></p>
             <p>• Affiliation: Center for AI Technology, Bangi, Malaysia.</p>
             <p>• Active years: 2010–2022.</p>
-            <p>• Topics: camera calibration, robot localization, image segmentation, OCR, license-plate recognition.</p>
+            <p>• Topics: camera calibration, robot localization, <a href="https://en.wikipedia.org/wiki/Image_segmentation">image segmentation</a>, OCR, license-plate recognition.</p>
             <p>• Profile generated by LeapSpace, Sun Sep 06 2026.</p>
           </div>
         </div>
@@ -156,7 +156,7 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
             <p>• <strong>Trusted by</strong> SNU, Stanford, UC Berkeley, CMU, Tsinghua, SJTU, Yonsei, IIT Madras, Monash, Broad Institute.</p>
           </div>
         </div>
-        <p style="margin-top:0.5em; font-size:0.74em; color:#6b7280">Example: prompt <em>"encoder–decoder segmentation pipeline with skip connections"</em> → ready architecture diagram in seconds. Reference: <a href="https://paper-banana.org" style="color:#1a56db; text-decoration:underline">paper-banana.org</a></p>
+        <p style="margin-top:0.5em; font-size:0.74em; color:#6b7280">Example: prompt <em>"encoder–decoder <a href="https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html">segmentation</a> pipeline with skip connections"</em> → ready architecture diagram in seconds. Reference: <a href="https://paper-banana.org" style="color:#1a56db; text-decoration:underline">paper-banana.org</a></p>
       </section>
 
       
@@ -228,7 +228,7 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
       
       <section>
         <h2>Academic Peer-Review Loop</h2>
-        <p style="font-size:0.68em; color:#6b7280; text-align:center">From submission to camera-ready — and how Hermes shortens each cycle.</p>
+        <p style="font-size:0.68em; color:#6b7280; text-align:center">From submission to <a href="https://en.wikipedia.org/wiki/Camera">camera</a>-ready — and how Hermes shortens each cycle.</p>
         <div class="m-3">
           <div class="c c-left">
             <h3 style="color:#1a56db">📤 Submit</h3>
@@ -259,7 +259,7 @@ description: "From passive chat to autonomous research workflows: Hermes Agent, 
         <div class="m-2">
           <div class="c c-left">
             <h3 style="color:#1a56db">🧠 Connect Obsidian</h3>
-            <p>• Vault = plain markdown; Hermes reads/writes via the <code>obsidian</code> skill.</p>
+            <p>• Vault = plain <a href="https://daringfireball.net/projects/markdown/">markdown</a>; Hermes reads/writes via the <code>obsidian</code> skill.</p>
             <p>• Path from <code>OBSIDIAN_VAULT_PATH</code> or <code>~/Documents/Obsidian Vault</code>.</p>
             <p>• Use <code>[[wikilinks]]</code> + YAML frontmatter (tags, aliases) for structure.</p>
             <p>• Two-way sync: edit in Obsidian, Hermes sees it next turn.</p>
@@ -329,8 +329,8 @@ hermes skills list
 
       
       <section>
-        <h2>Command Cheat Sheet <span class="tag">DESK · CLI · MSG · SHELL</span></h2>
-        <p style="font-size:0.5em; color:#6b7280">Everyday commands — Desktop, CLI chat, messaging, shell. (Verified vs current Hermes source, Sep 2026.)</p>
+        <h2>Command Cheat Sheet <span class="tag">DESK · CLI · MSG · <a href="https://en.wikipedia.org/wiki/Unix_shell">SHELL</a></span></h2>
+        <p style="font-size:0.5em; color:#6b7280">Everyday commands — Desktop, CLI chat, messaging, <a href="https://www.gnu.org/software/bash/">shell</a>. (Verified vs current Hermes source, Sep 2026.)</p>
         <div class="m-3">
           <div class="c"><h3 style="color:#1a56db">Sessions &amp; Context</h3><p style="font-size:0.55em">/new · /resume · /sessions · /title · /branch · /compress · /context · /status</p></div>
           <div class="c"><h3 style="color:#1a56db">Control Work</h3><p style="font-size:0.55em">/queue · /steer · /bg · /btw · /agents · /stop</p></div>

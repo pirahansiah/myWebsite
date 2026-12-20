@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/license-plate-recognition/
 description: "Multi-threshold license plate recognition using entropy-based image segmentation."
 ---
 
-Multi-threshold license plate recognition using entropy-based image segmentation.
+Multi-threshold [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) using [entropy](https://en.wikipedia.org/wiki/Entropy_(information_theory))-based [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
 
 License_Plate_Recognition_with_Multi-Threshold_Based_on_Entropy
 
@@ -19,13 +19,13 @@ https://www.pirahansiah.com/notes/pubs/papers/License_Plate_Recognition_with_Mul
 
   <img src="/farshid/content/license-plate-recognition-entropy.png" alt="My Conference Paper: License Plate Recognition with Multi-Threshold Based on Entropy "  style="max-width: 100%; height: auto;">
 
-# License Plate Recognition with Multi-threshold based on Entropy
+# [License Plate Recognition](https://github.com/openalpr/openalpr) with Multi-threshold based on Entropy
 
 ## 1. Introduction
-   - **Objective**: Propose a multi-thresholding method for license plate recognition.
-   - **Importance of Thresholding**:
-     - Simplifies image segmentation
-     - Ensures robustness and accuracy in recognizing license plate characters.
+   - **Objective**: Propose a multi-[thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) method for license plate recognition.
+   - **Importance of [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html)**:
+     - Simplifies [image segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html)
+     - Ensures robustness and [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) in recognizing license plate characters.
    - **Challenges**:
      - Selecting the correct threshold values for better segmentation results.
 

@@ -5,14 +5,14 @@ permalink: /notes/pubs/books/cv-meets-llm/
 description: "Book exploring multimodal AI combining computer vision with large language models."
 ---
 
-Book exploring multimodal AI combining computer vision with large language models.
+Book exploring multimodal [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) combining [computer vision](https://en.wikipedia.org/wiki/Computer_vision) with [large language models](https://en.wikipedia.org/wiki/Large_language_model).
 
-tags: [computer-vision, llm, multimodal, rag]
+tags: [computer-vision, [llm](https://huggingface.co/), multimodal, [rag](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)]
 hashtags: "#cv #llm #multimodal #rag"
 
 [Computer Vision Meets LLM](/farshid/content/books-cv-meets-llm.md)
 
-# AI computer vision locally LLMs on device 
+# [AI](https://www.aaai.org/) [computer vision](https://www.thecvf.com/) locally LLMs on device 
 
 ## Computer Vision Meets LLM: Multi-Agent Swarm with RAG for Images and Videos
 
@@ -24,7 +24,7 @@ The convergence of Computer Vision (CV) and Large Language Models (LLMs) marks a
 
 Combining CV and LLMs leverages the strengths of both modalities:
 - **Computer Vision** excels in interpreting and analyzing visual data, identifying patterns, objects, and actions within images and videos.
-- **Large Language Models** (e.g., GPT-4) are proficient in understanding and generating human-like text, enabling nuanced interactions and contextual understanding.
+- **Large Language Models** (e.g., [GPT-4](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer)) are proficient in understanding and generating human-like text, enabling nuanced interactions and contextual understanding.
 
 Together, they enable applications that require both visual and textual comprehension, such as automated content creation, intelligent video summarization, and enhanced accessibility features.
 
@@ -35,7 +35,7 @@ Together, they enable applications that require both visual and textual comprehe
 - **RAG Mechanism**: Enhances LLMs by integrating a retrieval component that fetches relevant data from external sources (e.g., databases, documents, images) to inform the generation process.
 - **Multi-Agent Coordination**: Different agents specialize in various aspects of data processing (e.g., one handles image analysis, another manages textual data), ensuring comprehensive and efficient task execution.
 
-### **3. Token Costs and Pricing for Image Processing with GPT-4 Turbo Vision**
+### **3. Token Costs and Pricing for Image Processing with [GPT-4](https://openai.com/) Turbo Vision**
 
 OpenAI's GPT-4 Turbo with Vision capabilities offers powerful tools for processing images and videos. Understanding the token costs associated with these operations is crucial for budgeting and optimizing usage.
 
@@ -82,7 +82,7 @@ Building and implementing RAG systems using multimodal data involves several key
 
 #### **a. Analyzing Documents and Invoices**
 - **Process**:
-  1. **OCR Processing**: Extract text from scanned documents using CV.
+  1. **[OCR](https://tesseract-ocr.github.io/) Processing**: Extract text from scanned documents using CV.
   2. **Data Retrieval**: Use RAG to fetch relevant financial data.
   3. **Automated Calculation**: Compute costs and generate summaries.
 - **Outcome**: Streamlined invoice processing with reduced manual intervention.

@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/adaptive-thresholding/
 description: "PSNR-based adaptive thresholding for image segmentation in OCR and license plate recognition."
 ---
 
-PSNR-based adaptive thresholding for image segmentation in OCR and license plate recognition.
+[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based adaptive [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) and [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition).
 
 Adaptive_Image_Thresholding_Based_on_the_Peak_Signal-to-noise_Ratio
 
@@ -18,17 +18,17 @@ Adaptive_Image_Thresholding_Based_on_the_Peak_Signal-to-noise_Ratio
 
   <img src="/farshid/content/adaptive-thresholding-psnr.png" alt="Adaptive Image Thresholding Based on the Peak Signal-to-noise Ratio" style="max-width: 100%; height: auto;">
 
-# Mind Map: Adaptive Image Thresholding Based on PSNR
+# Mind Map: Adaptive Image [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) Based on [PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html)
 
 ## 1. Introduction
 - **Research Focus**: Enhancing image thresholding techniques using Peak Signal-to-noise Ratio (PSNR).
 - **Key Concept**: PSNR-based thresholding improves object-background separation in images.
-- **Applications**: License Plate Recognition (LPR), Optical Character Recognition (OCR), Standard and Handwritten Image Processing.
+- **Applications**: [License Plate Recognition](https://github.com/openalpr/openalpr) (LPR), [Optical Character Recognition](https://tesseract-ocr.github.io/) (OCR), Standard and Handwritten Image Processing.
 
 ## 2. Key Components
 
 ### 2.1 Thresholding
-- **Definition**: Segmentation technique used to differentiate objects from the background in images.
+- **Definition**: [Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html) technique used to differentiate objects from the background in images.
 - **Types**:
   - **Single Thresholding**: Produces binary images; faster computation.
   - **Multilevel Thresholding**: Produces gray-scale images; more complex but can capture finer details.

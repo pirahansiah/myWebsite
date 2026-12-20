@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/grid-computing/
 description: "Grid computing infrastructure implementation and evaluation at Tafresh University."
 ---
 
-Grid computing infrastructure implementation and evaluation at Tafresh University.
+[Grid computing](https://en.wikipedia.org/wiki/Grid_computing) infrastructure implementation and evaluation at Tafresh University.
 
 TafreshGrid_Grid_computing_in_Tafresh_university
 
@@ -19,18 +19,18 @@ https://www.pirahansiah.com/notes/pubs/papers/TafreshGrid_Grid_computing_in_Tafr
 
   <img src="/farshid/content/tafreshgrid-grid-computing.png" alt="My Conference Paper: TafreshGrid Grid computing in Tafresh university "  style="max-width: 100%; height: auto;">
 
-# TafreshGrid: Grid Computing in Tafresh University
+# TafreshGrid: [Grid Computing](https://www.globus.org/) in Tafresh University
 
 ## 1. Introduction
    - **Objective**: Introduce TafreshGrid as a grid computing project aimed at solving computational problems in multiple institutions.
    - **Grid Computing**:
-     - Coordinates distributed computing resources.
+     - Coordinates [distributed computing](https://en.wikipedia.org/wiki/Distributed_computing) resources.
      - Makes a virtual single image of heterogeneous resources to solve complex problems.
 
 ## 2. Project Overview
    - **Phases of TafreshGrid Project**:
-     1. **Implementation**: Setting up the grid infrastructure at Azad University, Tafresh branch.
-     2. **Development**: Extending the project to all Azad University branches.
+     1. **Implementation**: Setting up the grid infrastructure at [Azad University](https://en.wikipedia.org/wiki/Islamic_Azad_University), Tafresh branch.
+     2. **Development**: Extending the project to all [Azad University](https://www.iau.ac.ir/) branches.
      3. **Expansion**: Connecting TafreshGrid to the national grid computing infrastructure.
 
 ## 3. Pre-Requisites for Grid Computing
@@ -45,7 +45,7 @@ https://www.pirahansiah.com/notes/pubs/papers/TafreshGrid_Grid_computing_in_Tafr
 ## 4. Software Installation
    - **Key Tools**:
      - Globus Toolkit 5.0.1 for grid computing.
-     - Linux (Debian) installed on connected computers.
+     - [Linux](https://en.wikipedia.org/wiki/Linux) ([official](https://www.linuxfoundation.org/)) (Debian) installed on connected computers.
    - **Installation Process**:
      - Install and configure Globus on all compute nodes.
      - Setup security for authentication and authorization.

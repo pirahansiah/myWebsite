@@ -5,7 +5,7 @@ permalink: /notes/docs/pycuda/
 description: "Explanation of how PyCUDA compiles and executes CUDA kernels written in C from Python, with step-by-step examples."
 ---
 
-Explanation of how PyCUDA compiles and executes CUDA kernels written in C from Python, with step-by-step examples.
+Explanation of how [PyCUDA](https://documen.tician.de/pycuda/) compiles and executes [CUDA](https://en.wikipedia.org/wiki/CUDA) kernels written in C from [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), with step-by-step examples.
 
 How PyCUDA Reads and Runs C Kernels
 
@@ -13,7 +13,7 @@ How PyCUDA Reads and Runs C Kernels
 
 # How PyCUDA Reads and Runs C Kernels
 
-In **PyCUDA**, you can run **CUDA kernels** (which are typically written in C or C++) directly from Python. PyCUDA provides a way to write CUDA code as a string, compile it at runtime, and execute it on the GPU. Let's walk through the process step-by-step, explaining how PyCUDA interacts with a kernel written in C and runs it.
+In **PyCUDA**, you can run **[CUDA](https://developer.nvidia.com/cuda-zone) kernels** (which are typically written in C or [C++](https://en.wikipedia.org/wiki/C%2B%2B)) directly from [Python](https://www.python.org/). PyCUDA provides a way to write CUDA code as a string, compile it at runtime, and execute it on the [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit). Let's walk through the process step-by-step, explaining how PyCUDA interacts with a kernel written in C and runs it.
 
 ## 1. Importing PyCUDA Modules
 The following lines import PyCUDA’s functionalities:
@@ -24,7 +24,7 @@ import pycuda.driver as cuda
 import pycuda.autoinit
 ```
 
-- **`pycuda.driver as cuda`**: This module provides the basic interface to communicate with the CUDA driver, which manages GPU resources and executes code.
+- **`pycuda.driver as cuda`**: This module provides the basic interface to communicate with the CUDA driver, which manages [GPU](https://www.nvidia.com/) resources and executes code.
 - **`pycuda.autoinit`**: This module automatically initializes CUDA when you import it, setting up the GPU and its context (the memory space for the program to run).
 - **`pycuda.curandom`**: This module is used to generate random numbers on the GPU using CUDA’s random number generation capabilities.
 
@@ -93,7 +93,7 @@ cuda.memcpy_htod(b_gpu, b)
 ```
 
 - **`cuda.mem_alloc()`**: Allocates GPU memory for the arrays.
-- **`cuda.memcpy_htod()`**: Copies data from the host (CPU) to the device (GPU).
+- **`cuda.memcpy_htod()`**: Copies data from the host ([CPU](https://en.wikipedia.org/wiki/Central_processing_unit)) to the device (GPU).
 
 ### d) Running the Kernel
 Now that the memory is allocated and the kernel is compiled, you can execute the kernel on the GPU:
@@ -115,7 +115,7 @@ cuda.memcpy_dtoh(result, result_gpu)
 print(result)  # Output: [6 8 10 12]
 ```
 
-- **`cuda.memcpy_dtoh()`**: Copies the result from the device (GPU) back to the host (CPU).
+- **`cuda.memcpy_dtoh()`**: Copies the result from the device (GPU) back to the host ([CPU](https://www.intel.com/)).
 - Finally, the result is printed, showing the sum of the arrays.
 
 ## 5. Running the Kernel in Your Example

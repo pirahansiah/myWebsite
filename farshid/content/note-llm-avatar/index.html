@@ -338,18 +338,18 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Build a fully local video avatar generator using Ollama LLM, Piper TTS, and Wav2Lip without cloud services.</p>
-<h1 id="building-a-local-video-avatar-generator-using-ollama-and-open-source-tools">Building a Local Video Avatar Generator Using Ollama and Open-Source Tools</h1>
+<p>Build a fully local video avatar generator using <a href="https://en.wikipedia.org/wiki/Ollama">Ollama</a> <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a>, Piper TTS, and Wav2Lip without cloud services.</p>
+<h1 id="building-a-local-video-avatar-generator-using-ollama-and-open-source-tools">Building a Local Video Avatar Generator Using <a href="https://ollama.com/">Ollama</a> and Open-Source Tools</h1>
 <p>Creating a video avatar generator completely locally without cloud services or API keys is challenging but possible. Here's a step-by-step guide to build a system that generates talking video avatars using locally-run models.</p>
 <h2 id="prerequisites">Prerequisites</h2>
 <ul>
-<li>A computer with decent GPU (at least 8GB VRAM recommended)</li>
+<li>A computer with decent <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> (at least 8GB VRAM recommended)</li>
 <li>16GB+ RAM</li>
 <li>50GB+ free storage space</li>
 <li>Linux or macOS (Windows with WSL also works)</li>
 <li>Basic familiarity with command line</li>
 </ul>
-<h2 id="step-1-set-up-ollama-for-local-llm">Step 1: Set Up Ollama for Local LLM</h2>
+<h2 id="step-1-set-up-ollama-for-local-llm">Step 1: Set Up Ollama for Local <a href="https://huggingface.co/">LLM</a></h2>
 <p>Ollama allows you to run large language models locally for text generation.</p>
 <ol>
 <li>Install Ollama:
@@ -382,7 +382,7 @@
    sudo apt-get install -y build-essential python3-pip python3-venv</code></p>
 </li>
 <li>
-<p>Set up a Python virtual environment:
+<p>Set up a Python <a href="https://en.wikipedia.org/wiki/Virtual_environment">virtual environment</a> (<a href="https://docs.python.org/3/tutorial/venv.html">official</a>):
    <code>bash
    python3 -m venv ~/venv-tts
    source ~/venv-tts/bin/activate</code></p>
@@ -509,10 +509,10 @@ if __name__ == &quot;__main__&quot;:
    <code>bash
    ./avatar_generator.py --prompt "Write a short introduction about renewable energy" --face face.jpg --output avatar_video.mp4</code></li>
 </ol>
-<h2 id="step-7-add-optional-captions-using-local-whisper">Step 7: Add Optional Captions (Using Local Whisper)</h2>
+<h2 id="step-7-add-optional-captions-using-local-whisper">Step 7: Add Optional Captions (Using Local <a href="https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)">Whisper</a>)</h2>
 <ol>
 <li>
-<p>Install the local version of Whisper:
+<p>Install the local version of <a href="https://openai.com/index/whisper/">Whisper</a>:
    <code>bash
    python3 -m venv ~/venv-whisper
    source ~/venv-whisper/bin/activate
@@ -562,7 +562,7 @@ if __name__ == &quot;__main__&quot;:
 <p><strong>Memory Issues</strong>: If you encounter memory errors with Ollama or Wav2Lip, try using a smaller model or reducing batch sizes.</p>
 </li>
 <li>
-<p><strong>GPU Problems</strong>: Some models require CUDA. Make sure your GPU drivers are properly installed:
+<p><strong><a href="https://www.nvidia.com/">GPU</a> Problems</strong>: Some models require CUDA. Make sure your GPU drivers are properly installed:
    <code>bash
    # Check CUDA installation
    nvidia-smi</code></p>

@@ -5,14 +5,14 @@ permalink: /notes/courses/tensorflow-deploy/
 description: "TensorFlow deployment: browser-based TF.js, device-based TF Lite, data pipelines, and optimization."
 ---
 
-TensorFlow deployment: browser-based TF.js, device-based TF Lite, data pipelines, and optimization.
+[TensorFlow](https://en.wikipedia.org/wiki/TensorFlow) deployment: browser-based TF.js, device-based TF Lite, data pipelines, and optimization.
 
-# TensorFlow: Data and Deployment Specialization
+# [TensorFlow](https://www.tensorflow.org/): Data and Deployment Specialization
 
-## 4 Courses
+## 4 [Courses](https://en.wikipedia.org/wiki/Course_(education)) ([official](https://www.coursera.org/))
 
 1. **Browser-based Models with TensorFlow.js**
-2. **Device-based Models with TensorFlow Lite**
+2. **Device-based Models with [TensorFlow Lite](https://ai.google.dev/edge/litert)**
 3. **Data Pipelines with TensorFlow Data Services**
 4. **Advanced Deployment Scenarios with TensorFlow**
 
@@ -22,10 +22,10 @@ TensorFlow deployment: browser-based TF.js, device-based TF Lite, data pipelines
 - Efficient model ready to use
 
 ## Optimization Techniques
-- Quantization (all CPU platforms, reduced latency, low memory)
-- Weight pruning
+- [Quantization](https://huggingface.co/docs/transformers/main/en/quantization/overview) (all [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) ([official](https://www.intel.com/)) platforms, reduced latency, low memory)
+- Weight [pruning](https://en.wikipedia.org/wiki/Pruning_(artificial_neural_network))
 - Model topology transforms
 - Tensor decomposition
-- Distillation
+- [Distillation](https://en.wikipedia.org/wiki/Knowledge_distillation)
 
 #TensorFlow #EdgeAI #MobileML #FarshidPirahansiah

@@ -8,7 +8,7 @@ description: "System for targeted digital advertising using real-time facial ana
 System for targeted digital advertising using real-time facial analysis and demographic detection.
 
 date_modified: 2024-10-12
-tags: [patent, facial-recognition, advertising, deep-learning]
+tags: [[patent](https://en.wikipedia.org/wiki/Patent), facial-recognition, advertising, deep-learning]
 hashtags: "#patent #facialrecognition #advertising #deeplearning"
 ---
 
@@ -25,19 +25,19 @@ hashtags: "#patent #facialrecognition #advertising #deeplearning"
 
   <img src="/farshid/content/facial-analysis-advertisement.png" alt="SYSTEM AND METHOD FOR PROVIDING ADVERTISEMENT CONTENTS BASED ON FACIAL ANALYSIS WO2020141969A2" style="max-width: 100%; height: auto;">
 
-🎧 Listen and Explore 🗺️ the engaging audio discussion about the innovative patent “SYSTEM AND METHOD FOR PROVIDING ADVERTISEMENT CONTENTS BASED ON FACIAL ANALYSIS WO2020141969A2”!
+🎧 Listen and Explore 🗺️ the engaging audio discussion about the innovative [patent](https://patents.google.com/) “SYSTEM AND METHOD FOR PROVIDING ADVERTISEMENT CONTENTS BASED ON FACIAL ANALYSIS WO2020141969A2”!
 
-This system leverages facial recognition technology to deliver personalized, dynamic ads tailored to users based on age, gender, emotions, and more—while prioritizing privacy! 🔒✨ Discover how AI is revolutionizing digital advertising by matching ads to user profiles without the need for direct personal data collection.
+This system leverages [facial recognition](https://en.wikipedia.org/wiki/Facial_recognition) technology to deliver personalized, dynamic ads tailored to users based on age, gender, emotions, and more—while prioritizing privacy! 🔒✨ Discover how [AI](https://www.aaai.org/) is revolutionizing digital advertising by matching ads to user profiles without the need for direct personal data collection.
 
 🔗 Mindmap visualization available too! Uncover how this innovation is shaping the future of advertising. #AI #FacialRecognition #DigitalMarketing #Innovation #LLM
 
 SYSTEM AND METHOD FOR PROVIDING ADVERTISEMENT CONTENTS BASED ON FACIAL ANALYSIS WO2020141969A2
 
-In this text delves into his patented innovation that transforms digital advertising by utilizing facial analysis to deliver targeted content. The system captures images of users through an embedded camera in digital signage and employs advanced face detection and analysis modules to extract key facial features such as age range, gender, emotions (e.g., happy, sad, angry), styles (e.g., eyeglasses, beard), and attention indicators like gaze direction.
+In this text delves into his patented innovation that transforms digital advertising by utilizing facial analysis to deliver targeted content. The system captures images of users through an [embedded](https://en.wikipedia.org/wiki/Embedded_system) ([official](https://www.arm.com/markets/embedded)) [camera](https://en.wikipedia.org/wiki/Camera) in digital signage and employs advanced face detection and analysis modules to extract key facial features such as age range, gender, emotions (e.g., happy, sad, angry), styles (e.g., eyeglasses, beard), and attention indicators like gaze direction.
 
 By statistically analyzing these features using trained classification models, the system computes a "weighted image" representing the user's profile. This profile is then matched with a database of weighted advertisements based on predefined matching rules provided by advertisers. The most relevant advertisement is seamlessly displayed on the screen, enhancing user engagement by presenting content tailored to the individual's possible interests—all without directly collecting personal information.
 
-This innovative approach overcomes the limitations of traditional digital advertising, which often lacks interactivity and personalization. By integrating deep learning technologies and ensuring user privacy, Dr. Pirahansiah's system offers a dynamic and efficient solution that benefits both advertisers and consumers, marking a significant advancement in the field of digital advertising.
+This innovative approach overcomes the limitations of traditional digital advertising, which often lacks interactivity and personalization. By integrating [deep learning](https://en.wikipedia.org/wiki/Deep_learning) ([official](https://www.deeplearning.ai/)) technologies and ensuring user privacy, Dr. Pirahansiah's system offers a dynamic and efficient solution that benefits both advertisers and consumers, marking a significant advancement in the field of digital advertising.
 
 ---
 # Patent Application WO 2020/141969 A2 - Digital Advertising System

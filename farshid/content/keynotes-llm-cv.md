@@ -5,15 +5,15 @@ permalink: /notes/pubs/keynotes/llm-cv/
 description: "Keynote on token economics, multimodal RAG, and practical CV+LLM applications."
 ---
 
-Keynote on token economics, multimodal RAG, and practical CV+LLM applications.
+Keynote on token economics, multimodal [RAG](https://en.wikipedia.org/wiki/Retrieval-augmented_generation), and practical CV+[LLM](https://en.wikipedia.org/wiki/Large_language_model) applications.
 
-# Where LLMs Meet Computer Vision: Unlocking Multimodal AI
+# Where [LLMs](https://huggingface.co/) Meet [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision): Unlocking Multimodal [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)
 
-AI models like GPT-4 Turbo, Google Gemini 1.5 Pro, and Claude 3 Opus offer advanced multimodal processing, each excelling in specific tasks from text generation to image analysis. Their pricing varies based on token usage, making it essential to choose the model that best fits your project’s needs.
+[AI](https://www.aaai.org/) models like [GPT-4](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer) Turbo, Google Gemini 1.5 Pro, and [Claude](https://www.anthropic.com/claude) 3 Opus offer advanced multimodal processing, each excelling in specific tasks from text generation to image analysis. Their pricing varies based on token usage, making it essential to choose the model that best fits your project’s needs.
 
-### AI Model Cost Calculator: Optimizing Costs for Computer Vision and Multimodal AI Solutions
+### AI Model Cost Calculator: Optimizing Costs for [Computer Vision](https://www.thecvf.com/) and Multimodal AI Solutions
 
-My AI Model Cost Calculator with the latest pricing for GPT-4 Turbo, Google Gemini 1.5 Pro, and Claude 3 Opus! 💡 Calculate text and image processing costs easily with real-time estimates. Check it out! #AI #MachineLearning #CostCalculator #GPT4 #Claude #GoogleGemini
+My AI Model Cost Calculator with the latest pricing for [GPT-4](https://openai.com/) Turbo, Google Gemini 1.5 Pro, and Claude 3 Opus! 💡 Calculate text and image processing costs easily with real-time estimates. Check it out! #AI #MachineLearning #CostCalculator #GPT4 #Claude #GoogleGemini
 - [AI Model Cost Calculator: Optimizing Costs for Computer Vision and Multimodal AI Solutions](/farshid/content/computer-vision.md)
 
 ### How image to token

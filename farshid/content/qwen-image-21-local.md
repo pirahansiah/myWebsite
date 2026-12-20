@@ -6,11 +6,11 @@ description: "A complete local text-to-image setup on an RTX 4060 Laptop: the 7B
 tags: [local-ai, image-generation, comfyui, gguf, qwen, quantization]
 hashtags: "#localllm #comfyui #gguf #imagegeneration #edgeai"
 ---
-# Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it
+# [Qwen-Image](https://en.wikipedia.org/wiki/Qwen)-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it
 
-This page records the full setup, configuration, and testing of **Qwen-Image-2.1** as a local text-to-image generator on a Windows laptop with an 8 GB GPU. It ends with a working one-command script that turns a text file into an image.
+This page records the full setup, configuration, and testing of **[Qwen-Image](https://qwenlm.github.io/)-2.1** as a local text-to-image generator on a Windows laptop with an 8 GB GPU. It ends with a working one-command script that turns a text file into an image.
 
-It also records a failure worth reading. The pipeline loaded without error, ran to completion in 120 seconds, and produced pure noise on every prompt. The cause was one wrong node type. The diagnosis is included because the same class of error will appear in other GGUF-plus-safetensors pipelines.
+It also records a failure worth reading. The pipeline loaded without error, ran to completion in 120 seconds, and produced pure noise on every prompt. The cause was one wrong node type. The diagnosis is included because the same class of error will appear in other [GGUF](https://github.com/ggml-org/ggml)-plus-safetensors pipelines.
 
 The companion page for language models on the same hardware is [Tips and tricks to run a local model for Hermes Agent on your laptop](/farshid/content/localAI.md).
 
@@ -20,7 +20,7 @@ The companion page for language models on the same hardware is [Tips and tricks 
 |---|---|
 | GPU | NVIDIA GeForce RTX 4060 Laptop |
 | VRAM | 8,188 MiB total |
-| Driver | 596.08, CUDA 13.2 capable |
+| Driver | 596.08, [CUDA](https://en.wikipedia.org/wiki/CUDA) 13.2 capable |
 | RAM | 32 GB |
 | CPU | Intel Core Ultra 7 155H |
 | OS | Windows 11 |
@@ -51,7 +51,7 @@ The model runs as three separate files. All of them are needed.
 
 | File | Size | Purpose |
 |---|---|---|
-| `qwen-image-2.1-Q4_K_M.gguf` | 4.29 GiB | the transformer |
+| `qwen-image-2.1-Q4_K_M.gguf` | 4.29 GiB | the [transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning)) |
 | `qwen3vl_8b_int8_convrot.safetensors` | 8.71 GiB | the text encoder |
 | `qwen_image_2.1_vae_bf16.safetensors` | 644 MiB | the VAE |
 
@@ -77,7 +77,7 @@ D:\ollama\
     server.log
 ```
 
-A file named `extra_model_paths.yaml` in the ComfyUI folder points ComfyUI at `D:\ollama\qwen-image-2.1`, so the 14 GB of weights are not duplicated into the ComfyUI tree.
+A file named `extra_model_paths.yaml` in the [ComfyUI](https://www.comfy.org/) folder points ComfyUI at `D:\ollama\qwen-image-2.1`, so the 14 GB of weights are not duplicated into the ComfyUI tree.
 
 ### The `-arch.gguf` file
 
@@ -95,7 +95,7 @@ print(r.fields["general.architecture"])   # must print a ReaderField, not None
 
 ## Install
 
-Python 3.11 virtual environment, then PyTorch with **cu130**.
+[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) 3.11 virtual environment, then PyTorch with **cu130**.
 
 ```bash
 cd /d/ollama
@@ -181,7 +181,7 @@ Five nodes. The settings are taken from the official ComfyUI template `image_qwe
 
 | Node | Class | Setting |
 |---|---|---|
-| transformer | `UnetLoaderGGUF` | `qwen-image-2.1-Q4_K_M-arch.gguf` |
+| [transformer](https://huggingface.co/docs/transformers/index) | `UnetLoaderGGUF` | `qwen-image-2.1-Q4_K_M-arch.gguf` |
 | text encoder | **`CLIPLoader`** | `qwen3vl_8b_int8_convrot.safetensors`, type `qwen_image` |
 | VAE | `VAELoader` | `qwen_image_2.1_vae_bf16.safetensors` |
 | conditioning | `TextEncodeQwenImage21` | prompt, negative, resolution 1024 |
@@ -423,8 +423,8 @@ These are all normal and were wrongly suspected during diagnosis:
 
 ---
 
-(base) PS D:\ollama> python ./gen.py
-prompt file : D:\ollama\im.txt
+(base) PS D:\[ollama](https://en.wikipedia.org/wiki/Ollama)> python ./gen.py
+prompt file : D:\[ollama](https://ollama.com/)\im.txt
 prompt      : a red apple on a wooden table, studio lighting, photorealistic
 size        : 1024x1024   steps: 25   cfg: 1.0   seed: 2042660899
 queued      : 

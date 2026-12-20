@@ -5,7 +5,7 @@ permalink: /notes/prompts/
 description: "Write ONE short sentence (max 20 words) summarising a technical note. Title: {title} Key terms: {topterms} Headings: {headings} Reply with the sentence only, no labels."
 ---
 
-# LLM Prompts for Knowledge Graph
+# [LLM](https://en.wikipedia.org/wiki/Large_language_model) ([official](https://huggingface.co/)) Prompts for Knowledge Graph
 
 ## Summarize Note
 
@@ -34,10 +34,10 @@ Strongly prefer:
 - README or docs only if they contain substantial project-specific architecture/domain knowledge
 
 Deprioritize or exclude:
-- Environment/tooling files: .conda, venv, .venv, node_modules, __pycache__, .idea, .vscode
+- Environment/tooling files: .conda, [venv](https://en.wikipedia.org/wiki/Virtual_environment) ([official](https://docs.python.org/3/tutorial/venv.html)), .venv, node_modules, __pycache__, .idea, .vscode
 - Lockfiles and dependency manifests unless uniquely important to understanding architecture
 - Build outputs, generated files, caches, logs, binaries, datasets, notebooks with only experiments
-- Generic CI/CD, formatting, linting, launch settings, editor settings
+- Generic [CI/CD](https://en.wikipedia.org/wiki/Continuous_integration) ([official](https://github.com/features/actions)), formatting, linting, launch settings, editor settings
 - Tests unless they are the clearest documentation of critical behavior or domain rules
 
 Selection rules:
@@ -48,8 +48,8 @@ Selection rules:
 - If unsure, favor files closer to core runtime/domain logic over peripheral utilities.
 
 Output requirements:
-- Return valid JSON only.
-- Do not include explanations, markdown, comments, or trailing text.
+- Return valid [JSON](https://en.wikipedia.org/wiki/JSON) ([official](https://www.json.org/)) only.
+- Do not include explanations, [markdown](https://en.wikipedia.org/wiki/Markdown) ([official](https://daringfireball.net/projects/markdown/)), comments, or trailing text.
 - Use exactly this schema: {{"keep":[indices]}}
 - Indices must be integers from the provided file list.
 - Do not invent indices.

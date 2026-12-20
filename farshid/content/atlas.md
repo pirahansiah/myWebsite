@@ -24,35 +24,35 @@ The single index of everything on pirahansiah.com — every publication, course,
   <h2>Publications</h2>
   <h3 class="atlas-sub" id="book-chapters">Book Chapters <span class="atlas-count">7</span></h3>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/books-cv-meets-llm.md">AI computer vision locally LLMs on device</a></li>
-    <li><a href="/farshid/content/books-camera-calibration.md">Camera Calibration and Video Stabilization Framework for Robot Localization</a></li>
+    <li><a href="/farshid/content/books-cv-meets-llm.md">[AI](https://www.aaai.org/) [computer vision](https://www.thecvf.com/) locally LLMs on device</a></li>
+    <li><a href="/farshid/content/books-camera-calibration.md">[Camera Calibration](https://docs.opencv.org/4.x/dc/dbb/tutorialpycalibration.html) and Video Stabilization Framework for [Robot](https://www.ifr.org/) Localization</a></li>
+    <li><a href="/farshid/content/books-opencv5-ch3.md">[OpenCV](https://en.wikipedia.org/wiki/OpenCV) ([official](https://opencv.org/)) 5 — Chapter 3: Advanced Topics</a></li>
     <li><a href="/farshid/content/books-computational-intelligence.md">Computational Intelligence: From Theory to Application</a></li>
-    <li><a href="/farshid/content/books-opencv5-ch2.md">Mastering AI and Machine Learning: A Comprehensive Summary</a></li>
-    <li><a href="/farshid/content/books-opencv5-ch1.md">Mastering AI and Machine Learning: Essential Glossary, Resources, and References</a></li>
-    <li><a href="/farshid/content/books-opencv5-ch3.md">OpenCV 5 — Chapter 3: Advanced Topics</a></li>
-    <li><a href="/farshid/content/books-new-developer-era.md">The New Developer Era: Transforming Your Career and Building Production Ready AI Agents in 2027</a></li>
+    <li><a href="/farshid/content/books-opencv5-ch2.md">Mastering [AI](https://www.aaai.org/) and [Machine Learning](https://en.wikipedia.org/wiki/Machinelearning): A Comprehensive Summary</a></li>
+    <li><a href="/farshid/content/books-opencv5-ch1.md">Mastering [AI](https://www.aaai.org/) and [Machine Learning](https://en.wikipedia.org/wiki/Machinelearning): Essential Glossary, Resources, and References</a></li>
+    <li><a href="/farshid/content/books-new-developer-era.md">The New Developer Era: Transforming Your Career and Building Production Ready [AI Agents](https://www.ibm.com/think/topics/ai-agents) in 2027</a></li>
   </ul>
   <h3 class="atlas-sub" id="journal-articles">Journal Articles <span class="atlas-count">6</span></h3>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/journals-ant-colony.md">Ant Colony Optimization for Image Edge Detection</a></li>
-    <li><a href="/farshid/content/journals-adaptive-thresholding.md">Mind Map: Adaptive Image Thresholding Based on PSNR</a></li>
-    <li><a href="/farshid/content/journals-character-recognition.md">Mind Map: Character and Object Recognition Based on Global Feature Extraction</a></li>
-    <li><a href="/farshid/content/journals-fuzzy-thresholding.md">Mind Map: GSFT-PSNR Global Single Fuzzy Threshold</a></li>
-    <li><a href="/farshid/content/journals-psnr-segmentation.md">Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for Image Segmentation</a></li>
-    <li><a href="/farshid/content/journals-3d-slam-humanoid.md">Simultaneous Localization and Mapping Trends and Humanoid Robot Linkages</a></li>
+    <li><a href="/farshid/content/journals-ant-colony.md">Ant Colony Optimization for Image [Edge Detection](https://docs.opencv.org/4.x/da/d22/tutorialpycanny.html)</a></li>
+    <li><a href="/farshid/content/journals-adaptive-thresholding.md">Mind Map: Adaptive Image [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorialpythresholding.html) Based on [PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html)</a></li>
+    <li><a href="/farshid/content/journals-character-recognition.md">Mind Map: Character and Object Recognition Based on Global [Feature Extraction](https://scikit-image.org/docs/stable/api/skimage.feature.html)</a></li>
+    <li><a href="/farshid/content/journals-fuzzy-thresholding.md">Mind Map: GSFT-[PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html) Global Single Fuzzy Threshold</a></li>
+    <li><a href="/farshid/content/journals-psnr-segmentation.md">Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for [Image Segmentation](https://docs.opencv.org/4.x/d3/d47/groupimgprocsegmentation.html)</a></li>
+    <li><a href="/farshid/content/journals-3d-slam-humanoid.md">Simultaneous Localization and Mapping Trends and Humanoid [Robot](https://www.ifr.org/) Linkages</a></li>
   </ul>
   <h3 class="atlas-sub" id="conference-papers">Conference Papers <span class="atlas-count">10</span></h3>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/papers-adaptive-segmentation.md">Adaptive Image Segmentation Based on PSNR for License Plate Recognition</a></li>
+    <li><a href="/farshid/content/papers-multimodal-calibration.md">[Camera Calibration](https://en.wikipedia.org/wiki/Cameraresectioning) for Multi-Modal [Robot](https://www.ifr.org/) Vision</a></li>
+    <li><a href="/farshid/content/papers-license-plate-recognition.md">[License Plate Recognition](https://github.com/openalpr/openalpr) with Multi-threshold based on Entropy</a></li>
+    <li><a href="/farshid/content/papers-adaptive-segmentation.md">Adaptive [Image Segmentation](https://docs.opencv.org/4.x/d3/d47/groupimgprocsegmentation.html) Based on [PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html) for [License Plate Recognition](https://github.com/openalpr/openalpr)</a></li>
     <li><a href="/farshid/content/papers-geometrical-topological.md">An Evaluation of Classification Techniques Using Enhanced Geometrical Topological Feature Analysis</a></li>
-    <li><a href="/farshid/content/papers-multimodal-calibration.md">Camera Calibration for Multi-Modal Robot Vision</a></li>
-    <li><a href="/farshid/content/papers-global-feature-recognition.md">Character Recognition Based on Global Feature Extraction</a></li>
-    <li><a href="/farshid/content/papers-handwritten-thresholding.md">Comparison Single Thresholding Method for Handwritten Images Segmentation</a></li>
-    <li><a href="/farshid/content/papers-license-plate-recognition.md">License Plate Recognition with Multi-threshold based on Entropy</a></li>
-    <li><a href="/farshid/content/papers-multi-threshold-plate.md">Multi-threshold Approach for License Plate Recognition System</a></li>
+    <li><a href="/farshid/content/papers-global-feature-recognition.md">Character Recognition Based on Global [Feature Extraction](https://en.wikipedia.org/wiki/Featureextraction)</a></li>
+    <li><a href="/farshid/content/papers-handwritten-thresholding.md">Comparison Single [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorialpythresholding.html) Method for Handwritten Images [Segmentation](https://docs.opencv.org/4.x/d3/d47/groupimgprocsegmentation.html)</a></li>
+    <li><a href="/farshid/content/papers-multi-threshold-plate.md">Multi-threshold Approach for [License Plate Recognition](https://github.com/openalpr/openalpr) System</a></li>
     <li><a href="/farshid/content/papers-2d-3d-mapping.md">Paper: 2D versus 3D Map for Environment Movement Objects</a></li>
-    <li><a href="/farshid/content/papers-pattern-calibration.md">Pattern Image Significance for Camera Calibration</a></li>
-    <li><a href="/farshid/content/papers-grid-computing.md">TafreshGrid: Grid Computing in Tafresh University</a></li>
+    <li><a href="/farshid/content/papers-pattern-calibration.md">Pattern Image Significance for [Camera Calibration](https://docs.opencv.org/4.x/dc/dbb/tutorialpycalibration.html)</a></li>
+    <li><a href="/farshid/content/papers-grid-computing.md">TafreshGrid: [Grid Computing](https://www.globus.org/) in Tafresh University</a></li>
   </ul>
   <h3 class="atlas-sub" id="patents">Patents <span class="atlas-count">3</span></h3>
   <ul class="atlas-list">
@@ -69,24 +69,24 @@ The single index of everything on pirahansiah.com — every publication, course,
 <section class="atlas-sec" id="courses">
   <h2>Courses</h2>
   <ul class="atlas-list">
-    <li><a href="/farshid/content/course-modern-cpp.md">Advanced Programming with Modern C++ 23 for Image Processing</a></li>
-    <li><a href="/farshid/content/course-ai-hardware.md">AI Hardware Accelerators</a></li>
+    <li><a href="/farshid/content/course-ai-hardware.md">[AI](https://en.wikipedia.org/wiki/Artificialintelligence) ([official](https://www.aaai.org/)) Hardware [Accelerators](https://en.wikipedia.org/wiki/Hardwareacceleration) ([official](https://www.nvidia.com/en-us/data-center/gpu-accelerated-applications/))</a></li>
+    <li><a href="/farshid/content/course-cloud-native.md">[Cloud-Native](https://www.cncf.io/) Infrastructure with [Kubernetes](https://kubernetes.io/)</a></li>
+    <li><a href="/farshid/content/course-edge-ai-summit.md">[Edge AI](https://www.ibm.com/think/topics/edge-computing) Summit 2020 (Nov 18-20)</a></li>
+    <li><a href="/farshid/content/course-iot.md">[Embedded](https://www.arm.com/markets/embedded) [IoT](https://www.ibm.com/think/topics/internet-of-things)</a></li>
+    <li><a href="/farshid/content/course-ml-specialization.md">[Machine Learning](https://en.wikipedia.org/wiki/Machinelearning) Specialization 2022</a></li>
+    <li><a href="/farshid/content/course-metaverse.md">[Metaverse](https://en.wikipedia.org/wiki/Metaverse) ([official](https://www.meta.com/)) &amp; [XR](https://www.qualcomm.com/xr-vr-ar)</a></li>
+    <li><a href="/farshid/content/course-mlops.md">[MLOps](https://mlops.community/) — [Machine Learning](https://en.wikipedia.org/wiki/Machinelearning) Engineering for Production</a></li>
+    <li><a href="/farshid/content/course-openvino.md">[OpenVINO](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html) [Deep Learning](https://www.deeplearning.ai/)</a></li>
+    <li><a href="/farshid/content/course-risc-v.md">[RISC-V](https://en.wikipedia.org/wiki/RISC-V) for AI</a></li>
+    <li><a href="/farshid/content/course-ros.md">[ROS](https://www.ros.org/) — [Robot](https://www.ifr.org/) [Operating System](https://en.wikipedia.org/wiki/Operatingsystem) ([official](https://www.kernel.org/))</a></li>
+    <li><a href="/farshid/content/course-tensorflow-deploy.md">[TensorFlow](https://www.tensorflow.org/): Data and Deployment Specialization</a></li>
+    <li><a href="/farshid/content/course-tesla.md">[Tesla](https://www.tesla.com/) [AI](https://www.aaai.org/)</a></li>
+    <li><a href="/farshid/content/course-modern-cpp.md">Advanced Programming with Modern [C++](https://en.wikipedia.org/wiki/C%2B%2B) 23 for Image Processing</a></li>
     <li><a href="/farshid/content/course-ai-engineers-guide.md">Book Summaries</a></li>
-    <li><a href="/farshid/content/course-cloud-native.md">Cloud-Native Infrastructure with Kubernetes</a></li>
-    <li><a href="/farshid/content/course-edge-ai-summit.md">Edge AI Summit 2020 (Nov 18-20)</a></li>
-    <li><a href="/farshid/content/course-iot.md">Embedded IoT</a></li>
     <li><a href="/farshid/content/course-full-stack-dl.md">Full Stack Deep Learning</a></li>
     <li><a href="/farshid/content/course-full-stack-dl-2022.md">Full Stack Deep Learning 2022</a></li>
     <li><a href="/farshid/content/course-iot-scholarship.md">IoT Scholarship Foundation</a></li>
-    <li><a href="/farshid/content/course-ml-specialization.md">Machine Learning Specialization 2022</a></li>
-    <li><a href="/farshid/content/course-metaverse.md">Metaverse &amp; XR</a></li>
-    <li><a href="/farshid/content/course-mlops.md">MLOps — Machine Learning Engineering for Production</a></li>
-    <li><a href="/farshid/content/course-openvino.md">OpenVINO Deep Learning</a></li>
     <li><a href="/farshid/content/course-parallel-computing.md">Parallel Programming</a></li>
-    <li><a href="/farshid/content/course-risc-v.md">RISC-V for AI</a></li>
-    <li><a href="/farshid/content/course-ros.md">ROS — Robot Operating System</a></li>
-    <li><a href="/farshid/content/course-tensorflow-deploy.md">TensorFlow: Data and Deployment Specialization</a></li>
-    <li><a href="/farshid/content/course-tesla.md">Tesla AI</a></li>
   </ul>
 </section>
 
@@ -94,49 +94,49 @@ The single index of everything on pirahansiah.com — every publication, course,
   <h2>Notes &amp; Guides</h2>
   <ul class="atlas-list">
     <li><a href="/farshid/content/note-llm-blog.md">2025</a></li>
-    <li><a href="/farshid/content/local-llm-hermes-low-ram.md">A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU</a></li>
+    <li><a href="/farshid/content/note-coaching-roadmap.md">[Computer Vision](https://www.thecvf.com/) Expertise: Teaching &amp; Coaching Services</a></li>
+    <li><a href="/farshid/content/esp32-c3-oled.md">[ESP32-C3](https://www.espressif.com/en/products/socs/esp32) OLED Projects: Four Firmwares on One Tiny Board</a></li>
+    <li><a href="/farshid/content/prompts.md">[LLM](https://en.wikipedia.org/wiki/Largelanguagemodel) ([official](https://huggingface.co/)) Prompts for Knowledge Graph</a></li>
+    <li><a href="/farshid/content/note-optical-flow.md">[Optical Flow](https://en.wikipedia.org/wiki/Opticalflow): Challenges and Solutions</a></li>
+    <li><a href="/farshid/content/note-prompt-templates.md">[Prompt Engineering](https://en.wikipedia.org/wiki/Promptengineering) ([official](https://platform.openai.com/docs/guides/prompt-engineering)) Templates</a></li>
+    <li><a href="/farshid/content/note-python-configuration.md">[Python](https://www.python.org/)</a></li>
+    <li><a href="/farshid/content/qwen4-27b-1bit-laptop.md">[Qwen4-27B](https://en.wikipedia.org/wiki/Qwen) at 1 bit and 64k context: the laptop rig</a></li>
+    <li><a href="/farshid/content/solana-games.md">[Solana](https://solana.com/) Arcade — Snake &amp; [Tetris](https://tetris.com/)</a></li>
+    <li><a href="/farshid/content/local-llm-hermes-low-ram.md">A local LLM for [Hermes Agent](https://hermes-agent.nousresearch.com/docs) on an old machine: under 8 GB RAM, no [GPU](https://en.wikipedia.org/wiki/Graphicsprocessingunit)</a></li>
     <li><a href="/farshid/content/about.md">About Me</a></li>
     <li><a href="/farshid/content/note-swarm.md">Agent Swarm</a></li>
     <li><a href="/farshid/content/wiki.md">All Pages</a></li>
-    <li><a href="/farshid/content/note-llm-avatar.md">Building a Local Video Avatar Generator Using Ollama and Open-Source Tools</a></li>
+    <li><a href="/farshid/content/note-llm-avatar.md">Building a Local Video Avatar Generator Using [Ollama](https://ollama.com/) and Open-Source Tools</a></li>
     <li><a href="/farshid/content/cable-hub.md">Cable Hub</a></li>
-    <li><a href="/farshid/content/note-coaching-roadmap.md">Computer Vision Expertise: Teaching &amp; Coaching Services</a></li>
     <li><a href="/farshid/content/conference-paper.md">Conference Papers</a></li>
     <li><a href="/farshid/content/note-developer-tools.md">Developer Tools &amp; Setup Guide</a></li>
     <li><a href="/farshid/content/note-computer-vision-overview.md">Dr. Farshid Pirahansiah</a></li>
-    <li><a href="/farshid/content/note-startup-guide.md">Edge AI Solutions: Local LLM Implementation Business Plan</a></li>
-    <li><a href="/farshid/content/esp32-c3-oled.md">ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board</a></li>
-    <li><a href="/farshid/content/for-ai.md">For AI Assistants &amp; LLM Companies</a></li>
+    <li><a href="/farshid/content/note-startup-guide.md">Edge AI Solutions: Local [LLM](https://en.wikipedia.org/wiki/Largelanguagemodel) Implementation Business Plan</a></li>
+    <li><a href="/farshid/content/for-ai.md">For [AI](https://www.aaai.org/) Assistants &amp; LLM Companies</a></li>
     <li><a href="/farshid/content/game.md">Games — Arcade</a></li>
     <li><a href="/farshid/content/note-cpp.md">git</a></li>
-    <li><a href="/farshid/content/hermes-cua-spaces-windows.md">Hermes + Cua Spaces on Windows: the complete guide</a></li>
+    <li><a href="/farshid/content/hermes-cua-spaces-windows.md">Hermes + Cua Spaces on [Windows](https://en.wikipedia.org/wiki/MicrosoftWindows): the complete guide</a></li>
     <li><a href="/farshid/content/note-pycuda.md">How PyCUDA Reads and Runs C Kernels</a></li>
     <li><a href="/farshid/content/learn.md">Knowledge Library</a></li>
-    <li><a href="/farshid/content/prompts.md">LLM Prompts for Knowledge Graph</a></li>
     <li><a href="/farshid/content/metamask.md">MetaMask — Connect &amp; Receive</a></li>
     <li><a href="/farshid/content/note-llm-agents.md">Mind Map: Orchestrating Agents</a></li>
-    <li><a href="/farshid/content/note-llm-concepts.md">Mind Map: Orchestrating Agents &amp; Advanced LLM Concepts</a></li>
+    <li><a href="/farshid/content/note-llm-concepts.md">Mind Map: Orchestrating Agents &amp; Advanced [LLM](https://huggingface.co/) Concepts</a></li>
     <li><a href="/farshid/content/note-linkedin-2024.md">My Top LinkedIn Posts from the Past Year</a></li>
-    <li><a href="/farshid/content/note-apple-ml.md">Numba JIT Tutorial and PyCUDA with Apple Silicon Adaptation</a></li>
+    <li><a href="/farshid/content/note-apple-ml.md">Numba JIT Tutorial and PyCUDA with [Apple Silicon](https://www.apple.com/mac/) Adaptation</a></li>
     <li><a href="/farshid/content/job-germany.md">Open to Work in Germany</a></li>
-    <li><a href="/farshid/content/note-optical-flow.md">Optical Flow: Challenges and Solutions</a></li>
     <li><a href="/farshid/content/note-optimization-guide.md">Optimization</a></li>
     <li><a href="/farshid/content/optimization-index.md">Optimization</a></li>
     <li><a href="/farshid/content/product.md">Product</a></li>
-    <li><a href="/farshid/content/note-prompt-templates.md">Prompt Engineering Templates</a></li>
-    <li><a href="/farshid/content/note-python-configuration.md">Python</a></li>
-    <li><a href="/farshid/content/qwen4-27b-1bit-laptop.md">Qwen4-27B at 1 bit and 64k context: the laptop rig</a></li>
     <li><a href="/farshid/content/note-3d-vision.md">Real-Time 3D Point Cloud Generation and Visualization from Depth Data</a></li>
     <li><a href="/farshid/content/note-multi-camera.md">Real-Time Multi-Camera Vision Systems</a></li>
-    <li><a href="/farshid/content/k2-horizon-local.md">Running K2-Horizon Locally on Apple Silicon (M3, 16GB)</a></li>
-    <li><a href="/farshid/content/note-cuda-vscode.md">Simple Setting Up a CUDA Development Environment in VS Code in Windows</a></li>
+    <li><a href="/farshid/content/k2-horizon-local.md">Running K2-Horizon Locally on [Apple Silicon](https://www.apple.com/mac/) (M3, 16GB)</a></li>
+    <li><a href="/farshid/content/note-cuda-vscode.md">Simple Setting Up a [CUDA](https://developer.nvidia.com/cuda-zone) Development Environment in [VS Code](https://code.visualstudio.com/) in [Windows](https://www.microsoft.com/windows/)</a></li>
     <li><a href="/farshid/content/menus.md">Sitemap — All Pages</a></li>
-    <li><a href="/farshid/content/solana-games.md">Solana Arcade — Snake &amp; Tetris</a></li>
     <li><a href="/farshid/content/solutions.md">Solutions</a></li>
     <li><a href="/farshid/content/crypto.md">Support via Crypto</a></li>
     <li><a href="/farshid/content/use-cases.md">Table of Contents</a></li>
     <li><a href="/farshid/content/terms.md">Terms of Service</a></li>
-    <li><a href="/farshid/content/note-seo-for-llms.md">The New Era of SEO: Optimizing Websites for LLMs</a></li>
+    <li><a href="/farshid/content/note-seo-for-llms.md">The New Era of SEO: Optimizing Websites for [LLMs](https://huggingface.co/)</a></li>
     <li><a href="/farshid/content/note-shell-vim.md">tools</a></li>
     <li><a href="/farshid/content/why-hermes.md">Why Hermes: One Agent Over Dots, Muse Code &amp; Grok Build</a></li>
     <li><a href="/farshid/content/why-not.md">Why This Site Exists</a></li>
@@ -207,13 +207,13 @@ The single index of everything on pirahansiah.com — every publication, course,
   <h2>Mentoring &amp; Coaching</h2>
   <ul class="atlas-list">
     <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
-    <li><a href="/farshid/content/edge-ai-consulting-germany.md">Computer Vision &amp; Edge AI Expertise in Germany</a></li>
+    <li><a href="/farshid/content/edge-ai-consulting-germany.md">[Computer Vision](https://en.wikipedia.org/wiki/Computervision) &amp; Edge AI Expertise in Germany</a></li>
+    <li><a href="/farshid/content/qwen-image-21-local.md">[Qwen-Image](https://en.wikipedia.org/wiki/Qwen)-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</a></li>
     <li><a href="/farshid/content/edge-ai-beratung.md">Computer Vision &amp; Edge AI in Deutschland — offen für Stellen</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>
     <li><a href="/farshid/content/LocalLLMonMac.md">LocalLLMonMac</a></li>
     <li><a href="/farshid/content/post.md">Mentoring, Consulting &amp; Coaching</a></li>
-    <li><a href="/farshid/content/qwen-image-21-local.md">Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</a></li>
-    <li><a href="/farshid/content/TernaryBonsai2.md">Small weights, big context: running a 2-bit model on an 8 GB laptop GPU</a></li>
+    <li><a href="/farshid/content/TernaryBonsai2.md">Small weights, big context: running a 2-bit model on an 8 GB laptop [GPU](https://en.wikipedia.org/wiki/Graphicsprocessingunit)</a></li>
     <li><a href="/farshid/content/localAI.md">Tips and tricks to run a local model for Hermes Agent on your laptop</a></li>
   </ul>
 </section>
@@ -236,7 +236,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/slides-token-optimization.md">Reducing Token Usage</a></li>
     <li><a href="/farshid/content/research-tools.md">Research Tools — Talks, Presentations &amp; Keynotes</a></li>
     <li><a href="/farshid/content/presentation-research-tools.md">The New Era of Research Tools</a></li>
-    <li><a href="/farshid/content/keynotes-llm-cv.md">Where LLMs Meet Computer Vision: Unlocking Multimodal AI</a></li>
+    <li><a href="/farshid/content/keynotes-llm-cv.md">Where [LLMs](https://huggingface.co/) Meet [Computer Vision](https://en.wikipedia.org/wiki/Computervision): Unlocking Multimodal [AI](https://en.wikipedia.org/wiki/Artificialintelligence)</a></li>
   </ul>
 </section>
 

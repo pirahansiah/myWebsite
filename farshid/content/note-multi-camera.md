@@ -5,11 +5,11 @@ permalink: /notes/docs/multi-camera/
 description: "Deep technical guide to building real-time multi-camera vision systems with heterogeneous processing and scaling to 100+ cameras."
 ---
 
-Deep technical guide to building real-time multi-camera vision systems with heterogeneous processing and scaling to 100+ cameras.
+Deep technical guide to building real-time multi-[camera](https://en.wikipedia.org/wiki/Camera) vision systems with heterogeneous processing and scaling to 100+ cameras.
 
 # Real-Time Multi-Camera Vision Systems
 
-Building real-time multi-camera AI requires synchronizing 10–100 cameras while processing with CPU, GPU, NPU, and direct I/O in parallel. This guide covers frameworks (OpenCV, GStreamer, DeepStream, OpenVINO), low-level optimizations (USB DMA, UVC driver tweaks), and scaling strategies.
+Building real-time multi-camera AI requires synchronizing 10–100 cameras while processing with [CPU](https://en.wikipedia.org/wiki/Central_processing_unit), [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit), [NPU](https://en.wikipedia.org/wiki/Neural_processing_unit), and direct I/O in parallel. This guide covers frameworks (OpenCV, [GStreamer](https://en.wikipedia.org/wiki/GStreamer), DeepStream, [OpenVINO](https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html)), low-level optimizations (USB DMA, UVC driver tweaks), and scaling strategies.
 
 ---
 
@@ -18,9 +18,9 @@ Building real-time multi-camera AI requires synchronizing 10–100 cameras while
 ### Pipeline
 
 1. **Capture** – RTSP, USB, MIPI-CSI input
-2. **Decode** – CPU, GPU hardware decoder, or FPGA
+2. **Decode** – [CPU](https://www.intel.com/), [GPU](https://www.nvidia.com/) hardware decoder, or FPGA
 3. **Preprocess** – resize, color convert, normalization
-4. **Inference** – DNNs on GPU/NPU/CPU
+4. **Inference** – DNNs on GPU/[NPU](https://www.arm.com/technologies/neural-processing-unit)/CPU
 5. **Post-process** – tracking, feature extraction
 6. **Output** – GUI, storage, or network stream
 
@@ -28,7 +28,7 @@ Building real-time multi-camera AI requires synchronizing 10–100 cameras while
 
 - **NVIDIA DeepStream**: GPU-accelerated multi-camera inference with batching (nvstreammux), inference (nvinfer), trackers, and OSD
 - **Intel OpenVINO**: Multi-Camera Multi-Target demo with detector + re-ID + tracker
-- **GStreamer**: Flexible pipelines with hardware decoders, multithreaded elements, and timestamp handling
+- **[GStreamer](https://gstreamer.freedesktop.org/)**: Flexible pipelines with hardware decoders, multithreaded elements, and timestamp handling
 
 ---
 

@@ -5,16 +5,16 @@ permalink: /notes/courses/parallel-computing/
 description: "Python parallel programming techniques for computer vision applications."
 ---
 
-Python parallel programming techniques for computer vision applications.
+[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) parallel programming techniques for [computer vision](https://en.wikipedia.org/wiki/Computer_vision) applications.
 
 # Parallel Programming
 
-Python Parallel Programming for computer vision applications.
+[Python](https://www.python.org/) Parallel Programming for [computer vision](https://www.thecvf.com/) applications.
 
 Topics covered:
 - Multi-threading and multi-processing
-- GPU acceleration with CUDA
-- Distributed computing
+- [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) ([official](https://www.nvidia.com/)) acceleration with [CUDA](https://en.wikipedia.org/wiki/CUDA) ([official](https://developer.nvidia.com/cuda-zone))
+- [Distributed computing](https://en.wikipedia.org/wiki/Distributed_computing)
 - Performance optimization for CV pipelines
 
 #computervision #parallelprogramming #FarshidPirahansiah

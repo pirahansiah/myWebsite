@@ -5,9 +5,9 @@ permalink: /notes/computer-vision/
 description: "Curriculum vitae covering 10+ years of computer vision R&D, 21 publications, and 3 patents."
 ---
 
-Curriculum vitae covering 10+ years of computer vision R&D, 21 publications, and 3 patents.
+Curriculum vitae covering 10+ years of [computer vision](https://www.thecvf.com/) R&D, 21 publications, and 3 [patents](https://en.wikipedia.org/wiki/Patent).
 
-As an AI and computer vision expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
+As an [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) and computer vision expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses [AI](https://www.aaai.org/) research and development, machine learning, [deep learning](https://en.wikipedia.org/wiki/Deep_learning), Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three [patents](https://patents.google.com/), and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
 
 # Me
 - I have a total of 21 publications, including 3 patents, 2 book chapters, 6 journal articles, and 10 conference papers. My Google Scholar profile indicates 142 citations and an h-index of 8.
@@ -66,7 +66,7 @@ As an AI and computer vision expert with 10+ years of experience collaborating w
 - **Raspberry Pi 3,4,5**
   - Edge computing, low-power processing
 - **Intel Neural Compute Stick 2**
-  - Portable AI inference, accelerated deep learning
+  - Portable AI inference, accelerated [deep learning](https://www.deeplearning.ai/)
 - **OpenCV AI Kit**
   - Integrated AI vision processing, depth sensing
 - **Google Coral (TPU)**
@@ -98,9 +98,9 @@ As an AI and computer vision expert with 10+ years of experience collaborating w
 
 This collection of patents presents cutting-edge innovations in computer vision and facial analysis, enhancing applications in surveillance, advertising, and vehicle detection.
 
-The first patent, **A Method for Augmenting a Plurality of Face Images** (*WO 2021/060971 A1*), leverages Generative Adversarial Networks (GAN) to augment face images from surveillance videos, creating realistic face images from multiple angles to enhance recognition accuracy.
+The first patent, **A Method for Augmenting a Plurality of Face Images** (*WO 2021/060971 A1*), leverages [Generative Adversarial Networks](https://en.wikipedia.org/wiki/Generative_adversarial_network) ([GAN](https://pytorch.org/)) to augment face images from surveillance videos, creating realistic face images from multiple angles to enhance recognition accuracy.
 
-The second patent, **System for Providing Advertisement Contents Based on Facial Analysis** (*WO 2020/141969 A2*), utilizes facial recognition technology to dynamically adjust digital advertisements based on the analysis of facial features, improving engagement while safeguarding user privacy.
+The second patent, **System for Providing Advertisement Contents Based on Facial Analysis** (*WO 2020/141969 A2*), utilizes [facial recognition](https://en.wikipedia.org/wiki/Facial_recognition) technology to dynamically adjust digital advertisements based on the analysis of facial features, improving engagement while safeguarding user privacy.
 
 The third patent, **A Method for Detecting a Moving Vehicle** (*WO 2021/107761 A1*), introduces an advanced image processing system that captures and enhances video footage to accurately detect moving vehicles, even under challenging lighting conditions, using noise filtering and edge enhancement techniques.
 

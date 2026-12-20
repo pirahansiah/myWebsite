@@ -5,7 +5,7 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 12:49:40 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 20:50:49 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
 <item>
@@ -153,6 +153,15 @@
 <category>Notes &amp; Guides</category>
 </item>
 <item>
+<title>Startup Guide: Edge AI Business</title>
+<link>https://pirahansiah.com/farshid/content/note-startup-guide/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-startup-guide/</guid>
+<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<description>Edge AI business plan, fundraising in Germany, pitch decks, and growth strategies.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
 <title>Mentoring, Consulting &amp; Coaching</title>
 <link>https://pirahansiah.com/farshid/content/post/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/post/</guid>
@@ -221,15 +230,6 @@
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/</guid>
 <pubDate>Sat, 07 Nov 2026 09:00:00 +0000</pubDate>
 <description>Run Hermes&#x27;s terminal, file and code tools inside an isolated Linux VM (a Cua Space) on Windows 11 instead of on the host: the QEMU -cpu host pitfall, the…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board</title>
-<link>https://pirahansiah.com/farshid/content/esp32-c3-oled/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/esp32-c3-oled/</guid>
-<pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
-<description>A $3 ESP32-C3 with an onboard 72x40 OLED, four firmwares built on it — an icon slideshow, a status-LED diagnostic, a BLE HID mouse that scrolls for you…</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
 </item>

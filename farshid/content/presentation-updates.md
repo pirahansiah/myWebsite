@@ -67,12 +67,12 @@ description: "One deck covering every Hermes Agent feature with runnable example
         <div class="m-3">
           <div class="c c-left">
             <h3 style="color:#1a56db">☁️ Cloud</h3>
-            <p>OpenRouter, Anthropic, OpenAI, Gemini, DeepSeek, xAI, Qwen, Nous.</p>
+            <p>OpenRouter, Anthropic, <a href="https://en.wikipedia.org/wiki/OpenAI">OpenAI</a>, Gemini, DeepSeek, xAI, Qwen, Nous.</p>
             <p><code>hermes auth add gemini</code></p>
           </div>
           <div class="c c-left">
             <h3 style="color:#15803d">🖥️ Local</h3>
-            <p>oMLX, llama.cpp, Ollama, vLLM — any OpenAI-compatible endpoint.</p>
+            <p>oMLX, llama.cpp, Ollama, vLLM — any <a href="https://openai.com/">OpenAI</a>-compatible endpoint.</p>
             <p><code>model.base_url: http://127.0.0.1:8000/v1</code></p>
           </div>
           <div class="c c-left">
@@ -94,7 +94,7 @@ description: "One deck covering every Hermes Agent feature with runnable example
         <div class="m-2">
           <div class="c c-left">
             <h3 style="color:#1a56db">📚 Catalog</h3>
-            <p>• <strong>~90 bundled</strong> skills: arxiv, jupyter-live-kernel, docx, pdf, architecture-diagram, github, google-workspace.</p>
+            <p>• <strong>~90 bundled</strong> skills: <a href="https://arxiv.org/">arxiv</a>, <a href="https://en.wikipedia.org/wiki/Project_Jupyter">jupyter</a>-live-kernel, docx, pdf, architecture-diagram, github, google-workspace.</p>
             <p>• <strong>~60 optional</strong> installable from the hub.</p>
             <p><code>hermes skills browse</code> / <code>search QUERY</code></p>
           </div>
@@ -128,7 +128,7 @@ hermes skills install skills-sh/panniantong/agent-reach/agent-reach -y
 hermes skills install https://raw.githubusercontent.com/resemble-ai/detect-skill/master/SKILL.md -y
 <span class="cmt"># 14 skills installed & validated · 15 community/url total now active</span>
         </div>
-        <p style="font-size:0.5em; color:#92400e">Blocked by security scan (dangerous verdict, --force cannot override): codebase-memory-mcp, openmontage, composio, claude-mem, rlaope/oh-my-hermes. Plugin-only (not flat SKILL.md): witt3rd/oh-my-hermes, agent37/minions. Use curated repo paths or audit before install.</p>
+        <p style="font-size:0.5em; color:#92400e">Blocked by security scan (dangerous verdict, --force cannot override): codebase-memory-mcp, openmontage, composio, <a href="https://en.wikipedia.org/wiki/Claude_(AI)">claude</a>-mem, rlaope/oh-my-hermes. Plugin-only (not flat SKILL.md): witt3rd/oh-my-hermes, agent37/minions. Use curated repo paths or audit before install.</p>
       </section>
 
       
@@ -194,7 +194,7 @@ delegate_task(tasks=[
         <div class="m-3">
           <div class="c"><div class="n b">Telegram</div><p>Channels, groups, bots.</p></div>
           <div class="c"><div class="n g">Discord</div><p>Slash commands.</p></div>
-          <div class="c"><div class="n p">Slack</div><p>Webhook alerts.</p></div>
+          <div class="c"><div class="n p">Slack</div><p><a href="https://en.wikipedia.org/wiki/Webhook">Webhook</a> alerts.</p></div>
           <div class="c"><div class="n o">WhatsApp</div><p>Baileys + Cloud.</p></div>
           <div class="c"><div class="n r">iMessage</div><p>Photon adapter.</p></div>
           <div class="c"><div class="n b">Matrix</div><p>+ IRC, Teams, more.</p></div>
@@ -208,7 +208,7 @@ delegate_task(tasks=[
 
       
       <section>
-        <h2>Cron & Scheduling</h2>
+        <h2><a href="https://en.wikipedia.org/wiki/Cron">Cron</a> & Scheduling</h2>
         <div class="code-box">
           <pre><span class="cmt"># Nightly CV eval at 02:00, deliver to Telegram</span>
 <span class="cmd">hermes cron create "0 2 * * *"</span> \
@@ -230,7 +230,7 @@ delegate_task(tasks=[
           <div class="c"><div class="n b">ArXiv</div><p>Search + PDF parse → BibTeX.</p></div>
           <div class="c"><div class="n g">Citations</div><p>grounded-citations: zero hallucination.</p></div>
           <div class="c"><div class="n p">Wiki</div><p>llm-wiki knowledge base.</p></div>
-          <div class="c"><div class="n o">Jupyter</div><p>Live kernel for experiments.</p></div>
+          <div class="c"><div class="n o"><a href="https://jupyter.org/">Jupyter</a></div><p>Live kernel for experiments.</p></div>
           <div class="c"><div class="n r">LaTeX</div><p>docx / pdf skill for papers.</p></div>
           <div class="c"><div class="n b">Diagrams</div><p>architecture-diagram SVG.</p></div>
         </div>
@@ -288,14 +288,14 @@ delegate_task(tasks=[
           <div class="c"><div class="n r">MCP</div><p>Native + catalog servers.</p></div>
           <div class="c"><div class="n b">Profiles</div><p>Isolated configs/skills.</p></div>
         </div>
-        <p style="font-size:0.76em; color:#6b7280; margin-top:0.4em"><span class="feat">Webhooks</span><span class="feat">ACP / IDE</span><span class="feat">Pets</span><span class="feat">Skins</span><span class="feat">TTS/STT</span><span class="feat">Computer Use</span><span class="feat">Import Claude/Codex</span></p>
+        <p style="font-size:0.76em; color:#6b7280; margin-top:0.4em"><span class="feat">Webhooks</span><span class="feat">ACP / IDE</span><span class="feat">Pets</span><span class="feat">Skins</span><span class="feat">TTS/STT</span><span class="feat">Computer Use</span><span class="feat">Import <a href="https://www.anthropic.com/claude">Claude</a>/Codex</span></p>
       </section>
 
       
       <section>
         <h2>Complete Feature Catalog</h2>
         <p style="font-size:0.72em; line-height:1.6; text-align:left; max-width:1000px">
-          <span class="feat">Autonomous tool-calling</span><span class="feat">Persistent memory</span><span class="feat">Skill system (~90+~60)</span><span class="feat">Multi-agent (delegate)</span><span class="feat">MoA</span><span class="feat">Kanban queue</span><span class="feat">Git worktrees</span><span class="feat">Checkpoints/rollback</span><span class="feat">35+ providers</span><span class="feat">Local LLM (oMLX/llama.cpp)</span><span class="feat">Model aliases</span><span class="feat">Fallback pools</span><span class="feat">Bot mode</span><span class="feat">21+ messaging platforms</span><span class="feat">Group bots</span><span class="feat">Cron scheduling</span><span class="feat">Webhooks</span><span class="feat">MCP servers</span><span class="feat">Research: ArXiv/BibTeX</span><span class="feat">Grounded citations</span><span class="feat">Jupyter live kernel</span><span class="feat">Profiling (GPU/py-spy)</span><span class="feat">Systematic debugging</span><span class="feat">Artifact lineage</span><span class="feat">HF push</span><span class="feat">Desktop GUI</span><span class="feat">Web dashboard</span><span class="feat">Ink TUI</span><span class="feat">Local proxy</span><span class="feat">Profiles & distributions</span><span class="feat">Secrets (1PW/Bitwarden)</span><span class="feat">Managed scope</span><span class="feat">Skins & pets</span><span class="feat">Voice TTS/STT</span><span class="feat">Computer use</span><span class="feat">ACP / IDE</span><span class="feat">Import Claude/Codex</span><span class="feat">Egress proxy</span>
+          <span class="feat">Autonomous tool-calling</span><span class="feat">Persistent memory</span><span class="feat">Skill system (~90+~60)</span><span class="feat">Multi-agent (delegate)</span><span class="feat">MoA</span><span class="feat">Kanban queue</span><span class="feat">Git worktrees</span><span class="feat">Checkpoints/rollback</span><span class="feat">35+ providers</span><span class="feat">Local LLM (oMLX/llama.cpp)</span><span class="feat">Model aliases</span><span class="feat">Fallback pools</span><span class="feat">Bot mode</span><span class="feat">21+ messaging platforms</span><span class="feat">Group bots</span><span class="feat"><a href="https://crontab.guru/">Cron</a> scheduling</span><span class="feat">Webhooks</span><span class="feat">MCP servers</span><span class="feat">Research: ArXiv/BibTeX</span><span class="feat">Grounded citations</span><span class="feat">Jupyter live kernel</span><span class="feat">Profiling (GPU/py-spy)</span><span class="feat">Systematic debugging</span><span class="feat">Artifact lineage</span><span class="feat">HF push</span><span class="feat">Desktop GUI</span><span class="feat">Web dashboard</span><span class="feat">Ink TUI</span><span class="feat">Local proxy</span><span class="feat">Profiles & distributions</span><span class="feat">Secrets (1PW/Bitwarden)</span><span class="feat">Managed scope</span><span class="feat">Skins & pets</span><span class="feat">Voice TTS/STT</span><span class="feat">Computer use</span><span class="feat">ACP / IDE</span><span class="feat">Import Claude/Codex</span><span class="feat">Egress proxy</span>
         </p>
         <p style="margin-top:0.5em; color:#1a56db; font-size:0.85em">→ Every feature shown above has a working example in this deck.</p>
       </section>

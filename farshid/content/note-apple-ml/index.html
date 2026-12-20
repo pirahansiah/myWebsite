@@ -313,8 +313,8 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Guide to Numba JIT, PyCUDA-to-Metal transition, CoreML conversion, and MLX framework on Apple Silicon.</p>
-<h1 id="numba-jit-tutorial-and-pycuda-with-apple-silicon-adaptation">Numba JIT Tutorial and PyCUDA with Apple Silicon Adaptation</h1>
+<p>Guide to <a href="https://en.wikipedia.org/wiki/Numba">Numba</a> JIT, PyCUDA-to-<a href="https://en.wikipedia.org/wiki/Metal_(API)">Metal</a> transition, <a href="https://developer.apple.com/machine-learning/core-ml/">CoreML</a> conversion, and <a href="https://ml-explore.github.io/mlx/">MLX</a> framework on <a href="https://en.wikipedia.org/wiki/Apple_silicon">Apple Silicon</a>.</p>
+<h1 id="numba-jit-tutorial-and-pycuda-with-apple-silicon-adaptation">Numba JIT Tutorial and PyCUDA with <a href="https://www.apple.com/mac/">Apple Silicon</a> Adaptation</h1>
 <h2 id="numba-jit-on-apple-silicon">Numba JIT on Apple Silicon</h2>
 <p>This tutorial explores using Numba’s <code>@jit(nopython=True)</code> decorator to optimize Python code for faster execution. The <code>@jit(nopython=True)</code> decorator from Numba compiles Python functions into machine code for improved performance, especially for numerical tasks.</p>
 <h3 id="basic-example-sum-of-squares">Basic Example: Sum of Squares</h3>
@@ -329,8 +329,8 @@ def sum_of_squares(n):
 
 print(sum_of_squares(10))  # Output: 285
 </code></pre>
-<p>On Apple Silicon, Numba can be used to optimize CPU-bound tasks. Although it doesn’t directly support GPU via Metal or NPU, you can use it to significantly speed up CPU computations, which Apple’s <strong>M1/M2</strong> chips handle efficiently with multiple cores.</p>
-<h3 id="transition-to-metal-for-gpu">Transition to Metal for GPU</h3>
+<p>On Apple Silicon, Numba can be used to optimize CPU-bound tasks. Although it doesn’t directly support <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> via <a href="https://developer.apple.com/metal/">Metal</a> or NPU, you can use it to significantly speed up CPU computations, which Apple’s <strong>M1/M2</strong> chips handle efficiently with multiple cores.</p>
+<h3 id="transition-to-metal-for-gpu">Transition to Metal for <a href="https://www.nvidia.com/">GPU</a></h3>
 <p>To offload heavy parallel tasks to the GPU, Apple uses <strong>Metal</strong>, an API for high-performance graphics and computation on macOS. Metal's <strong>Metal Shading Language (MSL)</strong> provides a way to run GPU tasks that would otherwise be written for CUDA in environments like PyCUDA.</p>
 <h2 id="pycuda-to-metal-for-apple-silicon">PyCUDA to Metal for Apple Silicon</h2>
 <p>PyCUDA is typically used for running GPU tasks on NVIDIA hardware using CUDA. However, on Apple Silicon, you can transition from PyCUDA to <strong>Metal</strong> for GPU programming. Metal can handle parallel GPU tasks on macOS or iOS.</p>
@@ -379,7 +379,7 @@ commandBuffer?.commit()
 commandBuffer?.waitUntilCompleted()
 </code></pre>
 <h2 id="coreml-for-apple-npu">CoreML for Apple NPU</h2>
-<p><strong>CoreML</strong> is optimized for running machine learning models on Apple Silicon’s <strong>Neural Engine (NPU)</strong>. You can train models using <strong>MLX</strong> or other machine learning frameworks like PyTorch or TensorFlow, and convert them to CoreML for inference on iOS and macOS devices.</p>
+<p><strong>CoreML</strong> is optimized for running <a href="https://en.wikipedia.org/wiki/Machine_learning">machine learning</a> models on Apple Silicon’s <strong>Neural Engine (NPU)</strong>. You can train models using <strong>MLX</strong> or other machine learning frameworks like PyTorch or TensorFlow, and convert them to CoreML for inference on iOS and macOS devices.</p>
 <h3 id="example-of-coreml-conversion">Example of CoreML Conversion:</h3>
 <pre><code class="language-python">import coremltools as ct
 import torch

@@ -5,16 +5,16 @@ permalink: /notes/docs/cuda-vscode/
 description: "Step-by-step guide to configure VS Code for CUDA C++ development on Windows with nvcc, IntelliSense, and debugging."
 ---
 
-Step-by-step guide to configure VS Code for CUDA C++ development on Windows with nvcc, IntelliSense, and debugging.
+Step-by-step guide to configure [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) for [CUDA](https://en.wikipedia.org/wiki/CUDA) [C++](https://en.wikipedia.org/wiki/C%2B%2B) development on [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) with nvcc, IntelliSense, and debugging.
 
-# Simple Setting Up a CUDA Development Environment in VS Code in Windows 
+# Simple Setting Up a [CUDA](https://developer.nvidia.com/cuda-zone) Development Environment in [VS Code](https://code.visualstudio.com/) in [Windows](https://www.microsoft.com/windows/) 
 
 https://www.pirahansiah.com/farshid/content/note-cuda-vscode.md 
 ![VSCode: C++, CUDA, Windows](/farshid/content/cuda-windows-vscode.png)
 
 🚀 Setting Up a CUDA Development Environment in VS Code (Windows)
 
-If you’re working with CUDA C++ and want a clean and efficient workflow inside Visual Studio Code, this guide shows how to configure tasks and launch settings to build and debug .cu files using nvcc and the MSVC toolchain.
+If you’re working with CUDA [C++](https://isocpp.org/) and want a clean and efficient workflow inside Visual Studio Code, this guide shows how to configure tasks and launch settings to build and debug .cu files using nvcc and the MSVC toolchain.
 
 Below is a breakdown of how the key configuration files come together.
 
@@ -137,6 +137,6 @@ This config is especially useful for developers who prefer the lightweight and c
 🙋 Tips & Improvements:
 	•	Use ${env:CUDA_PATH} instead of hardcoding the CUDA path
 	•	Add more args like -g for debug symbols
-	•	For larger projects, consider using CMake + CMake Tools extension
+	•	For larger projects, consider using [CMake](https://en.wikipedia.org/wiki/CMake) + [CMake](https://cmake.org/) Tools extension
 
 ⸻

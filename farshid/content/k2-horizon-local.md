@@ -25,9 +25,9 @@ markmap: |
   - 64K context floor
 ---
 
-> **Running K2-Horizon Locally on Apple Silicon** — Serve IFM's K2-Horizon GGUF via the MBZUAI-IFM llama.cpp fork and wire it into Hermes at 64K context. — https://www.pirahansiah.com/notes/docs/llm/k2-horizon-local/
+> **Running K2-Horizon Locally on [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon)** — Serve IFM's K2-Horizon [GGUF](https://github.com/ggml-org/ggml) via the MBZUAI-IFM [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp) fork and wire it into Hermes at 64K context. — https://www.pirahansiah.com/notes/docs/llm/k2-horizon-local/
 
-# Running K2-Horizon Locally on Apple Silicon (M3, 16GB)
+# Running K2-Horizon Locally on [Apple Silicon](https://www.apple.com/mac/) (M3, 16GB)
 
 K2-Horizon (by IFM / MBZUAI) is a compact *reasoning* model family. The published weights
 (`IFM/K2-Horizon-0.9B-GGUF`) are **GGUF only** in a **custom `k2-horizon` architecture**
@@ -35,11 +35,11 @@ K2-Horizon (by IFM / MBZUAI) is a compact *reasoning* model family. The publishe
 
 *Last updated: 2026-09-05.*  <!--ENHANCED-->
 
-## Why oMLX and Ollama cannot load it (verified)
+## Why oMLX and [Ollama](https://en.wikipedia.org/wiki/Ollama) cannot load it (verified)
 
-- **oMLX** (the MLX server) ingests only **MLX safetensors** (`config.json` + `*.safetensors`).
+- **oMLX** (the [MLX](https://ml-explore.github.io/mlx/) server) ingests only **MLX safetensors** (`config.json` + `*.safetensors`).
   A `.gguf` is not ingestible by oMLX at all — there is no `add`/`pull` for GGUF.
-- **Ollama** bundles **mainline llama.cpp**, which has **no `k2-horizon` support** yet. The
+- **[Ollama](https://ollama.com/)** bundles **mainline [llama.cpp](https://github.com/ggml-org/llama.cpp)**, which has **no `k2-horizon` support** yet. The
   upstream PR is still in progress.
 - The model's own README states it requires *"a version of llama.cpp containing K2 Horizon
   architecture support"* — i.e. the **MBZUAI-IFM fork** at `github.com/MBZUAI-IFM/llama.cpp`
@@ -48,7 +48,7 @@ K2-Horizon (by IFM / MBZUAI) is a compact *reasoning* model family. The publishe
 Grepping the ollama 0.30.6 and oMLX 0.6.4 binaries confirms **zero** `k2-horizon` references,
 whereas the fork's `src/models/k2-horizon.cpp` + `libllama.0.3.0.dylib` do contain it.
 
-## Build the MBZUAI-IFM llama.cpp fork (Metal)
+## Build the MBZUAI-IFM llama.cpp fork ([Metal](https://en.wikipedia.org/wiki/Metal_(API)))
 
 ```bash
 # Use the exact validated commit the model authors recommend.
@@ -136,4 +136,4 @@ guide (§7a). Only one process may hold :8080.
 
 ## Related
 
-- [Why Hermes: One Agent Over Dots, Muse Code & Grok Build](/notes/docs/llm/why-hermes/) — how Hermes stacks up against OpenAI Dots, Meta Muse Code and xAI Grok Build.
+- [Why Hermes: One Agent Over Dots, Muse Code & Grok Build](/notes/docs/llm/why-hermes/) — how Hermes stacks up against [OpenAI](https://en.wikipedia.org/wiki/OpenAI) Dots, Meta Muse Code and xAI Grok Build.

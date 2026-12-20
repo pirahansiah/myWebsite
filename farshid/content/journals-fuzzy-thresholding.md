@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/fuzzy-thresholding/
 description: "Fuzzy logic approach to global single thresholding using PSNR for image segmentation."
 ---
 
-Fuzzy logic approach to global single thresholding using PSNR for image segmentation.
+[Fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) approach to global single [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for image segmentation.
 
 GSFT-PSNR_Global_Single_Fuzzy_Threshold
 
@@ -17,15 +17,15 @@ GSFT-PSNR_Global_Single_Fuzzy_Threshold
 
   <img src="/farshid/content/gsft-psnr-fuzzy-threshold.png" alt="GSFT-PSNR Global Single Fuzzy Threshold" style="max-width: 100%; height: auto;">
 
-# Mind Map: GSFT-PSNR Global Single Fuzzy Threshold
+# Mind Map: GSFT-[PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html) Global Single Fuzzy Threshold
 
 ## 1. Introduction
-- **Thresholding Importance**: Critical in OCR, image analysis, and camera calibration.
+- **[Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) Importance**: Critical in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition), image analysis, and camera calibration.
 - **Challenges**: Handling varying lighting and environments.
 
 ## 2. Key Contributions
 - **GSFT-PSNR Method**: Combines fuzzy logic and PSNR for adaptive thresholding.
-  - **Applications**: OCR, license plate recognition, handwritten document processing.
+  - **Applications**: [OCR](https://tesseract-ocr.github.io/), [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition), handwritten document processing.
   - **Strengths**: Works well in varied lighting and complex environments.
 
 ## 3. Materials and Methods
@@ -61,11 +61,11 @@ GSFT-PSNR_Global_Single_Fuzzy_Threshold
 
 ## 6. Conclusion
 - **Robust and Adaptive**: Effective for real-world scenarios with complex environments.
-- **Improved Performance**: Particularly for OCR and computer vision tasks where lighting varies.
+- **Improved Performance**: Particularly for OCR and [computer vision](https://www.thecvf.com/) tasks where lighting varies.
 
 ## 7. Applications
 - **OCR (Optical Character Recognition)**: Improved accuracy in recognition tasks.
-- **License Plate Recognition**: Handles variable lighting conditions.
+- **[License Plate Recognition](https://github.com/openalpr/openalpr)**: Handles variable lighting conditions.
 - **Image Processing**: Enhances image segmentation for different camera setups.
 
 # GSFT-PSNR: Global Single Fuzzy Threshold Based on PSNR for OCR Systems

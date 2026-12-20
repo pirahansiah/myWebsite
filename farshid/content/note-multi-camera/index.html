@@ -338,17 +338,17 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Deep technical guide to building real-time multi-camera vision systems with heterogeneous processing and scaling to 100+ cameras.</p>
+<p>Deep technical guide to building real-time multi-<a href="https://en.wikipedia.org/wiki/Camera">camera</a> vision systems with heterogeneous processing and scaling to 100+ cameras.</p>
 <h1 id="real-time-multi-camera-vision-systems">Real-Time Multi-Camera Vision Systems</h1>
-<p>Building real-time multi-camera AI requires synchronizing 10–100 cameras while processing with CPU, GPU, NPU, and direct I/O in parallel. This guide covers frameworks (OpenCV, GStreamer, DeepStream, OpenVINO), low-level optimizations (USB DMA, UVC driver tweaks), and scaling strategies.</p>
+<p>Building real-time multi-camera AI requires synchronizing 10–100 cameras while processing with <a href="https://en.wikipedia.org/wiki/Central_processing_unit">CPU</a>, <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a>, <a href="https://en.wikipedia.org/wiki/Neural_processing_unit">NPU</a>, and direct I/O in parallel. This guide covers frameworks (OpenCV, <a href="https://en.wikipedia.org/wiki/GStreamer">GStreamer</a>, DeepStream, <a href="https://www.intel.com/content/www/us/en/developer/tools/openvino-toolkit/overview.html">OpenVINO</a>), low-level optimizations (USB DMA, UVC driver tweaks), and scaling strategies.</p>
 <hr>
 <h2 id="1-system-architecture">1. System Architecture</h2>
 <h3 id="pipeline">Pipeline</h3>
 <ol>
 <li><strong>Capture</strong> – RTSP, USB, MIPI-CSI input</li>
-<li><strong>Decode</strong> – CPU, GPU hardware decoder, or FPGA</li>
+<li><strong>Decode</strong> – <a href="https://www.intel.com/">CPU</a>, <a href="https://www.nvidia.com/">GPU</a> hardware decoder, or FPGA</li>
 <li><strong>Preprocess</strong> – resize, color convert, normalization</li>
-<li><strong>Inference</strong> – DNNs on GPU/NPU/CPU</li>
+<li><strong>Inference</strong> – DNNs on GPU/<a href="https://www.arm.com/technologies/neural-processing-unit">NPU</a>/CPU</li>
 <li><strong>Post-process</strong> – tracking, feature extraction</li>
 <li><strong>Output</strong> – GUI, storage, or network stream</li>
 </ol>
@@ -356,7 +356,7 @@
 <ul>
 <li><strong>NVIDIA DeepStream</strong>: GPU-accelerated multi-camera inference with batching (nvstreammux), inference (nvinfer), trackers, and OSD</li>
 <li><strong>Intel OpenVINO</strong>: Multi-Camera Multi-Target demo with detector + re-ID + tracker</li>
-<li><strong>GStreamer</strong>: Flexible pipelines with hardware decoders, multithreaded elements, and timestamp handling</li>
+<li><strong><a href="https://gstreamer.freedesktop.org/">GStreamer</a></strong>: Flexible pipelines with hardware decoders, multithreaded elements, and timestamp handling</li>
 </ul>
 <hr>
 <h2 id="2-heterogeneous-processing-cpugpunpu">2. Heterogeneous Processing (CPU/GPU/NPU)</h2>

@@ -298,15 +298,15 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Modern C++23 for image processing: memory management, design patterns, CUDA, and OpenCV.</p>
-<h1 id="advanced-programming-with-modern-c-23-for-image-processing">Advanced Programming with Modern C++ 23 for Image Processing</h1>
+<p>Modern C++23 for image processing: memory management, design patterns, <a href="https://en.wikipedia.org/wiki/CUDA">CUDA</a>, and <a href="https://en.wikipedia.org/wiki/OpenCV">OpenCV</a>.</p>
+<h1 id="advanced-programming-with-modern-c-23-for-image-processing">Advanced Programming with Modern <a href="https://en.wikipedia.org/wiki/C%2B%2B">C++</a> 23 for Image Processing</h1>
 <h2 id="key-topics">Key Topics</h2>
 <h3 id="memory-management">Memory Management</h3>
 <ul>
 <li>Call by value (stack) vs call by reference (heap)</li>
 <li>Stack: LIFO, compile-time, 8MB limit, fast</li>
 <li>Heap: manual management, runtime, dynamic, slower</li>
-<li>Tools: valgrind, fsanitize</li>
+<li>Tools: <a href="https://en.wikipedia.org/wiki/Valgrind">valgrind</a> (<a href="https://valgrind.org/">official</a>), fsanitize</li>
 </ul>
 <h3 id="design-patterns-gang-of-four">Design Patterns (Gang of Four)</h3>
 <p><strong>Creational (5):</strong> Factory method, Abstract factory, Builder, Prototype, Singleton
@@ -321,10 +321,10 @@
 </ul>
 <h3 id="compilation">Compilation</h3>
 <ul>
-<li>CUDA Jetson: <code>nvcc -std=c++14 -arch=sm_62 -o main.run main.cu</code></li>
+<li><a href="https://developer.nvidia.com/cuda-zone">CUDA</a> <a href="https://en.wikipedia.org/wiki/Nvidia_Jetson">Jetson</a> (<a href="https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/">official</a>): <code>nvcc -std=c++14 -arch=sm_62 -o main.run main.cu</code></li>
 <li>C++20 modules: <code>clang++ -std=c++2a -c file.cpp -Xclang -emit-module-interface -o file.pcm</code></li>
 </ul>
-<h2 id="opencv-c-tips">OpenCV C++ Tips</h2>
+<h2 id="opencv-c-tips"><a href="https://opencv.org/">OpenCV</a> <a href="https://isocpp.org/">C++</a> Tips</h2>
 <ul>
 <li><code>cv::Mat</code> is a smart pointer — use <code>.clone()</code> for deep copy in vectors</li>
 <li><code>imagesVector.push_back(imageMat.clone());</code></li>

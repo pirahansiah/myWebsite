@@ -298,7 +298,7 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<h1 id="llm-prompts-for-knowledge-graph">LLM Prompts for Knowledge Graph</h1>
+<h1 id="llm-official-prompts-for-knowledge-graph"><a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> (<a href="https://huggingface.co/">official</a>) Prompts for Knowledge Graph</h1>
 <h2 id="summarize-note">Summarize Note</h2>
 <p>Write ONE short sentence (max 20 words) summarising a technical note.
 Title: {title}
@@ -319,10 +319,10 @@ Reply with the sentence only, no labels.</p>
 - Important config files only if they define project behavior, architecture, or domain concepts
 - README or docs only if they contain substantial project-specific architecture/domain knowledge</p>
 <p>Deprioritize or exclude:
-- Environment/tooling files: .conda, venv, .venv, node_modules, <strong>pycache</strong>, .idea, .vscode
+- Environment/tooling files: .conda, <a href="https://en.wikipedia.org/wiki/Virtual_environment">venv</a> (<a href="https://docs.python.org/3/tutorial/venv.html">official</a>), .venv, node_modules, <strong>pycache</strong>, .idea, .vscode
 - Lockfiles and dependency manifests unless uniquely important to understanding architecture
 - Build outputs, generated files, caches, logs, binaries, datasets, notebooks with only experiments
-- Generic CI/CD, formatting, linting, launch settings, editor settings
+- Generic <a href="https://en.wikipedia.org/wiki/Continuous_integration">CI/CD</a> (<a href="https://github.com/features/actions">official</a>), formatting, linting, launch settings, editor settings
 - Tests unless they are the clearest documentation of critical behavior or domain rules</p>
 <p>Selection rules:
 - Return at most {max_files} file indices.
@@ -331,8 +331,8 @@ Reply with the sentence only, no labels.</p>
 - Do not select files merely because they are large; select files because they are semantically important.
 - If unsure, favor files closer to core runtime/domain logic over peripheral utilities.</p>
 <p>Output requirements:
-- Return valid JSON only.
-- Do not include explanations, markdown, comments, or trailing text.
+- Return valid <a href="https://en.wikipedia.org/wiki/JSON">JSON</a> (<a href="https://www.json.org/">official</a>) only.
+- Do not include explanations, <a href="https://en.wikipedia.org/wiki/Markdown">markdown</a> (<a href="https://daringfireball.net/projects/markdown/">official</a>), comments, or trailing text.
 - Use exactly this schema: {{"keep":[indices]}}
 - Indices must be integers from the provided file list.
 - Do not invent indices.

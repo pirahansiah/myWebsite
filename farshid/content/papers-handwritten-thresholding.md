@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/handwritten-thresholding/
 description: "Comparison of PSNR and Otsu thresholding for handwritten image segmentation."
 ---
 
-Comparison of PSNR and Otsu thresholding for handwritten image segmentation.
+Comparison of [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) and [Otsu](https://en.wikipedia.org/wiki/Otsu%27s_method) [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) for handwritten [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
 
 Comparison_single_thresholding_method_for_handwritten_images_segmentation
 
@@ -19,15 +19,15 @@ https://www.pirahansiah.com/notes/pubs/papers/Comparison_single_thresholding_met
 
   <img src="/farshid/content/comparison-thresholding-handwritten.png" alt="My Conference Paper: Comparison single thresholding method for handwritten images segmentation "  style="max-width: 100%; height: auto;">
 
-# Comparison Single Thresholding Method for Handwritten Images Segmentation
+# Comparison Single [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) Method for Handwritten Images [Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html)
 
 ## 1. Introduction
    - **Objective**: Propose and compare single thresholding methods for handwritten image segmentation.
    - **Key Concepts**:
      - Thresholding separates objects from the background in images.
-     - Peak Signal-to-Noise Ratio (PSNR) is used to measure image quality.
+     - Peak Signal-to-Noise Ratio ([PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html)) is used to measure image quality.
    - **Importance**:
-     - Handwritten recognition has various applications in mobile devices and OCR systems.
+     - Handwritten recognition has various applications in mobile devices and [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) systems.
 
 ## 2. State of the Art
    - **Otsu’s Method**:
@@ -56,4 +56,4 @@ https://www.pirahansiah.com/notes/pubs/papers/Comparison_single_thresholding_met
    - **Key Findings**:
      - PSNR-based single thresholding outperforms traditional methods like Otsu's in segmenting handwritten images.
    - **Implications**:
-     - Suitable for OCR systems and mobile applications involving handwritten text recognition.
+     - Suitable for [OCR](https://tesseract-ocr.github.io/) systems and mobile applications involving handwritten text recognition.

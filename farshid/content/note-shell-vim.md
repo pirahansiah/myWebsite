@@ -5,12 +5,12 @@ permalink: /notes/docs/shell-vim/
 description: "Quick reference for shell commands, vim basics, and essential CLI tools."
 ---
 
-Quick reference for shell commands, vim basics, and essential CLI tools.
+Quick reference for [shell](https://en.wikipedia.org/wiki/Unix_shell) commands, [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)) basics, and essential CLI tools.
 
 - [NeoHtop](https://github.com/Abdenasser/neohtop)
 - 
 
-- The Shell
+- [The Shell](https://www.gnu.org/software/bash/)
     - echo
         - "" \ 
         - $PATH
@@ -21,7 +21,7 @@ Quick reference for shell commands, vim basics, and essential CLI tools.
 
         - >> append
         - output into | input
-        - # into root or sudo su
+        - # into root or [sudo](https://en.wikipedia.org/wiki/Sudo) ([official](https://www.sudo.ws/)) su
         - xdg-open opent the file with reletive app
         - foo=bar ; must be without space 
         - echo "value is $foo" -> value is bar
@@ -50,7 +50,7 @@ fzf
 broot
 nnn
 
-# vim
+# [vim](https://www.vim.org/)
  i
  esc
  r

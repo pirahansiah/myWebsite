@@ -5,9 +5,9 @@ permalink: /notes/docs/coaching-roadmap/
 description: "Personalized computer vision coaching with a structured curriculum from fundamentals to edge AI."
 ---
 
-Personalized computer vision coaching with a structured curriculum from fundamentals to edge AI.
+Personalized [computer vision](https://en.wikipedia.org/wiki/Computer_vision) coaching with a structured curriculum from fundamentals to edge AI.
 
-# Computer Vision Expertise: Teaching & Coaching Services
+# [Computer Vision](https://www.thecvf.com/) Expertise: Teaching & Coaching Services
 
 Welcome to my professional computer vision teaching service. I offer personalized coaching, tutoring, and online sessions to help you master image processing and computer vision.
 
@@ -37,7 +37,7 @@ My comprehensive teaching curriculum follows the roadmap below, which I adapt ba
 
 ### 1. Fundamentals
 I begin by ensuring you understand how images are formed, represented, and processed digitally. We'll explore:
-- Camera systems and how light becomes digital data
+- [Camera](https://en.wikipedia.org/wiki/Camera) systems and how light becomes digital data
 - Various color models and their applications
 - How resolution and bit depth impact image quality
 
@@ -49,19 +49,19 @@ Next, we build essential processing skills:
 - Histogram analysis for understanding image characteristics
 - Feature detection to identify key points in images
 
-### 3. Object Detection & Recognition
+### 3. [Object Detection](https://en.wikipedia.org/wiki/Object_detection) & Recognition
 We'll explore both classical and modern approaches:
 - Traditional computer vision algorithms
-- Deep learning architectures and their applications
-- Object detection frameworks like YOLO and R-CNN
-- Segmentation techniques for precise object boundaries
+- [Deep learning](https://www.deeplearning.ai/) architectures and their applications
+- Object detection frameworks like YOLO and R-[CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+- [Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html) techniques for precise object boundaries
 
 ### 4. 3D Vision & Depth
 Understanding the 3D world from 2D images:
 - Stereo vision principles and implementation
 - Structure from Motion techniques
-- Working with depth sensors
-- SLAM systems for mapping environments
+- Working with depth [sensors](https://en.wikipedia.org/wiki/Sensor)
+- [SLAM](https://openslam-org.github.io/) systems for mapping environments
 
 ### 5. Advanced Topics
 Based on your interests, we can explore:
@@ -122,7 +122,7 @@ my roadmap to become expert in computer vision which i teach, coach, tutor, onli
 ## **3. Object Detection & Recognition**
 - **Traditional Approaches**: Haar cascades, HOG + SVM, template matching.
 - **Deep Learning-Based**:
-  - CNN architectures: ResNet, VGG, EfficientNet.
+  - [CNN](https://pytorch.org/) architectures: ResNet, VGG, EfficientNet.
   - Object detection: YOLO, Faster R-CNN, SSD.
   - Semantic segmentation: U-Net, DeepLab.
   - Instance segmentation: Mask R-CNN.

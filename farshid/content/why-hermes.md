@@ -37,10 +37,10 @@ Dots, Muse Code and Grok Build are each locked to one vendor's model and one ven
 
 | | Vendor | What it is | Model | Runs where | Access |
 |---|---|---|---|---|---|
-| **Dots** | OpenAI | Always-on personal agent — works on a goal in the background, own cloud computer + browser, reachable in ChatGPT/Slack/Teams/iMessage, approval gates on sensitive actions | GPT-6 Astra | OpenAI cloud | ChatGPT Pro $100/mo + Business Premium |
+| **Dots** | [OpenAI](https://en.wikipedia.org/wiki/OpenAI) | Always-on personal agent — works on a goal in the background, own cloud computer + browser, reachable in [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT)/[Slack](https://en.wikipedia.org/wiki/Slack_(software))/Teams/iMessage, approval gates on sensitive actions | [GPT-6](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer) Astra | [OpenAI](https://openai.com/) cloud | [ChatGPT](https://chatgpt.com/) Pro $100/mo + Business Premium |
 | **Muse Code** | Meta | Terminal coding agent — subagent fan-out with one git worktree per child, replayable per-session event log, `muse exec` headless, `muse resume`, TypeScript SDK | muse-spark-1.2/1.3 | your machine | free install + Meta Model API account |
-| **Grok Build** | xAI | Terminal coding agent — parallel subagents in worktrees, AGENTS.md/plugins/hooks/skills/MCP out of the box, headless `-p`, ACP support | grok-4.7 / grok-build-0.1 | your machine | SuperGrok / X Premium+ |
-| **Hermes** | Nous Research | General agent — code + ops + chat + automation: 30+ tools, agent-written skills, persistent memory, Bot Mode, cron, delegation, kanban, worktrees, 21+ chat platforms, MCP/plugins/hooks, any model | any (local, OpenRouter, Anthropic, OpenAI, DeepSeek, xAI, Meta…) | your machine, Docker / SSH / Daytona / Modal | open source, bring your own key |
+| **Grok Build** | xAI | Terminal coding agent — parallel subagents in worktrees, AGENTS.md/plugins/hooks/skills/[MCP](https://en.wikipedia.org/wiki/Model_Context_Protocol) out of the box, headless `-p`, ACP support | grok-4.7 / grok-build-0.1 | your machine | SuperGrok / X Premium+ |
+| **Hermes** | Nous Research | General agent — code + ops + chat + automation: 30+ tools, agent-written skills, persistent memory, Bot Mode, [cron](https://crontab.guru/), delegation, kanban, worktrees, 21+ chat platforms, [MCP](https://modelcontextprotocol.io/)/plugins/hooks, any model | any (local, OpenRouter, Anthropic, OpenAI, DeepSeek, xAI, Meta…) | your machine, Docker / SSH / Daytona / Modal | open source, bring your own key |
 
 **One line:** Dots, Muse Code and Grok Build are vendor products locked to one model and one cloud. Hermes is a harness you own.
 
@@ -48,7 +48,7 @@ Dots, Muse Code and Grok Build are each locked to one vendor's model and one ven
 
 | | **Type & model** | **Runs / cost** | **Always-on & scheduling** | **Parallel work** | **Surfaces** | **Memory · skills · audit** |
 |---|---|---|---|---|---|---|
-| **Dots** | Always-on personal agent · GPT-6 Astra | OpenAI cloud · $100/mo | built-in persistence | delegates to subagents | ChatGPT, Slack, Teams, iMessage | connected-app context · vendor-side audit |
+| **Dots** | Always-on personal agent · GPT-6 Astra | OpenAI cloud · $100/mo | built-in persistence | delegates to subagents | ChatGPT, [Slack](https://slack.com/), Teams, iMessage | connected-app context · vendor-side audit |
 | **Muse Code** | Terminal coding agent · muse-spark-1.2/1.3 | your machine · free + API | — (CI only) | subagent fan-out, worktree per child | terminal (+ SDK) | event log + resume · bundled playbooks |
 | **Grok Build** | Terminal coding agent · grok-4.7 | your machine · SuperGrok | — (CI only) | parallel subagents + worktrees | terminal + ACP editors | AGENTS.md, hooks, MCP, skills · event stream |
 | **Hermes** | General agent (code + ops + chat) · any model | your machine / Docker / SSH · open source | cron routines + `/goal` + Bot Mode | `delegate_task` + kanban + worktrees | Telegram, Slack, Teams, WhatsApp, iMessage, Email, SMS + 18 more, API, ACP | MEMORY.md + FTS5 search + skills + `state.db` |

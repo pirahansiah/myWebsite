@@ -337,18 +337,18 @@
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-30.</p>
 <blockquote>
-<p><strong>Running K2-Horizon Locally on Apple Silicon</strong> — Serve IFM's K2-Horizon GGUF via the MBZUAI-IFM llama.cpp fork and wire it into Hermes at 64K context. — https://www.pirahansiah.com/notes/docs/llm/k2-horizon-local/</p>
+<p><strong>Running K2-Horizon Locally on <a href="https://en.wikipedia.org/wiki/Apple_silicon">Apple Silicon</a></strong> — Serve IFM's K2-Horizon <a href="https://github.com/ggml-org/ggml">GGUF</a> via the MBZUAI-IFM <a href="https://en.wikipedia.org/wiki/Llama.cpp">llama.cpp</a> fork and wire it into Hermes at 64K context. — https://www.pirahansiah.com/notes/docs/llm/k2-horizon-local/</p>
 </blockquote>
-<h1 id="running-k2-horizon-locally-on-apple-silicon-m3-16gb">Running K2-Horizon Locally on Apple Silicon (M3, 16GB)</h1>
+<h1 id="running-k2-horizon-locally-on-apple-silicon-m3-16gb">Running K2-Horizon Locally on <a href="https://www.apple.com/mac/">Apple Silicon</a> (M3, 16GB)</h1>
 <p>K2-Horizon (by IFM / MBZUAI) is a compact <em>reasoning</em> model family. The published weights
 (<code>IFM/K2-Horizon-0.9B-GGUF</code>) are <strong>GGUF only</strong> in a <strong>custom <code>k2-horizon</code> architecture</strong>
 (a MoVA-style attention/value-router). That breaks the usual local paths:</p>
 <p><em>Last updated: 2026-09-05.</em>  <!--ENHANCED--></p>
-<h2 id="why-omlx-and-ollama-cannot-load-it-verified">Why oMLX and Ollama cannot load it (verified)</h2>
+<h2 id="why-omlx-and-ollama-cannot-load-it-verified">Why oMLX and <a href="https://en.wikipedia.org/wiki/Ollama">Ollama</a> cannot load it (verified)</h2>
 <ul>
-<li><strong>oMLX</strong> (the MLX server) ingests only <strong>MLX safetensors</strong> (<code>config.json</code> + <code>*.safetensors</code>).
+<li><strong>oMLX</strong> (the <a href="https://ml-explore.github.io/mlx/">MLX</a> server) ingests only <strong>MLX safetensors</strong> (<code>config.json</code> + <code>*.safetensors</code>).
   A <code>.gguf</code> is not ingestible by oMLX at all — there is no <code>add</code>/<code>pull</code> for GGUF.</li>
-<li><strong>Ollama</strong> bundles <strong>mainline llama.cpp</strong>, which has <strong>no <code>k2-horizon</code> support</strong> yet. The
+<li><strong><a href="https://ollama.com/">Ollama</a></strong> bundles <strong>mainline <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a></strong>, which has <strong>no <code>k2-horizon</code> support</strong> yet. The
   upstream PR is still in progress.</li>
 <li>The model's own README states it requires <em>"a version of llama.cpp containing K2 Horizon
   architecture support"</em> — i.e. the <strong>MBZUAI-IFM fork</strong> at <code>github.com/MBZUAI-IFM/llama.cpp</code>
@@ -356,7 +356,7 @@
 </ul>
 <p>Grepping the ollama 0.30.6 and oMLX 0.6.4 binaries confirms <strong>zero</strong> <code>k2-horizon</code> references,
 whereas the fork's <code>src/models/k2-horizon.cpp</code> + <code>libllama.0.3.0.dylib</code> do contain it.</p>
-<h2 id="build-the-mbzuai-ifm-llamacpp-fork-metal">Build the MBZUAI-IFM llama.cpp fork (Metal)</h2>
+<h2 id="build-the-mbzuai-ifm-llamacpp-fork-metal">Build the MBZUAI-IFM llama.cpp fork (<a href="https://en.wikipedia.org/wiki/Metal_(API)">Metal</a>)</h2>
 <pre><code class="language-bash"># Use the exact validated commit the model authors recommend.
 git clone --branch model/K2Horizon --single-branch \
   https://github.com/MBZUAI-IFM/llama.cpp.git llama.cpp-k2
@@ -423,7 +423,7 @@ guide (§7a). Only one process may hold :8080.</p>
 </ul>
 <h2 id="related">Related</h2>
 <ul>
-<li><a href="https://pirahansiah.com/farshid/content/why-hermes/">Why Hermes: One Agent Over Dots, Muse Code &amp; Grok Build</a> — how Hermes stacks up against OpenAI Dots, Meta Muse Code and xAI Grok Build.</li>
+<li><a href="https://pirahansiah.com/farshid/content/why-hermes/">Why Hermes: One Agent Over Dots, Muse Code &amp; Grok Build</a> — how Hermes stacks up against <a href="https://en.wikipedia.org/wiki/OpenAI">OpenAI</a> Dots, Meta Muse Code and xAI Grok Build.</li>
 </ul>
 <hr>
 <p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;Running K2-Horizon Locally on Apple Silicon&rdquo;. pirahansiah.com, updated 2026-09-30.

@@ -325,9 +325,9 @@
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-27.</p>
 <h1 id="localllmonmac">LocalLLMonMac</h1>
 <h1 id="mac-as-llm-inference-only">Mac as LLM inference only</h1>
-<p>The best approach is to turn the Mac into a <strong>headless inference appliance</strong>: macOS remains installed for Metal/MLX, but you avoid running a normal desktop session.</p>
+<p>The best approach is to turn the Mac into a <strong>headless inference appliance</strong>: <a href="https://en.wikipedia.org/wiki/MacOS">macOS</a> remains installed for <a href="https://en.wikipedia.org/wiki/Metal_(API)">Metal</a>/MLX, but you avoid running a normal desktop session.</p>
 <p>Do not chase the “free RAM” number. Apple notes that unused RAM does not inherently improve performance; <strong>Memory Pressure</strong> and growing swap usage are the useful indicators. (<a href="https://support.apple.com/guide/activity-monitor/check-if-your-mac-needs-more-ram-actmntr34865/mac" title="Check if your Mac needs more RAM in Activity Monitor - Apple Support">Apple Support</a>)</p>
-<h2 id="1-use-a-dedicated-macos-account">1. Use a dedicated macOS account</h2>
+<h2 id="1-use-a-dedicated-macos-account">1. Use a dedicated <a href="https://www.apple.com/macos/">macOS</a> account</h2>
 <p>Create a standard user named something like <code>llm</code>.</p>
 <p>For a machine used only for inference:</p>
 <ul>
@@ -353,10 +353,10 @@
 <li>GUI model applications such as LM Studio when using <code>llama-server</code> directly</li>
 </ul>
 <p>Uninstalling unused software is better than merely closing its window because helper processes may continue running.</p>
-<h2 id="3-enable-ssh-and-disable-other-sharing">3. Enable SSH and disable other sharing</h2>
+<h2 id="3-enable-ssh-and-disable-other-sharing">3. Enable <a href="https://en.wikipedia.org/wiki/SSH">SSH</a> and disable other sharing</h2>
 <p>Open:</p>
 <p><strong>System Settings → General → Sharing</strong></p>
-<p>Enable only <strong>Remote Login</strong>, and restrict access to the dedicated <code>llm</code> user. Remote Login provides SSH access without requiring a normal desktop workflow. (<a href="https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac" title="Allow a remote computer to access your Mac - Apple Support">Apple Support</a>)</p>
+<p>Enable only <strong>Remote Login</strong>, and restrict access to the dedicated <code>llm</code> user. Remote Login provides <a href="https://www.openssh.com/">SSH</a> access without requiring a normal desktop workflow. (<a href="https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac" title="Allow a remote computer to access your Mac - Apple Support">Apple Support</a>)</p>
 <p>Disable unnecessary services such as:</p>
 <ul>
 <li>Screen Sharing</li>
@@ -389,7 +389,7 @@ tmux new -s llm
   --host 127.0.0.1 \
   --port 8080
 </code></pre>
-<p>Current <code>llama.cpp</code> builds enable Metal by default on macOS, and <code>--n-gpu-layers all</code> requests that all possible layers be stored for GPU processing. (<a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md" title="llama.cpp/docs/build.md at master · ggml-org/llama.cpp · GitHub">GitHub</a>)</p>
+<p>Current <code>llama.cpp</code> builds enable <a href="https://developer.apple.com/metal/">Metal</a> by default on macOS, and <code>--n-gpu-layers all</code> requests that all possible layers be stored for GPU processing. (<a href="https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md" title="[llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp)/docs/build.md at master · ggml-org/llama.cpp · [GitHub](https://en.wikipedia.org/wiki/GitHub)">GitHub</a>)</p>
 <p>Detach from <code>tmux</code> with:</p>
 <pre><code class="language-text">Ctrl-B, then D
 </code></pre>

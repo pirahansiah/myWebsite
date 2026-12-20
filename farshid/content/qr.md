@@ -128,7 +128,7 @@ description: "Scan a code or tap Open to reach Dr. Farshid Pirahansiah's links â
   <a class="qr-code" href="https://github.com/pirahansiah" target="_blank" rel="noopener" aria-label="Open GitHub QR code"><img src="/farshid/content/github.png" alt="GitHub QR code" loading="lazy" width="132" height="132"></a>
   <div class="qr-body">
     <h3>GitHub</h3>
-    <p class="qr-desc">Open-source repos and code.</p>
+    <p class="qr-desc"><a href="https://en.wikipedia.org/wiki/Open-source_software">Open-source</a> repos and code.</p>
     <p class="qr-target" title="https://github.com/pirahansiah">github.com/pirahansiah</p>
     <div class="qr-actions">
       <a class="qr-btn open" href="https://github.com/pirahansiah" target="_blank" rel="noopener">Open</a>
@@ -300,7 +300,7 @@ description: "Scan a code or tap Open to reach Dr. Farshid Pirahansiah's links â
 <div class="qr-card">
   <a class="qr-code" href="https://docs.google.com/presentation/d/14HX-99rGO9x1AtOnEigZ_2gAzZaPwvxqCEnnG0dk870/edit?usp=sharing" target="_blank" rel="noopener" aria-label="Open Hermes Agent talk slides QR code"><img src="/farshid/content/slides.png" alt="Hermes Agent talk slides QR code" loading="lazy" width="132" height="132"></a>
   <div class="qr-body">
-    <h3>Hermes Agent â€” talk slides</h3>
+    <h3><a href="https://hermes-agent.nousresearch.com/docs">Hermes Agent</a> â€” talk slides</h3>
     <p class="qr-desc">The slides of my talk introducing Hermes Agent (Google Slides).</p>
     <p class="qr-target" title="https://docs.google.com/presentation/d/14HX-99rGO9x1AtOnEigZ_2gAzZaPwvxqCEnnG0dk870/edit?usp=sharing">docs.google.com/presentation/d/14HX-99rGO9x1AtOnEigZ_2gAzZaPwvxqCEnnG0dk870/edit?usp=sharing</p>
     <div class="qr-actions">
@@ -472,6 +472,6 @@ description: "Scan a code or tap Open to reach Dr. Farshid Pirahansiah's links â
 
 <p class="qr-addr-note">The same address covers ETH, BNB and Base &mdash; copy it once, then check it on the device that signs before sending, and send only on the network named above each code.</p>
 
-<p class="qr-topics">Computer Vision, Generative AI, Edge Computing, Fine-tune Multimodal LLMs, Robotics, IoT, AR/VR, Medical Imaging, Autonomous Vehicles, Smart Cities, Industrial Automation, Surveillance Systems, Gesture Recognition, Facial Recognition, Emotion Detection, Object Tracking, 3D Reconstruction, Augmented Reality Applications, Virtual Reality Experiences, Edge AI Model Optimization, Real-time Video Analytics, Deep Learning Model Deployment, AI-powered Drones, AI in Healthcare Imaging</p>
+<p class="qr-topics">Computer Vision, Generative <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a>, <a href="https://en.wikipedia.org/wiki/Edge_computing">Edge Computing</a>, Fine-tune Multimodal LLMs, Robotics, IoT, <a href="https://en.wikipedia.org/wiki/Augmented_reality">AR</a>/<a href="https://en.wikipedia.org/wiki/Virtual_reality">VR</a>, Medical Imaging, Autonomous Vehicles, Smart Cities, Industrial Automation, Surveillance Systems, Gesture Recognition, Facial Recognition, Emotion Detection, Object Tracking, 3D Reconstruction, <a href="https://www.apple.com/apple-vision-pro/">Augmented Reality</a> Applications, <a href="https://www.meta.com/quest/">Virtual Reality</a> Experiences, <a href="https://www.ibm.com/think/topics/edge-computing">Edge AI</a> Model Optimization, Real-time Video Analytics, Deep Learning Model Deployment, <a href="https://www.aaai.org/">AI</a>-powered Drones, AI in Healthcare Imaging</p>
 
 <p class="qr-hint">Every code on this page can be opened with a tap, copied with one button, or downloaded as an image to share.</p>

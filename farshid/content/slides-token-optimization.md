@@ -12,7 +12,7 @@ description: "Practical techniques to reduce token usage and cost when using AI 
 
       <section>
         <h1>Reducing Token Usage</h1>
-        <h2>in AI-Assisted Development</h2>
+        <h2>in <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a>-Assisted Development</h2>
         <p style="color:#6b7280; margin-top:1.5em">Dr. Farshid Pirahansiah</p>
       </section>
 
@@ -111,7 +111,7 @@ description: "Practical techniques to reduce token usage and cost when using AI 
           <div class="c"><div class="n g">10x</div><p>Fewer tokens</p></div>
           <div class="c"><div class="n b">83%</div><p>Answer quality</p></div>
           <div class="c"><div class="n p">2.1x</div><p>Fewer tool calls</p></div>
-          <div class="c"><div class="n o">3 min</div><p>Linux kernel index</p></div>
+          <div class="c"><div class="n o">3 min</div><p><a href="https://en.wikipedia.org/wiki/Linux_kernel">Linux kernel</a> (<a href="https://www.kernel.org/">official</a>) index</p></div>
         </div>
         <p style="margin-top:0.8em">One graph query replaces dozens of grep/read</p>
       </section>
@@ -153,11 +153,11 @@ description: "Practical techniques to reduce token usage and cost when using AI 
 
       <section>
         <h2>Advanced: Prompt Caching</h2>
-        <p style="color:#1a56db">The game changer from Anthropic &amp; OpenAI</p>
+        <p style="color:#1a56db">The game changer from <a href="https://en.wikipedia.org/wiki/Anthropic">Anthropic</a> (<a href="https://www.anthropic.com/">official</a>) &amp; <a href="https://openai.com/">OpenAI</a></p>
         <div class="m">
           <div class="c"><div class="n g">90%</div><p>Cost reduction</p></div>
           <div class="c"><div class="n b">100KB</div><p>Cache checkpoint</p></div>
-          <div class="c"><div class="n p">Perfect</div><p>Accuracy</p></div>
+          <div class="c"><div class="n p">Perfect</div><p><a href="https://en.wikipedia.org/wiki/Accuracy_and_precision">Accuracy</a></p></div>
           <div class="c"><div class="n o">Free</div><p>Cache hits</p></div>
         </div>
         <p style="margin-top:0.8em">Freeze .claude/skills + CLAUDE.md in cache block</p>
@@ -172,7 +172,7 @@ description: "Practical techniques to reduce token usage and cost when using AI 
           <div class="c"><div class="n p">7B</div><p>Pre-processor model</p></div>
           <div class="c"><div class="n o">90-95%</div><p>Token savings</p></div>
         </div>
-        <p style="margin-top:0.8em">AI doesn't need "the, and, a" or verbose boilerplate</p>
+        <p style="margin-top:0.8em"><a href="https://www.aaai.org/">AI</a> doesn't need "the, and, a" or verbose boilerplate</p>
       </section>
 
       <section>
@@ -212,7 +212,7 @@ description: "Practical techniques to reduce token usage and cost when using AI 
       </section>
 
       <section>
-        <h2>Advanced: Open Source Tools</h2>
+        <h2>Advanced: <a href="https://en.wikipedia.org/wiki/Open-source_software">Open Source</a> (<a href="https://opensource.org/">official</a>) Tools</h2>
         <div class="m">
           <div class="c"><p style="font-weight:bold; color:#1a56db">Aider</p><p>Repository map with ctags</p><p>Strip comments &amp; whitespace</p></div>
           <div class="c"><p style="font-weight:bold; color:#1a56db">Repomix</p><p>Pack repo → single file</p><p>Token counting + secrets scrub</p></div>

@@ -5,9 +5,9 @@ permalink: /notes/docs/cpp/
 description: "Quick reference for C++ memory management, data structures, debugging tools, and shell basics."
 ---
 
-Quick reference for C++ memory management, data structures, debugging tools, and shell basics.
+Quick reference for [C++](https://en.wikipedia.org/wiki/C%2B%2B) memory management, [data structures](https://en.wikipedia.org/wiki/Data_structure) ([official](https://en.cppreference.com/w/cpp/container)), debugging tools, and [shell](https://en.wikipedia.org/wiki/Unix_shell) ([official](https://www.gnu.org/software/bash/)) basics.
 
-C++
+[C++](https://isocpp.org/)
 
 ### hash
 std::map<string,int> prices;
@@ -59,7 +59,7 @@ pop
 
 - pmap 'pidof _____' | tail _n1 | grep_o '[0-9]*' | awk '{print $ 0/(1024*1024)" [GiB]"}'
 - tools 
-    - valgrind ./my_program
+    - [valgrind](https://en.wikipedia.org/wiki/Valgrind) ([official](https://valgrind.org/)) ./my_program
     - fsanitize = address
 
 - echo %errorlevel%

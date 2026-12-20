@@ -24,8 +24,8 @@ markmap: |
   - ONNX Runtime, CoreML
 ---
 
-> **CV, DL & ML Optimization Guide** — Comprehensive guide to optimizing deep learning models, CV systems, and data pipelines. — https://www.pirahansiah.com/notes/docs/optimization/
-Comprehensive guide to optimizing deep learning models, CV systems, and data pipelines.
+> **CV, DL & ML Optimization Guide** — Comprehensive guide to optimizing [deep learning](https://en.wikipedia.org/wiki/Deep_learning) models, CV systems, and data pipelines. — https://www.pirahansiah.com/notes/docs/optimization/
+Comprehensive guide to optimizing [deep learning](https://www.deeplearning.ai/) models, CV systems, and data pipelines.
 
 *Last updated: 2026-08-08.*  <!--ENHANCED-->
 
@@ -43,8 +43,8 @@ Comprehensive guide to optimizing deep learning models, CV systems, and data pip
   - Use smaller "student" models for efficiency
 
 ### 2. Hardware Utilization
-- **GPU/TPU Acceleration**
-  - Fully utilize GPUs or TPUs
+- **[GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit)/TPU Acceleration**
+  - Fully utilize [GPUs](https://www.nvidia.com/) or TPUs
   - Parallelize across multiple devices
 - **CUDA and cuDNN**
   - Optimize using CUDA and cuDNN libraries
@@ -144,7 +144,7 @@ Comprehensive guide to optimizing deep learning models, CV systems, and data pip
   - Speed up data loading
 
 ### 11. Edge Computing
-- **Deploy on Edge Devices (NVIDIA Jetson)**
+- **Deploy on Edge Devices ([NVIDIA](https://en.wikipedia.org/wiki/Nvidia) Jetson)**
   - Optimized for real-time CV tasks
 
 ### 12. Inference Optimization
@@ -194,7 +194,7 @@ Comprehensive guide to optimizing deep learning models, CV systems, and data pip
   - Keep a separate validation set for unbiased performance evaluation
 
 
-## Handling Underfitting and Overfitting
+## Handling [Underfitting](https://en.wikipedia.org/wiki/Overfitting) and [Overfitting](https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html)
 
 ### 1. Handling Underfitting
 
@@ -220,8 +220,8 @@ Comprehensive guide to optimizing deep learning models, CV systems, and data pip
 
 ### 2. Handling Overfitting
 
-#### 2.1. Regularization Techniques
-- **L1/L2 Regularization**
+#### 2.1. [Regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)) Techniques
+- **L1/L2 [Regularization](https://scikit-learn.org/stable/modules/linear_model.html)**
   - Add penalty terms to the loss function to prevent over-reliance on any feature
 - **Dropout (DL)**
   - Randomly drop units during training to prevent overfitting
@@ -291,7 +291,7 @@ Comprehensive guide to optimizing deep learning models, CV systems, and data pip
 - **ONNX Runtime**: Optimizes and runs models in the ONNX format on different hardware platforms.
 - **TensorRT**: NVIDIA's high-performance deep learning inference library for model optimization.
 - **OpenVINO**: Intel's toolkit for optimizing deep learning models on Intel hardware.
-- **scikit-learn**: Machine learning library with algorithms like random forests, gradient boosting, etc.
+- **[scikit-learn](https://scikit-learn.org/)**: Machine learning library with algorithms like random forests, gradient boosting, etc.
 - **XGBoost**: Efficient and scalable gradient boosting library.
 - **LightGBM**: Fast and efficient gradient boosting framework.
 - **MXNet**: Deep learning framework for training and deploying models across multiple GPUs.

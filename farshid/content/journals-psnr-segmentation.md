@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/psnr-segmentation/
 description: "PSNR-based thresholding method for image segmentation in automated visual inspection."
 ---
 
-PSNR-based thresholding method for image segmentation in automated visual inspection.
+[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) method for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in automated visual inspection.
 
 PEAK_SIGNAL-TO-NOISE_RATIO_BASED_ON_THRESHOLD_METHOD_FOR_IMAGE_SEGMENTATION
 
@@ -19,19 +19,19 @@ https://www.pirahansiah.com/notes/pubs/journals/PEAK_SIGNAL-TO-NOISE_RATIO_BASED
 
   <img src="/farshid/content/psnr-threshold-segmentation.png" alt="PEAK SIGNAL-TO-NOISE RATIO BASED ON THRESHOLD METHOD FOR IMAGE SEGMENTATION" style="max-width: 100%; height: auto;">
 
-# Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for Image Segmentation
+# Mind Map: Peak Signal-to-Noise Ratio Based on Threshold Method for [Image Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html)
 
 ## 1. Introduction
-- **Importance of Thresholding**: Separates objects from the background, crucial in image processing and pattern recognition.
+- **Importance of [Thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html)**: Separates objects from the background, crucial in image processing and [pattern recognition](https://www.iapr.org/).
 - **Types of Thresholding**:
   - **Single Thresholding**: Produces binary images (0 and 1).
   - **Multilevel Thresholding**: Produces images with pixel values between 0 and 255.
-- **Objective**: Develop a new algorithm using Peak Signal-to-Noise Ratio (PSNR) for image segmentation.
+- **Objective**: Develop a new algorithm using Peak Signal-to-Noise Ratio ([PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html)) for image segmentation.
 
 ## 2. Thresholding Techniques
 ### 2.1 Single Thresholding
 - **Definition**: Uses a single threshold value to convert the image into binary.
-- **Goal**: Maximize segmentation accuracy and reduce storage requirements.
+- **Goal**: Maximize segmentation [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) and reduce storage requirements.
 - **Methods**:
   - **Kittler and Illingworth’s MET**.
   - **Potential Difference**.
@@ -47,7 +47,7 @@ https://www.pirahansiah.com/notes/pubs/journals/PEAK_SIGNAL-TO-NOISE_RATIO_BASED
 - **Goal**: Selects peak threshold values based on object count.
 - **Method**: Abdullah’s Multi-Threshold Algorithm.
 
-### 2.4 Otsu’s Method
+### 2.4 [Otsu’s Method](https://en.wikipedia.org/wiki/Otsu%27s_method)
 - **Definition**: Unsupervised, nonparametric method for automatic threshold selection.
 - **Goal**: Maximizes the variance between classes to select optimal thresholds.
 
@@ -73,7 +73,7 @@ where `MSE` is the mean squared error and `MAX` is the maximum possible pixel va
 
 ## 5. Application Areas
 - **Automated Visual Inspection**.
-- **License Plate Recognition**.
+- **[License Plate Recognition](https://github.com/openalpr/openalpr)**.
 - **Handwritten Image Segmentation**.
 - **Image Processing in Mobile Devices** (with resource limitations).
 

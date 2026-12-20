@@ -7,9 +7,9 @@ tags: [esp32, esp32-c3, arduino, oled, ssd1306, u8g2, ble-hid, firmware, hermes,
 hashtags: "#esp32 #esp32c3 #arduino #oled #u8g2 #ble #firmware #embedded"
 ---
 
-Four projects on one $3 board: an ESP32-C3 with an onboard 0.42" OLED. Everything is open source, and every hardware fact below was measured on the actual unit, not copied from a product page — because the product pages are wrong about at least three things.
+Four projects on one $3 board: an [ESP32-C3](https://en.wikipedia.org/wiki/ESP32) with an onboard 0.42" [OLED](https://en.wikipedia.org/wiki/OLED). Everything is open source, and every hardware fact below was measured on the actual unit, not copied from a product page — because the product pages are wrong about at least three things.
 
-# ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board
+# [ESP32-C3](https://www.espressif.com/en/products/socs/esp32) OLED Projects: Four Firmwares on One Tiny Board
 
 *Last updated: 2026-10-18.*
 
@@ -25,10 +25,10 @@ Also on this site: [why one agent harness beats three vendor tools](/farshid/con
 |---|---|
 | SoC | ESP32-C3 (QFN32) rev v0.4, single-core **RISC-V** (RV32IMC) at 160 MHz — see [RISC-V for AI](/farshid/content/course-risc-v.md) |
 | Memory | 4 MB embedded flash (XMC), 400 kB SRAM |
-| Radio | Wi-Fi 4 and Bluetooth 5.0 LE |
+| Radio | Wi-Fi 4 and [Bluetooth](https://en.wikipedia.org/wiki/Bluetooth) 5.0 LE |
 | USB | native USB Serial/JTAG (VID 303A, PID 1001) — no UART bridge chip |
 | Display | 0.42" monochrome OLED, **72x40 visible pixels** |
-| Display bus | I2C, SDA GPIO5, SCL GPIO6, address 0x3C, 400 kHz |
+| Display bus | [I2C](https://en.wikipedia.org/wiki/I2C), SDA GPIO5, SCL GPIO6, address 0x3C, 400 kHz |
 | Blue LED | GPIO8, **active LOW** — the only software-controlled LED |
 | Red LED | hard-wired VCC → 4.7 kΩ → LED → GND. Not on a GPIO. |
 | Boot button | GPIO9, to GND |
@@ -74,7 +74,7 @@ Everything is tunable live, over the same USB cable, without reflashing:
 | `n<notches>` | notches per event — the "how far does it jump" knob |
 | `s+1` / `s-1` | which wheel sign scrolls the page DOWN — measured per host |
 
-That last one is not a detail. Hosts disagree about the sign of the wheel axis: what scrolls down on Windows scrolls up on iPadOS. The sign is therefore a setting, measured on the actual devices, not a constant in the code.
+That last one is not a detail. Hosts disagree about the sign of the wheel axis: what scrolls down on [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) scrolls up on iPadOS. The sign is therefore a setting, measured on the actual devices, not a constant in the code.
 
 ### hermes-status: the one that is a system, not a sketch
 
@@ -110,7 +110,7 @@ The 72x40 panel behind this board family ships with **two different controllers*
 
 The trap is mixing them: variant 3 needs a window origin, and passing that same origin to the native 72x40 drivers pushes the image off the right and bottom edges. Small offsets are a separate knob, so the two settings do not fight.
 
-To make this diagnosable instead of mysterious, the firmware probes several plausible I2C pin pairs at boot and prints what answered:
+To make this diagnosable instead of mysterious, the firmware probes several plausible [I2C](https://www.i2c-bus.org/) pin pairs at boot and prints what answered:
 
 ```
 [i2c] device 0x3C on SDA=5 SCL=6
@@ -153,7 +153,7 @@ The four projects live in one repository, because they share one board, one tool
 
 Two decisions that made the maintenance easier:
 
-- **One build script instead of four.** `tools/build.sh <project>` resolves a project name to its sketch folder, sets the right board flags, finds the Espressif USB device by vendor ID (ignoring the Bluetooth and debug pseudo-ports macOS always exposes), compiles to `.build/` and uploads. `--build-only` compiles without touching the port, which is what CI does.
+- **One build script instead of four.** `tools/build.sh <project>` resolves a project name to its sketch folder, sets the right board flags, finds the Espressif USB device by vendor ID (ignoring the [Bluetooth](https://www.bluetooth.com/) and debug pseudo-ports macOS always exposes), compiles to `.build/` and uploads. `--build-only` compiles without touching the port, which is what CI does.
 - **Build output never enters git.** The first version of this folder had accumulated 200 MB of `*.bin`, `*.elf` and `*.map` files across five copies of a build directory. They are reproducible in one command, so they are ignored now.
 
 Continuous integration compiles all four sketches on every push. That is a compile check, not a hardware test — it proves the code still builds against the current ESP32 core and library versions, and nothing more.
@@ -163,7 +163,7 @@ Continuous integration compiles all four sketches on every push. That is a compi
 I keep this distinction explicit, because "it compiles" and "it works" are different claims:
 
 - **Verified:** all four sketches compile with `arduino-cli` and the current ESP32 core; the icon header regenerates byte-identically from the generator; the port detection was exercised against real and simulated port lists; the scripts pass syntax checks and every internal documentation link resolves.
-- **Verified on hardware:** the icon rotation and calibration screen, the plain-LED identification, the BLE pairing and scrolling behaviour on iPadOS and Windows, and the full idle → working → needs-input → idle loop of the status panel.
+- **Verified on hardware:** the icon rotation and calibration screen, the plain-LED identification, the BLE pairing and scrolling behaviour on iPadOS and [Windows](https://www.microsoft.com/windows/), and the full idle → working → needs-input → idle loop of the status panel.
 - **Not verified:** nothing in CI flashes a board, and no automated test can tell you what the panel looks like. The 72x40 geometry, the controller variant and the LED behaviour are hardware claims measured on one unit of this board family.
 
 ## Build it yourself
@@ -177,7 +177,7 @@ tools/build.sh led-test            # identify the LED on your revision
 tools/serial-monitor.py            # read the boot log, port auto-detected
 ```
 
-For the status panel there is a single-file launcher per operating system that installs only what is missing, because a board that is already flashed needs no compiler at all — the firmware lives in the ESP32's own flash and travels with the hardware.
+For the status panel there is a single-file launcher per [operating system](https://www.kernel.org/) that installs only what is missing, because a board that is already flashed needs no compiler at all — the firmware lives in the ESP32's own flash and travels with the hardware.
 
 ## Repository
 

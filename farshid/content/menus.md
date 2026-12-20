@@ -27,17 +27,17 @@ Complete navigation index with summaries of all site pages
 
 ## Product
 
-### Computer Vision
+### [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
 - **[3D Vision & Multi-Camera](/notes/docs/cv/3d/)** — Real-time 3D point cloud generation, depth sensing, multi-camera sync with OpenCV, GStreamer, and C++
-- **[Optical Flow](/notes/docs/cv/optical-flow/)** — Challenges and solutions: illumination, occlusions, fast motion, textureless regions, GPU acceleration
-- **[Multi-Camera Systems](/notes/docs/cv/multi-camera/)** — Architecture guide for scaling to 100+ cameras: sync, GPU/NPU, USB/DMA
-- **[CV Overview](/notes/docs/cv-overview/)** — Computer vision research and overview
+- **[Optical Flow](/notes/docs/cv/optical-flow/)** — Challenges and solutions: illumination, occlusions, fast motion, textureless regions, [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) acceleration
+- **[Multi-Camera Systems](/notes/docs/cv/multi-camera/)** — Architecture guide for scaling to 100+ cameras: sync, [GPU](https://www.nvidia.com/)/NPU, USB/DMA
+- **[CV Overview](/notes/docs/cv-overview/)** — [Computer vision](https://www.thecvf.com/) research and overview
 - **[CV Coaching](/notes/docs/coaching/)** — Computer vision teaching and coaching services
 
-### AI & LLMs
+### [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) & [LLMs](https://en.wikipedia.org/wiki/Large_language_model)
 - **[Advanced LLM Concepts](/notes/docs/llm/llm-concepts/)** — RAG, embeddings, knowledge graphs, multimodal models, production deployment
-- **[Orchestrating Agents](/notes/docs/llm/agents/)** — Multi-agent systems, task decomposition, LLM orchestration
-- **[Blog: AI & LLMs](/notes/docs/llm/blog/)** — RAG vs CAG, multi-agent architectures, AI's impact
+- **[Orchestrating Agents](/notes/docs/llm/agents/)** — Multi-agent systems, task decomposition, [LLM](https://huggingface.co/) orchestration
+- **[Blog: AI & LLMs](/notes/docs/llm/blog/)** — RAG vs CAG, multi-agent architectures, [AI](https://www.aaai.org/)'s impact
 - **[Avatar Generator](/notes/docs/llm/avatar/)** — Local video avatar with Ollama + Wav2Lip (no cloud)
 - **[Local LLM Optimization](/notes/docs/llm/local-llm-optimization/)** — Fastest Qwen3.5 at 64K context on Apple M3 via MLX (oMLX/llama.cpp), with downloadable scripts
 - **[K2-Horizon Locally](/notes/docs/llm/k2-horizon-local/)** — Serve IFM K2-Horizon GGUF via the MBZUAI-IFM llama.cpp fork on Apple Silicon, wired into Hermes at 64K
@@ -76,7 +76,7 @@ Complete navigation index with summaries of all site pages
 ### Business
 - **[Startup Guide](/notes/docs/startup/)** — Edge AI business plans, fundraising in Germany, pitch decks
 - **[SEO for LLMs](/notes/docs/seo/)** — Structured data, AI-friendly content optimization
-- **[Top LinkedIn Posts](/notes/docs/linkedin/)** — Top posts: camera calibration, C++, robotics
+- **[Top LinkedIn Posts](/notes/docs/linkedin/)** — Top posts: [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning), C++, robotics
 - **[10+ Years of Bug Fixing](/notes/pubs/10-years/)** — Lessons from 10+ years of fixing bugs in CV systems
 - **[Solutions](/notes/docs/solutions/)** — Industry solutions and business
 - **[Connect](/notes/docs/solutions/#connect)** — Get in touch
@@ -96,7 +96,7 @@ Complete navigation index with summaries of all site pages
 
 ### Research
 - **[Patents](/notes/pubs/patents/)** — 3 patents: face augmentation, vehicle detection, facial analysis
-- **[Papers](/notes/pubs/papers/)** — 11 conference papers: camera calibration, license plates, thresholding
+- **[Papers](/notes/pubs/papers/)** — 11 conference papers: [camera calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html), license plates, thresholding
 - **[Journals](/notes/pubs/journals/)** — 6 journals: PSNR, SLAM, ant colony, character recognition
 - **[Books](/notes/pubs/books/)** — 7 books: optical flow, camera calibration, OpenCV 5 chapters, CV meets LLM
 - **[Keynotes](/notes/pubs/keynotes/)** — LLMs meet Computer Vision

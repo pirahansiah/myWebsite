@@ -19,8 +19,8 @@ markmap: |
   - TafreshGrid
 ---
 
-> **Publications — Conference Papers** — All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, camera calibration, pattern recognition, and grid computing. — https://www.pirahansiah.com/notes/pubs/papers/conference-paper/
-All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, camera calibration, pattern recognition, and grid computing.
+> **Publications — [Conference](https://en.wikipedia.org/wiki/Conference) Papers** — All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning), [pattern recognition](https://en.wikipedia.org/wiki/Pattern_recognition), and [grid computing](https://en.wikipedia.org/wiki/Grid_computing). — https://www.pirahansiah.com/notes/pubs/papers/conference-paper/
+All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, [camera calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html), [pattern recognition](https://www.iapr.org/), and [grid computing](https://www.globus.org/).
 
 *Last updated: 2026-08-08.*  <!--ENHANCED-->
 
@@ -34,10 +34,10 @@ All peer-reviewed conference papers by Dr. Farshid Pirahansiah.
 
 ---
 
-## Image Processing & Thresholding
+## Image Processing & [Thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing))
 
 ### [Adaptive Image Segmentation Based on PSNR for License Plate Recognition](/notes/pubs/papers/adaptive-segmentation/)
-Adaptive thresholding using PSNR for license plate recognition systems.
+Adaptive [thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) using PSNR for [license plate recognition](https://github.com/openalpr/openalpr) systems.
 
 ### [License Plate Recognition with Multi-Threshold Based on Entropy](/notes/pubs/papers/license-plate/)
 Entropy-based multi-threshold approach for license plate detection.

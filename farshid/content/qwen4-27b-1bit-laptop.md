@@ -7,17 +7,17 @@ tags: [local-llm, quantization, llamacpp, hermes, ai-agents, onebit, edgeai]
 hashtags: "#localllm #quantization #llamacpp #hermes #qwen4 #edgeai"
 ---
 
-# Qwen4-27B at 1 bit and 64k context: the laptop rig
+# [Qwen4-27B](https://en.wikipedia.org/wiki/Qwen) at 1 bit and 64k context: the laptop rig
 
 A 27B dense model used to mean a 16 GB card at 4 bits, or a 57 GB download at BF16. At ~1.56 bits per weight the same model is a 5.8 GB file, which is the first time it has fit inside the 8 GB of an RTX 5060 Laptop. That is the whole trick on this machine: the weights stop being the problem, and the context window becomes the only thing left to budget.
 
-This page is the configuration I run on the laptop — an AMD Ryzen AI 7 450 with 32 GB of RAM, a 1 TB SSD and an RTX 5060 8 GB — with Hermes Agent pointed at it as a local model, 65536 tokens of context, and no cloud key in the loop.
+This page is the configuration I run on the laptop — an AMD Ryzen AI 7 450 with 32 GB of RAM, a 1 TB SSD and an RTX 5060 8 GB — with [Hermes Agent](https://hermes-agent.nousresearch.com/docs) pointed at it as a local model, 65536 tokens of context, and no cloud key in the loop.
 
-**Status, said once and plainly:** the upstream Qwen4-27B weights are not public yet (Alibaba's written statement still says Qwen 4 is in training). The hardware numbers below are measured on this laptop; the 27B-specific numbers are arithmetic from the model's geometry and the documented quant sizes, and the page gets the measured versions the week the weights land. The 1-bit build is published at [pirahansiah/Qwen4-27B-1bit-GGUF](https://huggingface.co/pirahansiah/Qwen4-27B-1bit-GGUF).
+**Status, said once and plainly:** the upstream [Qwen4-27B](https://qwenlm.github.io/) weights are not public yet (Alibaba's written statement still says Qwen 4 is in training). The hardware numbers below are measured on this laptop; the 27B-specific numbers are arithmetic from the model's geometry and the documented quant sizes, and the page gets the measured versions the week the weights land. The 1-bit build is published at [pirahansiah/Qwen4-27B-1bit-GGUF](https://huggingface.co/pirahansiah/Qwen4-27B-1bit-GGUF).
 
 ## Three numbers that fight each other
 
-1. **Weights:** 27.8B parameters at 1.5625 bits ≈ 5.4 GB, about 5.8 GB as a GGUF file with embeddings and the output head kept at Q4_0/Q6_K.
+1. **Weights:** 27.8B parameters at 1.5625 bits ≈ 5.4 GB, about 5.8 GB as a GGUF file with [embeddings](https://en.wikipedia.org/wiki/Word_embedding) and the output head kept at Q4_0/Q6_K.
 2. **KV cache:** charged separately, per token, and at 64k it is not small. KV bytes per token = 2 × layers × KV heads × head_dim × bytes per element.
 3. **The card:** 8,188 MiB usable on this laptop, of which 5.8 GB is already weights.
 
@@ -29,19 +29,19 @@ So the arithmetic that decides everything, assuming a 64-layer dense layout with
 | Q8_0 | 136 KB | 8.5 GiB | 14.3 GiB | no |
 | Q4_0 | 72 KB | 4.5 GiB | 10.3 GiB | no |
 
-Read the last row carefully: even at the lowest KV type llama.cpp has, 64k does not fit alongside the weights on one 8 GB card. It is close — 10.3 GiB against 8.0 — and that gap is what the next section is for.
+Read the last row carefully: even at the lowest KV type [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp) has, 64k does not fit alongside the weights on one 8 GB card. It is close — 10.3 GiB against 8.0 — and that gap is what the next section is for.
 
 ## Where the missing 2.3 GB comes from
 
-llama.cpp puts each layer's KV cache on the same device as that layer. So offloading *fewer* layers buys both weights-space and KV-space at the same time, and the layers left on the CPU pay for it in speed.
+[llama.cpp](https://github.com/ggml-org/llama.cpp) puts each layer's KV cache on the same device as that layer. So offloading *fewer* layers buys both weights-space and KV-space at the same time, and the layers left on the CPU pay for it in speed.
 
 Per layer at 64k: 5.75 GiB / 64 ≈ 90 MiB of weights, 4.5 GiB / 64 ≈ 72 MiB of KV, about 162 MiB together. Against a ~7.5 GiB ceiling that is ~46 layers on the card.
 
 | Configuration | Flags | VRAM | System RAM | 64k? | Decode (estimate) |
 | :--- | :--- | ---: | ---: | :---: | ---: |
-| All on GPU, short context | `-ngl 99 -c 16384 -ctk q4_0` | ~7.2 GiB | none | ✗ | ~35 tok/s |
+| All on [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit), short context | `-ngl 99 -c 16384 -ctk q4_0` | ~7.2 GiB | none | ✗ | ~35 tok/s |
 | **Split layers, 64k (what I run)** | `-ngl 46 -c 65536 -ctk q4_0 -ctv q4_0 -fa on` | ~7.4 GiB | ~3 GiB | ✓ | ~8–14 tok/s |
-| Weights on GPU, cache in RAM | `-ngl 99 -c 65536 -nkvo -ctk q4_0` | ~6.1 GiB | ~4.5 GiB | ✓ | ~6–10 tok/s |
+| Weights on [GPU](https://www.nvidia.com/), cache in RAM | `-ngl 99 -c 65536 -nkvo -ctk q4_0` | ~6.1 GiB | ~4.5 GiB | ✓ | ~6–10 tok/s |
 
 The split is the useful middle: 46 of 64 layers on the card with their cache, 18 layers plus their cache in the 32 GB of DDR5. The `-nkvo` row is the one-flag version — every layer computes on the GPU, the whole cache lives in RAM, and every token pays the transfer.
 
@@ -65,7 +65,7 @@ llama-server.exe -m Qwen4-27B-IQ1_S.gguf ^
 | Flag | Why it is there |
 | :--- | :--- |
 | `--ctx-size 65536` | Hermes refuses any model served under 64,000 tokens of context. 64k is the floor, not a preference. |
-| `--n-gpu-layers 46` | The number that splits the budget. Raise it until `nvidia-smi` shows ~7.5 GiB and the model still answers at full context; drop it if you see CUDA OOM at 40k+ tokens rather than at the first token. |
+| `--n-gpu-layers 46` | The number that splits the budget. Raise it until `nvidia-smi` shows ~7.5 GiB and the model still answers at full context; drop it if you see [CUDA](https://en.wikipedia.org/wiki/CUDA) OOM at 40k+ tokens rather than at the first token. |
 | `--cache-type-k q4_0 --cache-type-v q4_0` | 4.5 GiB instead of 16 GiB at 64k. There is no 2-bit KV type in llama.cpp — the allowed list is `f32, f16, bf16, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1` — so q4_0 is the lowest that exists. |
 | `--flash-attn on` | Required for a quantized V cache, and it shrinks the compute buffers. Without it the quantized cache is rejected or silently dequantized. |
 | `--jinja` | Uses the model's own chat template. At 1.5 bits a hand-written prompt format drifts harder than at 4 bits. |
@@ -118,7 +118,7 @@ What survives is style, summarisation of pasted text, short code, translation of
 ## Gotchas worth the reading time
 
 1. **"Context below the minimum 64,000"** — either `--ctx-size` is lower than 65536 or `context_length` does not match it. Both are checked.
-2. **CUDA OOM at 40k tokens but not at 1k** — the KV cache grows with the conversation. Lower `--n-gpu-layers` by 4, not the context.
+2. **[CUDA](https://developer.nvidia.com/cuda-zone) OOM at 40k tokens but not at 1k** — the KV cache grows with the conversation. Lower `--n-gpu-layers` by 4, not the context.
 3. **Empty answers** — thinking model burning the budget. `--chat-template-kwargs '{"enable_thinking":false}'` server-side; `max_tokens` ≥ 256 per request if the client controls it.
 4. **Garbage after a restart** — check `--jinja` survived. A missing template turns a good 1-bit model into a bad base model.
 5. **Laptop-specific:** plugged in, NVIDIA control panel set to prefer maximum performance, and confirm the process is on the discrete GPU — on Optimus laptops the iGPU can pick it up and the numbers collapse.

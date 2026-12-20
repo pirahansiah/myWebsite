@@ -5,11 +5,11 @@ permalink: /notes/docs/seo-for-llms/
 description: "How to optimize websites for LLM-powered search engines using structured data and AI-friendly content."
 ---
 
-How to optimize websites for LLM-powered search engines using structured data and AI-friendly content.
+How to optimize websites for [LLM](https://en.wikipedia.org/wiki/Large_language_model)-powered search engines using structured data and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)-friendly content.
 
-# The New Era of SEO: Optimizing Websites for LLMs
+# The New Era of SEO: Optimizing Websites for [LLMs](https://huggingface.co/)
 
-In today's rapidly evolving digital landscape, search engine optimization (SEO) is undergoing a fundamental transformation with the rise of Large Language Models (LLMs) like ChatGPT, Claude, and Gemini. These sophisticated AI systems are now integrated into search experiences, creating a new frontier for website visibility and discoverability.
+In today's rapidly evolving digital landscape, search engine optimization (SEO) is undergoing a fundamental transformation with the rise of Large Language Models (LLMs) like [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) ([official](https://chatgpt.com/)), [Claude](https://en.wikipedia.org/wiki/Claude_(AI)) ([official](https://www.anthropic.com/claude)), and [Gemini](https://en.wikipedia.org/wiki/Google_Gemini) ([official](https://gemini.google.com/)). These sophisticated [AI](https://www.aaai.org/) systems are now integrated into search experiences, creating a new frontier for website visibility and discoverability.
 
 ## How LLMs Are Changing SEO
 

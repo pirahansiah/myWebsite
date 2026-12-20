@@ -5,11 +5,11 @@ permalink: /notes/docs/llm-concepts/
 description: "Comprehensive mind map covering advanced LLM concepts including RAG, embeddings, multimodal models, and production deployment."
 ---
 
-Comprehensive mind map covering advanced LLM concepts including RAG, embeddings, multimodal models, and production deployment.
+Comprehensive mind map covering advanced [LLM](https://en.wikipedia.org/wiki/Large_language_model) concepts including [RAG](https://en.wikipedia.org/wiki/Retrieval-augmented_generation), [embeddings](https://en.wikipedia.org/wiki/Word_embedding), multimodal models, and production deployment.
 
 <img src="/farshid/content/llm-concepts-map.png" alt="Mind Map Advanced LLM Concepts" style="max-width: 100%; height: auto;">
 
-# Mind Map: Orchestrating Agents & Advanced LLM Concepts
+# Mind Map: Orchestrating Agents & Advanced [LLM](https://huggingface.co/) Concepts
 
 ## 1. Introduction
 - **Main Concept**: Coordination of multiple AI agents for complex tasks, enhanced by Large Language Models (LLMs) and multimodal technologies.
@@ -71,7 +71,7 @@ Comprehensive mind map covering advanced LLM concepts including RAG, embeddings,
 
 ### 4.2 NVLM 1.0 (NVIDIA)
 - **Overview**: Specializes in **OCR**, **visual reasoning**, and **localization**. Handles complex vision-text integrations for real-world applications.
-- **Use Case**: Autonomous driving, where vehicles and pedestrians are detected in real-time using visual cues.
+- **Use Case**: [Autonomous driving](https://www.nhtsa.gov/technology-innovation/automated-vehicles-safety), where vehicles and pedestrians are detected in real-time using visual cues.
 
 ### 4.3 Apple’s 4M Multimodal Model
 - **Overview**: Excels in **image editing** and **3D scene manipulation** based on natural language commands.
@@ -111,7 +111,7 @@ Comprehensive mind map covering advanced LLM concepts including RAG, embeddings,
 - **Definition**: Layering multiple prompts for richer context, improving the LLM’s decision-making.
 - **Use Cases**: Multi-step decision-making tasks.
 
-### 7.2 RAG in Computer Vision (CV)
+### 7.2 RAG in [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision) (CV)
 - **Definition**: Combines retrieval systems with generation models, leveraging external image data for visual task processing.
 - **Use Case**: Document processing where both text and images need to be integrated, such as legal document review.
 
@@ -129,8 +129,8 @@ Comprehensive mind map covering advanced LLM concepts including RAG, embeddings,
 - **Definition**: Enhancing LLMs by coupling them with retrieval-based systems for information generation, albeit at higher costs.
 - **Use Cases**: Advanced customer service, legal text generation from large databases.
 
-### 8.3 LLM with IoT
-- **Definition**: Integrating LLMs with IoT devices to process data and control smart systems through natural language interfaces.
+### 8.3 LLM with [IoT](https://en.wikipedia.org/wiki/Internet_of_things)
+- **Definition**: Integrating LLMs with [IoT](https://www.ibm.com/think/topics/internet-of-things) devices to process data and control smart systems through natural language interfaces.
 - **Use Cases**: Home automation, real-time smart sensor monitoring.
 
 ## 9. Example Workflow
@@ -177,7 +177,7 @@ Comprehensive mind map covering advanced LLM concepts including RAG, embeddings,
 - pgVector
 - open source LLM 
 - Superposition Prompting
-- Retrieval-Augmented Generation (RAG) in Computer vision 
+- Retrieval-Augmented Generation (RAG) in [Computer vision](https://www.thecvf.com/) 
 - Embedding Models
 - Production-Level LLMs
 - Production-Level LLMs with RAG
@@ -200,7 +200,7 @@ Tool integration with LLMs through prompting enables the models to call upon spe
 	•	When comparing keyword search and vector search, an alpha-based selection helps determine which method is more appropriate depending on the data and task.
 	•	Chunking Data: Data can be divided or “chunked” into meaningful units such as paraphrases, pages, or chapters. This approach helps structure information for more efficient retrieval and processing.
 	•	Imagine an 8MP picture: Whether it’s an image of one person or many people, the resolution remains 8MP. In the same way, the numerical representation of data, like vectors, maintains its “size” regardless of what is being represented.
-	•	GraphQL: GraphQL offers a flexible query system, enabling precise data retrieval by requesting only the fields needed, making it an effective alternative to traditional REST APIs in many cases.
+	•	[GraphQL](https://graphql.org/): GraphQL offers a flexible query system, enabling precise data retrieval by requesting only the fields needed, making it an effective alternative to traditional REST APIs in many cases.
 
 - Best Methods for Keyword Search:
 

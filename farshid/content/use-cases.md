@@ -34,8 +34,8 @@ markmap: |
   - Workshops
 ---
 
-> **Complete Portfolio** — Publications, patents, expertise, tools, and GitHub projects across CV and AI — https://www.pirahansiah.com/notes/pkm/use-cases/
-Publications, patents, expertise, tools, and GitHub projects across CV and AI
+> **Complete Portfolio** — Publications, patents, expertise, tools, and GitHub projects across CV and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) — https://www.pirahansiah.com/notes/pkm/use-cases/
+Publications, patents, expertise, tools, and GitHub projects across CV and [AI](https://www.aaai.org/)
 
 *Last updated: 2026-08-08.*  <!--ENHANCED-->
 
@@ -68,7 +68,7 @@ Publications, patents, expertise, tools, and GitHub projects across CV and AI
 
 # About
 
-Dr. Farshid Pirahansiah — Computer Vision expert with 10+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
+Dr. Farshid Pirahansiah — [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision) expert with 10+ years R&D. 3 AI patents, 142 citations (h-index 8), Springer book chapter author. Specializes in real-time image processing, edge AI across Jetson, Raspberry Pi, Hailo, Axelera, ARM. Full-stack CV/DL: model training → fine-tuning → deployment → API integration.
 
 **Metrics:** 21 publications (3 patents, 2 books, 6 journals, 11 conferences) · h-index 7 · i10-index 5 · LinkedIn 55K+ · Facebook 15K+
 
@@ -100,9 +100,9 @@ Springer chapter in "Control Engineering in Robotics and Industrial Automation".
 
 Explores augmented optical flow methods for video stabilization in "Computational Intelligence: From Theory to Application".
 
-### OpenCV 5 Ebook
+### [OpenCV](https://en.wikipedia.org/wiki/OpenCV) 5 Ebook
 
-4 chapters: Introduction → Image Basics → Feature Detection → Advanced Topics. Plus "Computer Vision Meets LLM".
+4 chapters: Introduction → Image Basics → Feature Detection → Advanced Topics. Plus "[Computer Vision](https://www.thecvf.com/) Meets [LLM](https://huggingface.co/)".
 
 ## Journals
 
@@ -135,7 +135,7 @@ Explores augmented optical flow methods for video stabilization in "Computationa
 
 # Camera Calibration Expertise
 
-Expert across single-camera and multi-camera systems:
+Expert across single-[camera](https://en.wikipedia.org/wiki/Camera) and multi-camera systems:
 
 - **Standard RGB cameras** — common imaging tasks
 - **High-resolution cameras** — precision industrial imaging
@@ -157,7 +157,7 @@ Expert across single-camera and multi-camera systems:
 - **Hailo-15 SBC** — AI Vision Processor, Yocto Linux, full BSP
 - **FPGA Xilinx Kria KV260** — Zynq UltraScale+ Vision AI Starter Kit
 - **Intel Neural Compute Stick 2** — portable AI inference
-- **OpenCV AI Kit** — integrated AI vision + depth sensing
+- **[OpenCV](https://opencv.org/) AI Kit** — integrated AI vision + depth sensing
 - **Google Coral (TPU)** — on-device ML, low-latency
 - **Nvidia Jetson Nano** — edge AI, accelerated vision
 - **Nvidia GPU (RTX 1080–5090)** — high-performance training
@@ -206,7 +206,7 @@ IndexedDB persistence, multi-view calendar (day/week/month/year), cross-device c
 
 ## Custom ChatGPTs
 
-- CV Developer — Python, OpenCV expertise
+- CV Developer — [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), OpenCV expertise
 - MLOps & DevOps — pipeline optimization
 - Career Companion — CV enhancement, interview prep
 - German TutorBot — text correction, translations
@@ -215,7 +215,7 @@ IndexedDB persistence, multi-view calendar (day/week/month/year), cross-device c
 
 ## VSCode Extensions Pack
 
-Essential tools for CV, ML, LLM, PKM: Better Comments, Prettier, Python, Jupyter, Docker.
+Essential tools for CV, ML, LLM, PKM: Better Comments, Prettier, [Python](https://www.python.org/), Jupyter, Docker.
 
 ---
 

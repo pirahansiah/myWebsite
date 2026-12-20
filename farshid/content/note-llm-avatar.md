@@ -5,21 +5,21 @@ permalink: /notes/docs/llm-avatar/
 description: "Build a fully local video avatar generator using Ollama LLM, Piper TTS, and Wav2Lip without cloud services."
 ---
 
-Build a fully local video avatar generator using Ollama LLM, Piper TTS, and Wav2Lip without cloud services.
+Build a fully local video avatar generator using [Ollama](https://en.wikipedia.org/wiki/Ollama) [LLM](https://en.wikipedia.org/wiki/Large_language_model), Piper TTS, and Wav2Lip without cloud services.
 
-# Building a Local Video Avatar Generator Using Ollama and Open-Source Tools
+# Building a Local Video Avatar Generator Using [Ollama](https://ollama.com/) and Open-Source Tools
 
 Creating a video avatar generator completely locally without cloud services or API keys is challenging but possible. Here's a step-by-step guide to build a system that generates talking video avatars using locally-run models.
 
 ## Prerequisites
 
-- A computer with decent GPU (at least 8GB VRAM recommended)
+- A computer with decent [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) (at least 8GB VRAM recommended)
 - 16GB+ RAM
 - 50GB+ free storage space
 - Linux or macOS (Windows with WSL also works)
 - Basic familiarity with command line
 
-## Step 1: Set Up Ollama for Local LLM
+## Step 1: Set Up Ollama for Local [LLM](https://huggingface.co/)
 
 Ollama allows you to run large language models locally for text generation.
 
@@ -52,7 +52,7 @@ We'll use Piper, a fast local TTS system:
    sudo apt-get install -y build-essential python3-pip python3-venv
    ```
 
-2. Set up a Python virtual environment:
+2. Set up a Python [virtual environment](https://en.wikipedia.org/wiki/Virtual_environment) ([official](https://docs.python.org/3/tutorial/venv.html)):
    ```bash
    python3 -m venv ~/venv-tts
    source ~/venv-tts/bin/activate
@@ -187,9 +187,9 @@ chmod +x avatar_generator.py
    ./avatar_generator.py --prompt "Write a short introduction about renewable energy" --face face.jpg --output avatar_video.mp4
    ```
 
-## Step 7: Add Optional Captions (Using Local Whisper)
+## Step 7: Add Optional Captions (Using Local [Whisper](https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)))
 
-1. Install the local version of Whisper:
+1. Install the local version of [Whisper](https://openai.com/index/whisper/):
    ```bash
    python3 -m venv ~/venv-whisper
    source ~/venv-whisper/bin/activate
@@ -240,7 +240,7 @@ chmod +x avatar_generator.py
 
 1. **Memory Issues**: If you encounter memory errors with Ollama or Wav2Lip, try using a smaller model or reducing batch sizes.
 
-2. **GPU Problems**: Some models require CUDA. Make sure your GPU drivers are properly installed:
+2. **[GPU](https://www.nvidia.com/) Problems**: Some models require CUDA. Make sure your GPU drivers are properly installed:
    ```bash
    # Check CUDA installation
    nvidia-smi

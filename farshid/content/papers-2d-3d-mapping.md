@@ -5,9 +5,9 @@ permalink: /notes/pubs/papers/2d-3d-mapping/
 description: "Comparison of 2D and 3D mapping approaches for environment movement detection."
 ---
 
-Comparison of 2D and 3D mapping approaches for environment movement detection.
+Comparison of 2D and [3D mapping](https://en.wikipedia.org/wiki/Robotic_mapping) approaches for environment movement detection.
 
-tags: [3d-mapping, object-detection, computer-vision, robotics]
+tags: [3d-mapping, object-detection, computer-vision, [robotics](https://en.wikipedia.org/wiki/Robotics)]
 hashtags: "#3dmapping #objectdetection #cv #robotics"
 
 My_Conference_Paper_2D_versus_3D_Map_for_Environment_Movement_Objects
@@ -25,10 +25,10 @@ https://www.pirahansiah.com/notes/pubs/papers/conference-paper_2D_versus_3D_Map_
 # Paper: 2D versus 3D Map for Environment Movement Objects
 
 ## 1. Introduction
-   - **Main Focus**: The use of 2D vs. 3D mapping in tracking environmental movement objects.
+   - **Main Focus**: The use of 2D vs. [3D mapping](https://www.ros.org/) in tracking environmental movement objects.
    - **Key Applications**:
-     - Autonomous systems
-     - Robotics
+     - [Autonomous systems](https://en.wikipedia.org/wiki/Autonomous_system)
+     - [Robotics](https://www.ieee-ras.org/)
    - **Challenges**:
      - Object rotation issues in 2D mapping
      - Scaling problems in 2D environments
@@ -40,12 +40,12 @@ https://www.pirahansiah.com/notes/pubs/papers/conference-paper_2D_versus_3D_Map_
        - Position
        - Orientation
    - **Data Capture**:
-     - Details the **camera** and **sensor systems** used to capture movement data.
+     - Details the **[camera](https://en.wikipedia.org/wiki/Camera)** and **sensor systems** used to capture movement data.
 
 ## 3. Experiments and Discussions
    - **System Performance Comparison**:
      - Evaluates **2D vs. 3D mapping systems** based on:
-       - Accuracy
+       - [Accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision)
        - Adaptability to different conditions
      - Results indicate significant **improvement in accuracy** with the 3D system.
    - **Test Conditions**:

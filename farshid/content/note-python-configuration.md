@@ -5,9 +5,9 @@ permalink: /notes/docs/python/
 description: "Python configuration methods comparison plus pybind11 and Cython tips for C++ integration."
 ---
 
-Python configuration methods comparison plus pybind11 and Cython tips for C++ integration.
+[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) configuration methods comparison plus pybind11 and Cython tips for C++ integration.
 
-# Python
+# [Python](https://www.python.org/)
 [Python](https://www.pirahansiah.com/notes/docs/python)
 A comparison of built-in and third-party configuration options for Python projects
 This guide compares Python's native configuration methods and popular third-party libraries, helping developers choose the best fit for their project's needs.
@@ -55,17 +55,17 @@ Python Module as Config
 	•	✅ Built-in
 	•	🚀 Full flexibility and dynamic logic
 
-JSON Files
+[JSON](https://en.wikipedia.org/wiki/JSON) Files
 	•	📦 Structured data format
 	•	✅ Built-in
 	•	❗ No comments, strict format
 
-TOML (e.g. pyproject.toml)
+[TOML](https://en.wikipedia.org/wiki/TOML) (e.g. pyproject.toml)
 	•	🧪 Used in packaging
 	•	✅ Built-in (Python 3.11+)
 	•	✅ Easy syntax and nesting
 
-YAML (via PyYAML)
+[YAML](https://en.wikipedia.org/wiki/YAML) (via PyYAML)
 	•	📚 Readable with nested structures
 	•	❌ Not built-in (requires install)
 	•	✅ Human-friendly and widely used
@@ -84,7 +84,7 @@ python-decouple
 
 dynaconf
 	•	🔁 Supports multi-environment configs
-	•	✅ Compatible with YAML, JSON, TOML
+	•	✅ Compatible with [YAML](https://yaml.org/), [JSON](https://www.json.org/), [TOML](https://toml.io/)
 
 pydantic
 	•	🛡️ Type-safe configs with validation
@@ -151,7 +151,7 @@ pop
 more *.md
 ```
 
-pip install pybind11  
+[pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) install pybind11  
 
 // add.cpp
 #include <pybind11/pybind11.h>
@@ -173,7 +173,7 @@ print(mycpp.add(2, 3))  # Output should be: 5
 
 # 2
 
-pip install setuptools
+[pip](https://pip.pypa.io/) install setuptools
 pip install cython
 ## header
 #pragma once

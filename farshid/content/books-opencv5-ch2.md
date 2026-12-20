@@ -5,14 +5,14 @@ permalink: /notes/pubs/books/opencv5-ch2/
 description: "Comprehensive guide to AI/ML concepts, tools, best practices, and ethical considerations."
 ---
 
-Comprehensive guide to AI/ML concepts, tools, best practices, and ethical considerations.
+Comprehensive guide to [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)/ML concepts, tools, best practices, and ethical considerations.
 
 tags: [opencv, feature-detection, computer-vision, ai]
 hashtags: "#opencv #featuredetection #cv #ai"
 
-# **Mastering AI and Machine Learning: A Comprehensive Summary**
+# **Mastering [AI](https://www.aaai.org/) and [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): A Comprehensive Summary**
 
-Artificial Intelligence (AI) and Machine Learning (ML) have transformed the technological landscape, driving innovations across various industries. This summary encapsulates the essential concepts, tools, resources, and ethical considerations outlined in "Mastering AI and Machine Learning," providing a foundational understanding for both novices and seasoned professionals.
+Artificial Intelligence (AI) and [Machine Learning](https://scikit-learn.org/) (ML) have transformed the technological landscape, driving innovations across various industries. This summary encapsulates the essential concepts, tools, resources, and ethical considerations outlined in "Mastering AI and Machine Learning," providing a foundational understanding for both novices and seasoned professionals.
 
 ---
 
@@ -22,7 +22,7 @@ Artificial Intelligence (AI) and Machine Learning (ML) have transformed the tech
 AI refers to the simulation of human intelligence processes by machines, particularly computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using rules to reach approximate or definite conclusions), and self-correction.
 
 ### **1.2 Machine Learning Fundamentals**
-ML is a subset of AI focused on building systems that learn from data to improve their accuracy over time without being explicitly programmed. It encompasses various techniques, including supervised learning, unsupervised learning, and reinforcement learning.
+ML is a subset of AI focused on building systems that learn from data to improve their accuracy over time without being explicitly programmed. It encompasses various techniques, including [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), unsupervised learning, and [reinforcement learning](https://en.wikipedia.org/wiki/Reinforcement_learning).
 
 ---
 
@@ -30,8 +30,8 @@ ML is a subset of AI focused on building systems that learn from data to improve
 
 A solid grasp of foundational terms is crucial for navigating AI and ML. Key concepts include:
 
-- **Neural Networks:** Inspired by the human brain, these networks consist of interconnected nodes (neurons) that process data in layers.
-- **Deep Learning:** A subset of ML involving neural networks with many layers, enabling the learning of complex patterns.
+- **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)):** Inspired by the human brain, these networks consist of interconnected nodes (neurons) that process data in layers.
+- **[Deep Learning](https://www.deeplearning.ai/):** A subset of ML involving [neural networks](https://pytorch.org/) with many layers, enabling the learning of complex patterns.
 - **Supervised Learning:** Training models on labeled data to make predictions or classifications.
 - **Unsupervised Learning:** Identifying hidden patterns in unlabeled data.
 - **Reinforcement Learning:** Training agents to make sequences of decisions by rewarding desired behaviors.
@@ -107,7 +107,7 @@ The fields of AI and ML are ever-evolving, necessitating ongoing education:
 - **Foundational Texts:** Books like "Deep Learning" by Goodfellow et al. and "Artificial Intelligence: A Modern Approach" by Russell and Norvig provide in-depth theoretical knowledge.
 - **Research Papers:** Platforms like arXiv and journals such as JMLR offer access to the latest research breakthroughs.
 
-### **6.2 Online Courses and Tutorials**
+### **6.2 Online [Courses](https://www.coursera.org/) and Tutorials**
 - **MOOCs:** Courses from Coursera, edX, and Udacity cover a spectrum from introductory to advanced topics.
 - **Interactive Platforms:** Kaggle Learn and fast.ai offer hands-on tutorials and projects to apply theoretical knowledge.
 

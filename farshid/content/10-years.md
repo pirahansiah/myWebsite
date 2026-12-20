@@ -26,7 +26,7 @@ hashtags: "#cv #debugging #lessonslearned #opencv"
 
 # 10+ Years of CV Debugging Lessons
 
-> **10+ Years of CV Debugging Lessons** — Lessons from 10+ years of building and debugging computer vision systems in production.
+> **10+ Years of CV Debugging Lessons** — Lessons from 10+ years of building and debugging [computer vision](https://en.wikipedia.org/wiki/Computer_vision) systems in production.
 
 
 
@@ -47,9 +47,9 @@ for color detection HSV can use multiple colors so better and more robust
 using multi color HSV during ROI selection for detect the multi objects 
 
 Metis PCIe 4-AIPU card axelera 
-different position of camera 
+different position of [camera](https://en.wikipedia.org/wiki/Camera) 
 shadow rejection 
-i tested many models for Hermes for 4060 with 8gb gpu ram only need 2gb model + 6gb contecsx 64k so 
+i tested many models for Hermes for 4060 with 8gb [gpu](https://en.wikipedia.org/wiki/Graphics_processing_unit) ram only need 2gb model + 6gb contecsx 64k so 
 Hermes: need 5gb for context , so the qwen3:4b is only 3gb and can run with it on 4060 laptop 8gb ram, so connect browser is working fine and fast so the ram is really important 
 
 the speed of 4060 vs 5060 gap gddr 6 vs gddr7
@@ -69,7 +69,7 @@ cv2.setNumThreads(num_cpus)
 
 
 
-As an AI and computer vision expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses AI research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, OpenCV, and advanced GPU optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
+As an [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) and [computer vision](https://www.thecvf.com/) expert with 10+ years of experience collaborating with esteemed global organizations, my expertise encompasses [AI](https://www.aaai.org/) research and development, machine learning, deep learning, Internet of Things (IoT), and model optimization for edge and cloud-based solutions. With a portfolio of 21 publications, three patents, and extensive practical experience in real-time computer vision applications, I have spearheaded groundbreaking projects in generative AI, video analytics, and intelligent systems. Proficient in C++, Python, [OpenCV](https://opencv.org/), and advanced [GPU](https://www.nvidia.com/) optimization, I am recognized for bridging the gap between cutting-edge research and commercially viable products.
 
 
 
@@ -225,7 +225,7 @@ Transfers/rotations
 For future reference, your PGP will evolve as your interests, skills, and experience change. Review it quarterly to stay accountable to your action items and share your progress with your lead.
 
 ---
-I have a Windows PC with an NVIDIA GPU and need to work on other PCs and a laptop without NVIDIA GPUs. For remote work or weekend coding and research, I want seamless project continuity. One solution is to use WSL (Windows Subsystem for Linux) and create a portable Linux environment. This allows me to use the same Linux setup on any Windows machine, even without an NVIDIA GPU, while keeping my projects, code, and large datasets accessible on an external SSD.
+I have a Windows PC with an NVIDIA GPU and need to work on other PCs and a laptop without NVIDIA GPUs. For remote work or weekend coding and research, I want seamless project continuity. One solution is to use [WSL](https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux) ([Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/)) and create a portable Linux environment. This allows me to use the same Linux setup on any Windows machine, even without an NVIDIA GPU, while keeping my projects, code, and large datasets accessible on an external SSD.
 
 * To use external storage, create your Ubuntu WSL distro (e.g., named 22) on your main PC and export it to a .tar file on an external drive:
 * 

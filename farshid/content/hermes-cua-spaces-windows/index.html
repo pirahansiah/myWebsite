@@ -358,8 +358,8 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-11-07.</p>
-<h1 id="hermes-cua-spaces-on-windows-the-complete-guide">Hermes + Cua Spaces on Windows: the complete guide</h1>
-<p><strong>What this is:</strong> run Hermes's terminal, file and code tools inside an isolated Linux VM (a Cua Space) instead of on your Windows host.</p>
+<h1 id="hermes-cua-spaces-on-windows-the-complete-guide">Hermes + Cua Spaces on <a href="https://en.wikipedia.org/wiki/Microsoft_Windows">Windows</a>: the complete guide</h1>
+<p><strong>What this is:</strong> run Hermes's terminal, file and code tools inside an isolated Linux VM (a Cua Space) instead of on your <a href="https://www.microsoft.com/windows/">Windows</a> host.</p>
 <p><strong>Tested on:</strong> Windows 11, Intel Core Ultra 7 155H, 32 GB RAM. All files on <code>M:\_farshid\WSL</code>. Drive <code>D:</code> was never used.</p>
 <p><strong>Verified result:</strong> <code>hostname</code> returns <code>hermes-qemu-test</code>; <code>cat /etc/os-release</code> returns <code>Ubuntu 24.04.5 LTS</code>.</p>
 <hr>
@@ -376,7 +376,7 @@
 <p>From the catalog (id <code>cua-spaces</code>) or from source:</p>
 <pre><code>hermes plugins install https://github.com/trycua/hermes-cua-spaces
 </code></pre>
-<p>Say <strong>yes</strong> to the Python dependency prompt and <strong>yes</strong> to enabling the plugin.</p>
+<p>Say <strong>yes</strong> to the <a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> dependency prompt and <strong>yes</strong> to enabling the plugin.</p>
 <h3 id="12-the-cua-cli">1.2 The cua CLI</h3>
 <p>The shell installer refuses on Windows. Use PowerShell:</p>
 <pre><code class="language-powershell">curl -fsSL https://cua.ai/install.ps1 -o install.ps1
@@ -384,8 +384,8 @@ powershell -NoProfile -File install.ps1 -Prefix &quot;M:\_farshid\WSL\cua&quot; 
 </code></pre>
 <p>Result: <code>M:\_farshid\WSL\cua\bin\cua.exe</code> (0.7.0 at install time).</p>
 <p><code>-NoModifyPath</code> is deliberate — PATH is set once, later, on purpose.</p>
-<h3 id="13-the-cua-python-package">1.3 The cua Python package</h3>
-<p>The plugin declares <code>cua&gt;=0.5.0,&lt;0.8</code> in its <code>plugin.yaml</code>. Install it into <strong>Hermes's own venv</strong>.</p>
+<h3 id="13-the-cua-python-package">1.3 The cua <a href="https://www.python.org/">Python</a> package</h3>
+<p>The plugin declares <code>cua&gt;=0.5.0,&lt;0.8</code> in its <code>plugin.yaml</code>. Install it into <strong>Hermes's own <a href="https://en.wikipedia.org/wiki/Virtual_environment">venv</a></strong>.</p>
 <p>Hermes uses a <strong>uv</strong> virtualenv <strong>with no pip</strong>. <code>pip install</code> fails with <code>No module named pip</code>. Use uv:</p>
 <pre><code class="language-bash">uv pip install --python &quot;C:/Users/&lt;user&gt;/AppData/Local/hermes/installs/&lt;id&gt;/environments/&lt;id&gt;/venv/Scripts/python.exe&quot; \
     &quot;cua&gt;=0.5.0,&lt;0.8&quot;
@@ -408,7 +408,7 @@ cua spaces ls        # must answer without an auth error
 <blockquote>
 <p><strong>Windows VMs on a Windows PC need QEMU, which Cua does not install for you. Install QEMU for Windows from https://qemu.weilnetz.de/ and add it to PATH, or create a Linux Space instead.</strong></p>
 </blockquote>
-<p>So <code>runtime setup</code> is a no-op here. Also: <strong>a WSL distro is not a Cua runtime.</strong> Cua needs QEMU or Docker.</p>
+<p>So <code>runtime setup</code> is a no-op here. Also: <strong>a WSL distro is not a Cua runtime.</strong> Cua needs QEMU or <a href="https://en.wikipedia.org/wiki/Docker_(software)">Docker</a>.</p>
 <h3 id="22-two-ways-to-get-qemu">2.2 Two ways to get QEMU</h3>
 <p><strong>Option A — the official installer</strong> (needs <strong>administrator rights</strong>):</p>
 <pre><code>https://qemu.weilnetz.de/w64/2026/qemu-w64-setup-&lt;date&gt;.exe
@@ -456,7 +456,7 @@ qemu-system-x86_64.exe -accel whpx -cpu max  -display none -machine q35 -S   # r
 <pre><code class="language-bash">cua config set default.kind vm
 cua spaces create linux --on local --runtime qemu --kind vm --name hermes-qemu-test
 </code></pre>
-<p><code>runtime.linux</code> accepts only <code>auto|builtin|system</code> — <strong>not</strong> <code>qemu</code>. With no Docker, <code>default.kind vm</code> makes <code>auto</code> resolve to QEMU. First creation downloads the image; several minutes.</p>
+<p><code>runtime.linux</code> accepts only <code>auto|builtin|system</code> — <strong>not</strong> <code>qemu</code>. With no <a href="https://www.docker.com/">Docker</a>, <code>default.kind vm</code> makes <code>auto</code> resolve to QEMU. First creation downloads the image; several minutes.</p>
 <p><strong>Test it here, before touching Hermes.</strong></p>
 <h3 id="32-point-hermes-at-the-space">3.2 Point Hermes at the Space</h3>
 <pre><code class="language-powershell">hermes config set terminal.backend cua
@@ -569,7 +569,7 @@ tail &quot;$USERPROFILE/.cua/vmm/qemu/hermes-qemu-test/serial.log&quot;    # Ubu
 </tr>
 <tr>
 <td><code>No module named 'cua'</code></td>
-<td>Package absent from Hermes venv</td>
+<td>Package absent from Hermes <a href="https://docs.python.org/3/tutorial/venv.html">venv</a></td>
 <td><code>uv pip install --python &lt;venv&gt;/Scripts/python.exe "cua&gt;=0.5.0,&lt;0.8"</code></td>
 </tr>
 <tr>
@@ -632,13 +632,13 @@ tail &quot;$USERPROFILE/.cua/vmm/qemu/hermes-qemu-test/serial.log&quot;    # Ubu
     cua@127.0.0.1:/tmp/proof.txt M:/_farshid/WSL/from-space/
 </code></pre>
 <p><strong>3. scp into the Space</strong> — same command, arguments swapped.</p>
-<p><strong>4. VS Code</strong> — see section 8. Best for whole folders.</p>
+<p><strong>4. <a href="https://en.wikipedia.org/wiki/Visual_Studio_Code">VS Code</a></strong> — see section 8. Best for whole folders.</p>
 <p><strong>Caution:</strong> the forwarded port changes each boot. Read it on the host:</p>
 <pre><code class="language-powershell">Select-String -Path &quot;$env:USERPROFILE\.cua\vmm\qemu\hermes-qemu-test\cmdline&quot; `
   -Pattern 'hostfwd=tcp:127\.0\.0\.1:(\d+)-:22' | % { $_.Matches.Groups[1].Value }
 </code></pre>
 <hr>
-<h2 id="8-vs-code-remote-access">8. VS Code remote access</h2>
+<h2 id="8-vs-code-remote-access">8. <a href="https://code.visualstudio.com/">VS Code</a> remote access</h2>
 <h3 id="81-it-works-and-you-do-not-need-sshd">8.1 It works, and you do not need sshd</h3>
 <p>VS Code connects through Cua's own channel. Evidence from a working setup inside the guest:</p>
 <pre><code class="language-bash">ls /home/cua/.vscode-server/          # exists, code-&lt;hash&gt; binary present

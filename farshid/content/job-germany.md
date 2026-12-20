@@ -7,23 +7,23 @@ description: "Dr. Farshid Pirahansiah is looking for a computer vision, edge AI 
 
 # Open to Work in Germany
 
-<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a computer vision and edge AI engineer with 10+ years in research and production. Based in Germany, open to roles across Germany, available immediately.</div>
+<div class="hub-lead hub-lead-about"><strong>Looking for my next role.</strong> I am a <a href="https://en.wikipedia.org/wiki/Computer_vision">computer vision</a> and <a href="https://en.wikipedia.org/wiki/Edge_computing">edge AI</a> engineer with 10+ years in research and production. Based in Germany, open to roles across Germany, available immediately.</div>
 
 ## What I do
 
-I build computer-vision and AI systems that survive contact with real hardware: camera capture and calibration, C++/OpenCV pipelines, CUDA and TensorRT optimization, OpenVINO and ONNX Runtime deployment, on-device LLMs, ESP32/RISC-V firmware and real-time multi-camera systems.
+I build computer-vision and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) systems that survive contact with real hardware: camera capture and calibration, C++/OpenCV pipelines, CUDA and TensorRT optimization, OpenVINO and ONNX Runtime deployment, on-device LLMs, [ESP32](https://en.wikipedia.org/wiki/ESP32)/RISC-V firmware and real-time multi-camera systems.
 
 ## Areas of work
 
-- **Computer vision & AI** — image processing, deep learning, object detection, real-time systems.
-- **Edge AI & embedded** — NVIDIA Jetson, Coral TPU, Hailo-8, Kria KV260, Raspberry Pi.
+- **[Computer vision](https://www.thecvf.com/) & [AI](https://www.aaai.org/)** — image processing, deep learning, object detection, real-time systems.
+- **[Edge AI](https://www.ibm.com/think/topics/edge-computing) & [embedded](https://en.wikipedia.org/wiki/Embedded_system)** — NVIDIA Jetson, Coral TPU, Hailo-8, Kria KV260, Raspberry Pi.
 - **Optimization** — CUDA, TensorRT, OpenVINO, INT8/FP16 quantization, memory and thermal budgeting.
-- **Microcontrollers & RISC-V** — ESP32 / ESP32-C3, ESP-IDF, BLE HID, OLED UI, TinyML.
+- **Microcontrollers & RISC-V** — [ESP32](https://www.espressif.com/en/products/socs/esp32) / ESP32-C3, ESP-IDF, BLE HID, OLED UI, TinyML.
 - **On-device LLMs** — local inference, small models, GGUF / llama.cpp / MLX workflows.
 
 ## Roles I am open to
 
-Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — in Germany included, on-site or hybrid.
+Computer vision engineer, machine learning / AI engineer, [embedded](https://www.arm.com/markets/embedded) or edge AI engineer, research engineer, or technical lead — in Germany included, on-site or hybrid.
 
 ## Evidence
 

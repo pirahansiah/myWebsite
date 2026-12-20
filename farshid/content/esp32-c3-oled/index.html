@@ -336,8 +336,8 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-10-18.</p>
-<p>Four projects on one $3 board: an ESP32-C3 with an onboard 0.42" OLED. Everything is open source, and every hardware fact below was measured on the actual unit, not copied from a product page — because the product pages are wrong about at least three things.</p>
-<h1 id="esp32-c3-oled-projects-four-firmwares-on-one-tiny-board">ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board</h1>
+<p>Four projects on one $3 board: an <a href="https://en.wikipedia.org/wiki/ESP32">ESP32-C3</a> with an onboard 0.42" <a href="https://en.wikipedia.org/wiki/OLED">OLED</a>. Everything is open source, and every hardware fact below was measured on the actual unit, not copied from a product page — because the product pages are wrong about at least three things.</p>
+<h1 id="esp32-c3-oled-projects-four-firmwares-on-one-tiny-board"><a href="https://www.espressif.com/en/products/socs/esp32">ESP32-C3</a> OLED Projects: Four Firmwares on One Tiny Board</h1>
 <p><em>Last updated: 2026-10-18.</em></p>
 <p>The board is the cheap part. An ESP32-C3 module with a 72x40 OLED bonded to the PCB, a blue LED, a boot button and native USB, sold for a few dollars as an "ESP32-C3 0.42 inch OLED development board". What makes it worth writing about is that it is <em>almost</em> well documented: the pinout is discoverable, the display works, and then three specific things are wrong or missing, and each one costs an evening.</p>
 <p>This page is the map of the four firmwares I built on it, and the three hardware facts I wish had been on the schematic.</p>
@@ -361,7 +361,7 @@
 </tr>
 <tr>
 <td>Radio</td>
-<td>Wi-Fi 4 and Bluetooth 5.0 LE</td>
+<td>Wi-Fi 4 and <a href="https://en.wikipedia.org/wiki/Bluetooth">Bluetooth</a> 5.0 LE</td>
 </tr>
 <tr>
 <td>USB</td>
@@ -373,7 +373,7 @@
 </tr>
 <tr>
 <td>Display bus</td>
-<td>I2C, SDA GPIO5, SCL GPIO6, address 0x3C, 400 kHz</td>
+<td><a href="https://en.wikipedia.org/wiki/I2C">I2C</a>, SDA GPIO5, SCL GPIO6, address 0x3C, 400 kHz</td>
 </tr>
 <tr>
 <td>Blue LED</td>
@@ -469,7 +469,7 @@
 </tr>
 </tbody>
 </table>
-<p>That last one is not a detail. Hosts disagree about the sign of the wheel axis: what scrolls down on Windows scrolls up on iPadOS. The sign is therefore a setting, measured on the actual devices, not a constant in the code.</p>
+<p>That last one is not a detail. Hosts disagree about the sign of the wheel axis: what scrolls down on <a href="https://en.wikipedia.org/wiki/Microsoft_Windows">Windows</a> scrolls up on iPadOS. The sign is therefore a setting, measured on the actual devices, not a constant in the code.</p>
 <h3 id="hermes-status-the-one-that-is-a-system-not-a-sketch">hermes-status: the one that is a system, not a sketch</h3>
 <p>This is the project that got the most use. A 0.42" panel on the desk shows what the agent is doing, so you can tell from across the room whether it is thinking, waiting for you, or done.</p>
 <table>
@@ -536,7 +536,7 @@
 </tbody>
 </table>
 <p>The trap is mixing them: variant 3 needs a window origin, and passing that same origin to the native 72x40 drivers pushes the image off the right and bottom edges. Small offsets are a separate knob, so the two settings do not fight.</p>
-<p>To make this diagnosable instead of mysterious, the firmware probes several plausible I2C pin pairs at boot and prints what answered:</p>
+<p>To make this diagnosable instead of mysterious, the firmware probes several plausible <a href="https://www.i2c-bus.org/">I2C</a> pin pairs at boot and prints what answered:</p>
 <pre><code>[i2c] device 0x3C on SDA=5 SCL=6
 [i2c] using address 0x3C on SDA=5 SCL=6
 driver 1, panel 72x40, origin (0,0), offset (0,0), every 5000 ms, background mode 2
@@ -618,7 +618,7 @@ driver 1, panel 72x40, origin (0,0), offset (0,0), every 5000 ms, background mod
 </table>
 <p>Two decisions that made the maintenance easier:</p>
 <ul>
-<li><strong>One build script instead of four.</strong> <code>tools/build.sh &lt;project&gt;</code> resolves a project name to its sketch folder, sets the right board flags, finds the Espressif USB device by vendor ID (ignoring the Bluetooth and debug pseudo-ports macOS always exposes), compiles to <code>.build/</code> and uploads. <code>--build-only</code> compiles without touching the port, which is what CI does.</li>
+<li><strong>One build script instead of four.</strong> <code>tools/build.sh &lt;project&gt;</code> resolves a project name to its sketch folder, sets the right board flags, finds the Espressif USB device by vendor ID (ignoring the <a href="https://www.bluetooth.com/">Bluetooth</a> and debug pseudo-ports macOS always exposes), compiles to <code>.build/</code> and uploads. <code>--build-only</code> compiles without touching the port, which is what CI does.</li>
 <li><strong>Build output never enters git.</strong> The first version of this folder had accumulated 200 MB of <code>*.bin</code>, <code>*.elf</code> and <code>*.map</code> files across five copies of a build directory. They are reproducible in one command, so they are ignored now.</li>
 </ul>
 <p>Continuous integration compiles all four sketches on every push. That is a compile check, not a hardware test — it proves the code still builds against the current ESP32 core and library versions, and nothing more.</p>
@@ -626,7 +626,7 @@ driver 1, panel 72x40, origin (0,0), offset (0,0), every 5000 ms, background mod
 <p>I keep this distinction explicit, because "it compiles" and "it works" are different claims:</p>
 <ul>
 <li><strong>Verified:</strong> all four sketches compile with <code>arduino-cli</code> and the current ESP32 core; the icon header regenerates byte-identically from the generator; the port detection was exercised against real and simulated port lists; the scripts pass syntax checks and every internal documentation link resolves.</li>
-<li><strong>Verified on hardware:</strong> the icon rotation and calibration screen, the plain-LED identification, the BLE pairing and scrolling behaviour on iPadOS and Windows, and the full idle → working → needs-input → idle loop of the status panel.</li>
+<li><strong>Verified on hardware:</strong> the icon rotation and calibration screen, the plain-LED identification, the BLE pairing and scrolling behaviour on iPadOS and <a href="https://www.microsoft.com/windows/">Windows</a>, and the full idle → working → needs-input → idle loop of the status panel.</li>
 <li><strong>Not verified:</strong> nothing in CI flashes a board, and no automated test can tell you what the panel looks like. The 72x40 geometry, the controller variant and the LED behaviour are hardware claims measured on one unit of this board family.</li>
 </ul>
 <h2 id="build-it-yourself">Build it yourself</h2>
@@ -637,7 +637,7 @@ tools/build.sh oled-icons          # compile and flash
 tools/build.sh led-test            # identify the LED on your revision
 tools/serial-monitor.py            # read the boot log, port auto-detected
 </code></pre>
-<p>For the status panel there is a single-file launcher per operating system that installs only what is missing, because a board that is already flashed needs no compiler at all — the firmware lives in the ESP32's own flash and travels with the hardware.</p>
+<p>For the status panel there is a single-file launcher per <a href="https://www.kernel.org/">operating system</a> that installs only what is missing, because a board that is already flashed needs no compiler at all — the firmware lives in the ESP32's own flash and travels with the hardware.</p>
 <h2 id="repository">Repository</h2>
 <ul>
 <li>Code, docs and releases: <a href="https://github.com/pirahansiah/esp32-c3-oled-projects">github.com/pirahansiah/esp32-c3-oled-projects</a></li>

@@ -5,7 +5,7 @@ permalink: /notes/pubs/books/computational-intelligence/
 description: "Book chapter on Type-2 Fuzzy Gaussian Pyramid optical flow for video stabilization."
 ---
 
-Book chapter on Type-2 Fuzzy Gaussian Pyramid optical flow for video stabilization.
+Book chapter on Type-2 Fuzzy Gaussian Pyramid [optical flow](https://en.wikipedia.org/wiki/Optical_flow) for video stabilization.
 
 Book_Computational_Intelligence_From_Theory_to_Application_explores_augmented_optical_flow_methods_for_video_stabilization
 
@@ -20,13 +20,13 @@ https://www.pirahansiah.com/notes/pubs/books/Book_Computational_Intelligence_Fro
   <img src="/farshid/content/computational-intelligence-optical-flow.png" alt="Book: Computational Intelligence: From Theory to Application explores augmented optical flow methods for video stabilization, focusing on eliminating jitter and improving image clarity" style="max-width: 100%; height: auto;">
 
 # Computational Intelligence: From Theory to Application
-## Chapter 4: Augmented Optical Flow Methods for Video Stabilization
+## Chapter 4: Augmented [Optical Flow](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html) Methods for Video Stabilization
 ### 1. Introduction
-- **Purpose of Video Stabilization**: Eliminates undesired motion from camera frames.
-  - Important for mobile robot vision systems.
-  - Motion analysis is a major task in computer vision.
+- **Purpose of Video Stabilization**: Eliminates undesired motion from [camera](https://en.wikipedia.org/wiki/Camera) frames.
+  - Important for mobile [robot](https://www.ifr.org/) vision systems.
+  - Motion analysis is a major task in [computer vision](https://en.wikipedia.org/wiki/Computer_vision).
   - Interpretation of motion is crucial in dynamic scenes.
-- **Applications**: Computer vision tasks in diverse fields (e.g., mobile robots).
+- **Applications**: [Computer vision](https://www.thecvf.com/) tasks in diverse fields (e.g., mobile robots).
   - Reduces blurring due to camera motion.
   - Key qualitative feature for vision systems.
   - Importance of motion analysis for camera and scene interactions.
@@ -49,12 +49,12 @@ https://www.pirahansiah.com/notes/pubs/books/Book_Computational_Intelligence_Fro
 - **Enhanced Optical Flow Using Type 2 Fuzzy Gaussian Pyramid (T2FGPOF)**:
   - Gaussian pyramid levels for image resizing.
   - Improves optical flow accuracy by using optimized Gaussian settings.
-- **Type 2 Fuzzy Logic System (T2FLS)**:
+- **Type 2 [Fuzzy Logic](https://en.wikipedia.org/wiki/Fuzzy_logic) System (T2FLS)**:
   - T2FLS divides fuzzy systems into general and interval types.
 - **Membership Function Inputs**:
   - **NIS**: Normalized Image Size.
   - **SM**: Sample Motion.
-  - **IQAF**: Image Quality Assessment Function.
+  - **IQAF**: [Image Quality Assessment](https://en.wikipedia.org/wiki/Image_quality) Function.
 - **Gaussian Pyramid Optimization**:
   - Parameters: Number of levels, downscale factor, standard deviation.
   - Gaussian pyramid provides multi-scale image representation.
@@ -71,7 +71,7 @@ https://www.pirahansiah.com/notes/pubs/books/Book_Computational_Intelligence_Fro
   
 ### 5. Video Stabilization Phases
 - **Preliminary Processing (PP)**:
-  - Normalized image size, sample motion, and image quality assessment.
+  - Normalized image size, sample motion, and [image quality assessment](https://www.mathworks.com/help/images/image-quality-metrics.html).
   - Gaussian pyramid parameter settings calculated in this phase.
 - **Optical Flow Algorithm**:
   - Uses pyramid parameters to enhance motion estimation.
@@ -79,7 +79,7 @@ https://www.pirahansiah.com/notes/pubs/books/Book_Computational_Intelligence_Fro
   
 ### 6. Experimental Setup and Results
 - **Dataset**:
-  - MPI SINTEL benchmark dataset.
+  - [MPI](https://www.mpi-forum.org/) SINTEL benchmark dataset.
   - Test cases: Alley, Ambush, Bamboo, and Cave.
 - **Comparison with Farneback’s Method**:
   - Improvements in large motion, motion blur, and defocus blur.

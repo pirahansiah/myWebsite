@@ -5,7 +5,7 @@ permalink: /notes/pubs/patents/vehicle-detection/
 description: "Image processing method for detecting moving vehicles using CLAHE, Sobel, and geometric filtering."
 ---
 
-Image processing method for detecting moving vehicles using CLAHE, Sobel, and geometric filtering.
+Image processing method for detecting moving vehicles using [CLAHE](https://en.wikipedia.org/wiki/Adaptive_histogram_equalization), [Sobel](https://en.wikipedia.org/wiki/Sobel_operator), and geometric filtering.
 
 [spotify](https://podcasters.spotify.com/pod/show/pirahansiah/episodes/A-METHOD-FOR-DETECTING-A-MOVING-VEHICLE-WO2021107761A1-e2pk5mj)
 
@@ -20,11 +20,11 @@ Image processing method for detecting moving vehicles using CLAHE, Sobel, and ge
 
   <img src="/farshid/content/vehicle-detection.png" alt="A METHOD FOR DETECTING A MOVING VEHICLE WO2021107761A1" style="max-width: 100%; height: auto;">
 
-Patent Summary:
+[Patent](https://en.wikipedia.org/wiki/Patent) Summary:
 
 Field of Invention:
 
-This patent relates to a method for detecting moving vehicles, specifically in the field of traffic surveillance and law enforcement. It aims to improve vehicle detection accuracy under poor lighting conditions.
+This [patent](https://patents.google.com/) relates to a method for detecting moving vehicles, specifically in the field of traffic surveillance and law enforcement. It aims to improve vehicle detection [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) under poor lighting conditions.
 
 Background:
 
@@ -32,11 +32,11 @@ Existing methods for detecting moving vehicles, such as edge processing and comp
 
 Summary of Invention:
 
-The patented method enhances the detection of moving vehicles by processing video streams, focusing on improving the illumination and edge detection of the vehicle in the captured image. It involves:
+The patented method enhances the detection of moving vehicles by processing video streams, focusing on improving the illumination and [edge detection](https://en.wikipedia.org/wiki/Edge_detection) of the vehicle in the captured image. It involves:
 
 	1.	Grabbing an initial image from a video stream.
-	2.	Enhancing illumination of the image using Contrast Limited Adaptive Histogram Equalization (CLAHE) if necessary.
-	3.	Enhancing edges using Sobel edge detection to create a binary image that highlights object edges.
+	2.	Enhancing illumination of the image using Contrast Limited Adaptive [Histogram Equalization](https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html) ([CLAHE](https://docs.opencv.org/4.x/d6/db6/classcv_1_1CLAHE.html)) if necessary.
+	3.	Enhancing edges using Sobel [edge detection](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html) to create a binary image that highlights object edges.
 	4.	Detecting the vehicle based on the homogenous properties of the vehicle body. This includes:
 	•	Closing open edges.
 	•	Inverting the binary image.

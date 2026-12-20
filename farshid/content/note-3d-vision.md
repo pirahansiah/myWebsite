@@ -5,7 +5,7 @@ permalink: /notes/docs/3d-vision/
 description: "Real-time 3D point cloud generation, depth sensing, and multi-camera synchronization for computer vision applications."
 ---
 
-Real-time 3D point cloud generation, depth sensing, and multi-camera synchronization for computer vision applications.
+Real-time 3D point cloud generation, depth sensing, and multi-[camera](https://en.wikipedia.org/wiki/Camera) synchronization for computer vision applications.
 
 - [MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors](https://edexheim.github.io/mast3r-slam/)
 - 
@@ -123,7 +123,7 @@ By combining these techniques, we can create systems that understand and respond
 ## 🚨 Reality Check: Why This Is Hard
 
 - **Bandwidth**: 100 HD (720p) cameras @ 30 FPS ≈ 6.5 Gbps raw data (uncompressed).
-- **CPU/GPU Load**: Decoding 100 video streams simultaneously requires massive parallel compute.
+- **CPU/[GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) Load**: Decoding 100 video streams simultaneously requires massive parallel compute.
 - **USB/PCIe Bottlenecks**: USB controllers share bandwidth. PCIe lanes limit capture cards.
 - **Memory**: 100 frames in memory ≈ 2–4 GB just for buffers (depending on resolution).
 - **Latency & Sync**: Hardware-level sync (e.g., genlock) is needed for true frame alignment.
@@ -138,7 +138,7 @@ Define what “sync” means:
 2. **Software Sync (Display/Processing Sync)**: All frames are read/displayed together in your app.
 3. **Trigger Sync**: Cameras start/stop recording simultaneously.
 
-We’ll focus on **software sync** for display/processing using OpenCV. True hardware sync requires specialized cameras and capture hardware.
+We’ll focus on **software sync** for display/processing using [OpenCV](https://en.wikipedia.org/wiki/OpenCV). True hardware sync requires specialized cameras and capture hardware.
 
 ---
 
@@ -164,10 +164,10 @@ We’ll focus on **software sync** for display/processing using OpenCV. True har
 
 - Multiple PCIe USB 3.0/3.1 expansion cards (each with independent controllers).
 - Possibly multiple capture cards if using SDI/HDMI cameras.
-- 64+ GB RAM, 32+ logical cores, high-end GPU (RTX 4090 or multi-GPU).
+- 64+ GB RAM, 32+ logical cores, high-end [GPU](https://www.nvidia.com/) (RTX 4090 or multi-GPU).
 - NVMe SSD for buffering if needed.
 
-### Software Stack (C++ Recommended)
+### Software Stack ([C++](https://isocpp.org/) Recommended)
 
 #### Step 1: Multi-threaded Camera Capture
 
@@ -294,7 +294,7 @@ int main() {
 
 # 🐍 Python Version (Not Recommended for 100 Cameras)
 
-Python’s GIL and OpenCV overhead make it unsuitable for 100 real-time streams. But for <20 cameras, you can try:
+Python’s GIL and [OpenCV](https://opencv.org/) overhead make it unsuitable for 100 real-time streams. But for <20 cameras, you can try:
 
 ```python
 import cv2
@@ -394,14 +394,14 @@ cap.set(cv::CAP_PROP_AUTO_EXPOSURE, 0);
 
 1. Start with 5 cameras → profile CPU, memory, USB bandwidth.
 2. Scale to 10 → 20 → monitor bottlenecks.
-3. Use tools: Windows Task Manager, `USBTreeView`, `GPU-Z`, `RAMMap`.
+3. Use tools: [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) Task Manager, `USBTreeView`, `GPU-Z`, `RAMMap`.
 4. Consider industrial cameras with external trigger (e.g., FLIR, Basler) for true sync.
 
 ---
 
 # 🧰 Alternative Libraries & Tools
 
-- **DirectShow / Media Foundation (Windows)** — lower-level, more control.
+- **DirectShow / Media Foundation ([Windows](https://www.microsoft.com/windows/))** — lower-level, more control.
 - **Spinnaker SDK (FLIR)** — for industrial cameras with hardware sync.
 - **Aravis (GigE Vision)** — Linux but useful conceptually.
 - **Pylon (Basler)** — excellent multi-camera sync support.
@@ -714,9 +714,9 @@ OpenCV’s `imshow` is **not designed for 100 streams**. Use **Direct3D11** to r
 
 ---
 
-# 🚀 PART 4: GStreamer Interop (Optional)
+# 🚀 PART 4: [GStreamer](https://en.wikipedia.org/wiki/GStreamer) Interop (Optional)
 
-If you prefer GStreamer (e.g., for network streaming or advanced pipelines):
+If you prefer [GStreamer](https://gstreamer.freedesktop.org/) (e.g., for network streaming or advanced pipelines):
 
 ```bash
 gst-launch-1.0 ksvideosrc device-path="\\?\usb#vid_XXXX&pid_YYYY#..." ! image/jpeg,framerate=30/1 ! ...

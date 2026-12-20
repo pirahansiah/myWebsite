@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/adaptive-segmentation/
 description: "Adaptive image segmentation using PSNR for license plate recognition systems."
 ---
 
-Adaptive image segmentation using PSNR for license plate recognition systems.
+Adaptive [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) systems.
 
 Adaptive_Image_Segmentation_Based_on_PSNR_for_License_Plate_Recognition
 
@@ -19,7 +19,7 @@ https://www.pirahansiah.com/notes/pubs/papers/Adaptive_Image_Segmentation_Based_
 
   <img src="/farshid/content/adaptive-image-segmentation-psnr.png" alt="My Conference Paper: Adaptive Image Segmentation Based on PSNR for License Plate Recognition "  style="max-width: 100%; height: auto;">
 
-# Adaptive Image Segmentation Based on PSNR for License Plate Recognition
+# Adaptive [Image Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html) Based on [PSNR](https://scikit-image.org/docs/stable/api/skimage.metrics.html) for [License Plate Recognition](https://github.com/openalpr/openalpr)
 
 ## 1. Introduction
    - **Objective**: Propose an adaptive threshold method using Peak Signal-to-Noise Ratio (PSNR).
@@ -30,15 +30,15 @@ https://www.pirahansiah.com/notes/pubs/papers/Adaptive_Image_Segmentation_Based_
 
 ## 2. Pattern Recognition
    - **Applications**:
-     - Optical Character Recognition (OCR)
+     - [Optical Character Recognition](https://tesseract-ocr.github.io/) (OCR)
      - Biometrics (e.g., face, fingerprint recognition)
      - Medical diagnostics (e.g., X-ray analysis)
      - Military applications (e.g., Automated Target Recognition, Image Segmentation)
 
 ## 3. Motivation
-   - **Thresholding**:
-     - Single and multi-level thresholding methods
-     - PSNR-based threshold for improved accuracy in segmentation
+   - **[Thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing))**:
+     - Single and multi-level [thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) methods
+     - PSNR-based threshold for improved [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) in segmentation
    - **Challenges**:
      - Differing environmental conditions (e.g., contrast, lighting)
      - Object complexity (e.g., fonts, colors, sizes)

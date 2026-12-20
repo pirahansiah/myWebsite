@@ -367,8 +367,8 @@
 <td>NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 (FPGA)</td>
 </tr>
 <tr>
-<td>GPU &amp; Runtime</td>
-<td>CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML auf Apple Silicon</td>
+<td><a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> &amp; Runtime</td>
+<td>CUDA, <a href="https://developer.nvidia.com/tensorrt">TensorRT</a>, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML auf Apple Silicon</td>
 </tr>
 <tr>
 <td>Präzision &amp; Kompression</td>
@@ -376,11 +376,11 @@
 </tr>
 <tr>
 <td>Vision &amp; C++</td>
-<td>C++17/20, OpenCV, G-API, PyTorch → TensorRT Deployment, Python/Numba/Cython-Hotspots</td>
+<td>C++17/20, OpenCV, G-API, <a href="https://en.wikipedia.org/wiki/PyTorch">PyTorch</a> → TensorRT Deployment, Python/Numba/Cython-Hotspots</td>
 </tr>
 <tr>
-<td>Mikrocontroller &amp; RISC-V</td>
-<td>ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED-UI, TinyML), RISC-V RV32/RV64 (RISC-V-Kerne im ESP32-C3/C6, Vision-SoCs der K210/K230-Klasse)</td>
+<td>Mikrocontroller &amp; <a href="https://en.wikipedia.org/wiki/RISC-V">RISC-V</a></td>
+<td><a href="https://en.wikipedia.org/wiki/ESP32">ESP32</a> / <a href="https://www.espressif.com/en/products/socs/esp32">ESP32-C3</a> (ESP-IDF, <a href="https://en.wikipedia.org/wiki/Arduino">Arduino</a>, BLE HID, OLED-UI, TinyML), <a href="https://riscv.org/">RISC-V</a> RV32/RV64 (RISC-V-Kerne im ESP32-C3/C6, Vision-SoCs der K210/K230-Klasse)</td>
 </tr>
 <tr>
 <td>Systeme</td>
@@ -392,7 +392,7 @@
 <h3 id="unser-detektor-lauft-mit-4-fps-auf-dem-bestellten-jetson">„Unser Detektor läuft mit 4 FPS auf dem bestellten Jetson"</h3>
 <p>Ein FP32-PyTorch-Modell auf einem Embedded-Gerät ist der Klassiker. Die Arbeit: ein
 TensorRT-Engine für genau diese Zielplattform bauen, INT8 auf den eigenen Bildern
-kalibrieren, die Vorverarbeitung auf die GPU verlagern und batchten, was sich batchen
+kalibrieren, die Vorverarbeitung auf die <a href="https://www.nvidia.com/">GPU</a> verlagern und batchten, was sich batchen
 lässt. Hintergrundnotizen: <a href="https://pirahansiah.com/farshid/content/optimization-index/">CV-, DL- &amp; ML-Optimierungsleitfaden</a>
 und <a href="https://pirahansiah.com/farshid/content/note-pycuda/">PyCUDA: C-Kernel aus Python</a>.</p>
 <h3 id="auf-dem-rechner-lauft-es-auf-dem-gerat-nicht">„Auf dem Rechner läuft es, auf dem Gerät nicht"</h3>
@@ -410,7 +410,7 @@ Bewegung oder wechselndem Licht bricht, 3D-Rekonstruktion, die driftet. Siehe
 <a href="https://pirahansiah.com/farshid/content/cable-hub/">Verkabelung für Multi-Kamera-Capture</a>.</p>
 <h3 id="das-problem-beginnt-unterhalb-von-linux-ein-mikrocontroller-und-ein-paar-hundert-kilobyte">„Das Problem beginnt unterhalb von Linux: ein Mikrocontroller und ein paar hundert Kilobyte"</h3>
 <p>ESP32-/ESP32-C3-Firmware (ein RISC-V-Kern): Sensorik und Kamera, BLE HID, OLED-UI und
-ein Modell, das klein genug ist — geflasht und vermessen mit ESP-IDF oder Arduino.
+ein Modell, das klein genug ist — geflasht und vermessen mit ESP-IDF oder <a href="https://www.arduino.cc/">Arduino</a>.
 Funktionierendes Beispiel auf dieser Seite:
 <a href="https://pirahansiah.com/farshid/content/esp32-c3-oled/">vier Firmwares auf einem 3-Euro-RISC-V-Board</a>.
 ISA- und Toolchain-Notizen: <a href="https://pirahansiah.com/farshid/content/course-risc-v/">RISC-V for AI</a>.</p>

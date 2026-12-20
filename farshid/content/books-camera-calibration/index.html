@@ -343,20 +343,20 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Springer book chapter on fuzzy camera calibration and video stabilization for robot localization.</p>
-<p>My_Book_chapter_Camera_Calibration_and_Video_Stabilization_Framework_for_Robot_Localization  in the Book entitled “Control Engineering in Robotics and Industrial Automation" published in Springer</p>
+<p>Springer book chapter on fuzzy <a href="https://en.wikipedia.org/wiki/Camera_resectioning">camera calibration</a> and video stabilization for <a href="https://en.wikipedia.org/wiki/Robot">robot</a> localization.</p>
+<p>My_Book_chapter_Camera_Calibration_and_Video_Stabilization_Framework_for_Robot_Localization  in the Book entitled “Control Engineering in <a href="https://www.ieee-ras.org/">Robotics</a> and Industrial Automation" published in Springer</p>
 <p>https://www.pirahansiah.com/notes/pubs/books/My_Book_chapter_Camera_Calibration_and_Video_Stabilization_Framework_for_Robot_Localization/</p>
 <p><a href="https://podcasters.spotify.com/pod/show/pirahansiah/episodes/My-book-chapter-titled-Camera-Calibration-and-Video-Stabilization-Framework-for-Robot-Localization-in-the-Book-entitled-Control-Engineering-in-Robotics-and-Industrial-Automation-published-Springer-e2prs80">spotify</a></p>
 <p><a href="https://www.waterstones.com/book/control-engineering-in-robotics-and-industrial-automation/muralindran-mariappan/mohd-rizal-arshad/9783030745394">PDF Download book chapter titled “book chapter titled “Camera Calibration and Video Stabilization Framework for Robot Localization” in the Book entitled “Control Engineering in Robotics and Industrial Automation" published in Springer</a></p>
 <p><img alt="My book chapter titled &quot;Camera Calibration and Video Stabilization Framework for Robot Localization&quot; in the Book entitled Control Engineering in Robotics and Industrial Automation published in Springer" src="https://pirahansiah.com/farshid/content/camera-calibration-video-stabilization.png"></p>
 <p><img src="https://pirahansiah.com/farshid/content/camera-calibration-video-stabilization.png" alt="book chapter titled "Camera Calibration and Video Stabilization Framework for Robot Localization" in the Book entitled "Control Engineering in Robotics and Industrial Automation" published in Springer" style="max-width: 100%; height: auto;"></p>
-<h1 id="camera-calibration-and-video-stabilization-framework-for-robot-localization">Camera Calibration and Video Stabilization Framework for Robot Localization</h1>
+<h1 id="camera-calibration-and-video-stabilization-framework-for-robot-localization"><a href="https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html">Camera Calibration</a> and Video Stabilization Framework for <a href="https://www.ifr.org/">Robot</a> Localization</h1>
 <h2 id="1-introduction">1. Introduction</h2>
 <ul>
 <li><strong>Key Issues in Localization</strong>: Camera calibration (CC) and video stabilization (VS).</li>
 <li><strong>Problems in Camera Calibration</strong>:</li>
 <li>Current methods use fixed thresholds, neglecting slope information, leading to blurring.</li>
-<li>Gaussian pyramid parameters in optical flow require manual tuning.</li>
+<li>Gaussian pyramid parameters in <a href="https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html">optical flow</a> require manual tuning.</li>
 <li><strong>Challenges in Robot Vision</strong>:</li>
 <li>Large motion, motion blur, and defocus blur.</li>
 <li>Landmark recognition and probabilistic models fail due to image distortion.</li>
@@ -376,10 +376,10 @@
 <ul>
 <li><strong>Laser Rangefinder</strong>:</li>
 <li>Accurate but faces issues with glass and reflective surfaces.</li>
-<li>Ultrasonic beacons improve accuracy but are more error-prone.</li>
+<li>Ultrasonic beacons improve <a href="https://en.wikipedia.org/wiki/Accuracy_and_precision">accuracy</a> but are more error-prone.</li>
 <li><strong>Sensor Networks</strong>:</li>
 <li>Combines multiple sensors for improved accuracy.</li>
-<li>Sensors include ultrasonic, depth cameras, and lasers.</li>
+<li>Sensors include ultrasonic, depth <a href="https://en.wikipedia.org/wiki/Camera">cameras</a>, and lasers.</li>
 </ul>
 <h3 id="32-vision-localization">3.2 Vision Localization</h3>
 <ul>
@@ -402,7 +402,7 @@
 <ul>
 <li><strong>Humanoid Robot Platform</strong>:</li>
 <li>Uses DARWIN-OP humanoid robot equipped with stereo cameras.</li>
-<li>Cameras mounted for stereo vision and depth detection in RoboCup environments.</li>
+<li>Cameras mounted for <a href="https://en.wikipedia.org/wiki/Computer_stereo_vision">stereo vision</a> and depth detection in RoboCup environments.</li>
 <li><strong>Camera Calibration Experiment</strong>:</li>
 <li>Calibration using chessboard pattern with 9×6 points.</li>
 <li>Tests conducted with different blurriness and distances.</li>
@@ -411,7 +411,7 @@
 <ul>
 <li><strong>Dataset Structure</strong>:</li>
 <li>700 images (350 pairs) with varying angles, blur, and noise.</li>
-<li>Tests conducted using Mono vision and Stereo vision methods.</li>
+<li>Tests conducted using Mono vision and <a href="https://docs.opencv.org/4.x/dd/d53/tutorial_py_depthmap.html">Stereo vision</a> methods.</li>
 <li><strong>Ground Truth Measurements</strong>:</li>
 <li>Distance measurement for robot localization using stereo vision.</li>
 <li>Comparison with ground truth and Mono vision methods.</li>

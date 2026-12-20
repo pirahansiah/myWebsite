@@ -313,8 +313,8 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Python configuration methods comparison plus pybind11 and Cython tips for C++ integration.</p>
-<h1 id="python">Python</h1>
+<p><a href="https://en.wikipedia.org/wiki/Python_(programming_language)">Python</a> configuration methods comparison plus pybind11 and Cython tips for C++ integration.</p>
+<h1 id="python"><a href="https://www.python.org/">Python</a></h1>
 <p><a href="https://pirahansiah.com/farshid/content/note-python-configuration/">Python</a>
 A comparison of built-in and third-party configuration options for Python projects
 This guide compares Python's native configuration methods and popular third-party libraries, helping developers choose the best fit for their project's needs.</p>
@@ -352,15 +352,15 @@ This guide compares Python's native configuration methods and popular third-part
     •   🐍 Python file for configuration
     •   ✅ Built-in
     •   🚀 Full flexibility and dynamic logic</p>
-<p>JSON Files
+<p><a href="https://en.wikipedia.org/wiki/JSON">JSON</a> Files
     •   📦 Structured data format
     •   ✅ Built-in
     •   ❗ No comments, strict format</p>
-<p>TOML (e.g. pyproject.toml)
+<p><a href="https://en.wikipedia.org/wiki/TOML">TOML</a> (e.g. pyproject.toml)
     •   🧪 Used in packaging
     •   ✅ Built-in (Python 3.11+)
     •   ✅ Easy syntax and nesting</p>
-<p>YAML (via PyYAML)
+<p><a href="https://en.wikipedia.org/wiki/YAML">YAML</a> (via PyYAML)
     •   📚 Readable with nested structures
     •   ❌ Not built-in (requires install)
     •   ✅ Human-friendly and widely used</p>
@@ -374,7 +374,7 @@ This guide compares Python's native configuration methods and popular third-part
     •   ✅ Supports .env, .ini, etc.</p>
 <p>dynaconf
     •   🔁 Supports multi-environment configs
-    •   ✅ Compatible with YAML, JSON, TOML</p>
+    •   ✅ Compatible with <a href="https://yaml.org/">YAML</a>, <a href="https://www.json.org/">JSON</a>, <a href="https://toml.io/">TOML</a></p>
 <p>pydantic
     •   🛡️ Type-safe configs with validation
     •   ✅ Popular in FastAPI</p>
@@ -430,7 +430,7 @@ pop
 <hr>
 <pre><code>more *.md
 </code></pre>
-<p>pip install pybind11  </p>
+<p><a href="https://en.wikipedia.org/wiki/Pip_(package_manager)">pip</a> install pybind11  </p>
 <p>// add.cpp</p>
 <h1 id="include">include <pybind11/pybind11.h></h1>
 <p>// Simple C++ function to add two numbers
@@ -445,7 +445,7 @@ PYBIND11_MODULE(mycpp, m) {
 <p>import mycpp
 print(mycpp.add(2, 3))  # Output should be: 5</p>
 <h1 id="2">2</h1>
-<p>pip install setuptools
+<p><a href="https://pip.pypa.io/">pip</a> install setuptools
 pip install cython</p>
 <h2 id="header">header</h2>
 <h1 id="pragma-once">pragma once</h1>

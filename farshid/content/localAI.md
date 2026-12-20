@@ -10,8 +10,8 @@ A local model on a laptop is small in one thing only: the context window. The ti
 
 ## On my laptop with 8gb vram
 
-- 131k qwen3.5-9b q4
-- 32k Ternary-Bonsai-2-27B (based on qwen3.8-27b) it is q1
+- 131k [qwen3.5-9b](https://en.wikipedia.org/wiki/Qwen) q4
+- 32k Ternary-Bonsai-2-27B (based on [qwen3.8-27b](https://qwenlm.github.io/)) it is q1
 
 For the smallest setup I run — a 1-bit 4B model at 64k context, under 2 GB of RAM, no GPU — the whole recipe with measured RAM, prefill and tokens-per-second numbers is on [A local LLM for Hermes Agent on an old machine](/notes/local-llm-hermes-low-ram/).
 
@@ -31,7 +31,7 @@ You have 32k of context and you must also include reference material. Treat the 
 
 6. **Shrink the history.** Replace old chat turns with a short summary. Old turns waste space.
 
-7. **Check the real limit.** If you use Ollama, the default context is much smaller than 32k. Set `num_ctx` to 32768 yourself. Otherwise the model quietly cuts your input and you see no error. Count the tokens with a tool; do not guess.
+7. **Check the real limit.** If you use [Ollama](https://en.wikipedia.org/wiki/Ollama), the default context is much smaller than 32k. Set `num_ctx` to 32768 yourself. Otherwise the model quietly cuts your input and you see no error. Count the tokens with a tool; do not guess.
 
 ## Let Jev pick the chunks before the model writes
 
@@ -73,13 +73,13 @@ What I would watch:
 - **Access.** It is in early access with a waitlist. Keys are at console.typesafe.ai/settings/keys.
 - **Pin the version.** `jev-latest` can change under you, so use `jev-1.13.0`.
 
-## What I tested on two AMD laptops
+## What I tested on two [AMD](https://en.wikipedia.org/wiki/AMD) laptops
 
-Both machines use AMD Ryzen AI processors: the Ryzen AI 400 series in the Legion, and Ryzen AI Max with unified memory in the ZBook.
+Both machines use [AMD](https://www.amd.com/) Ryzen [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) processors: the Ryzen [AI](https://www.aaai.org/) 400 series in the Legion, and Ryzen AI Max with unified memory in the ZBook.
 
 ### Ternary-Bonsai-2-27B on a Lenovo Legion 5 15AGP11
 
-The laptop has an AMD Ryzen AI 7 450 processor, 32 GB of RAM, a 1 TB SSD and an NVIDIA GeForce RTX 5060 GPU. Ternary-Bonsai-2-27B performed quickly and accurately. The updated model, Ternary Bonsai 2 27B PTQ1_0, needs a different version of the Ollama server, so it needs custom compilation and build procedures. The same PTQ1_0 packing is why the 4B version needs the fork's llama-server instead of the stock one — the prebuilt binary and the exact flags are in [the low-RAM page](/notes/local-llm-hermes-low-ram/). With 8 GB of VRAM the context window is limited to 32k tokens, which makes the model well suited to short tasks. For larger projects I use Qwen3.5-9B, which supports a 100k token context window.
+The laptop has an AMD Ryzen AI 7 450 processor, 32 GB of RAM, a 1 TB SSD and an NVIDIA GeForce RTX 5060 GPU. Ternary-Bonsai-2-27B performed quickly and accurately. The updated model, Ternary Bonsai 2 27B PTQ1_0, needs a different version of the [Ollama](https://ollama.com/) server, so it needs custom compilation and build procedures. The same PTQ1_0 packing is why the 4B version needs the fork's llama-server instead of the stock one — the prebuilt binary and the exact flags are in [the low-RAM page](/notes/local-llm-hermes-low-ram/). With 8 GB of VRAM the context window is limited to 32k tokens, which makes the model well suited to short tasks. For larger projects I use Qwen3.5-9B, which supports a 100k token context window.
 
 ### HP ZBook Ultra G1a — Ryzen AI Max+ Pro 395, 128 GB unified memory
 
@@ -105,9 +105,9 @@ The tasks that expert developers will increasingly have to handle in the AI era:
 
 These responsibilities move the specialist from pure code production towards oversight, architecture, quality control and strategic guidance.
 
-## Scheduling a job on Windows
+## Scheduling a job on [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows)
 
-Windows Task Scheduler is close to cron jobs on Linux and macOS.
+[Windows](https://www.microsoft.com/windows/) Task Scheduler is close to cron jobs on Linux and macOS.
 
 1. Press the Windows key and S, then search for "Task Scheduler".
 2. Or run `taskschd.msc` in the Run dialog (Win + R).

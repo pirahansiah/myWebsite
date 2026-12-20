@@ -6,15 +6,15 @@ description: "One write-up distilled from a local-model increment: why the KV ca
 tags: [local-llm, quantization, llamacpp, hermes, ai-agents]
 hashtags: "#localllm #quantization #llamacpp #aiagents #edgeai"
 ---
-# Small weights, big context: running a 2-bit model on an 8 GB laptop GPU
+# Small weights, big context: running a 2-bit model on an 8 GB laptop [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit)
 
 This page condenses one working session's artifacts: getting an aggressively quantized model served locally at a long context, and making it selectable inside the agent — 16 files of plans, specs, task lists, handoffs, a video transcript and a slide deck, all from two increments in September 2026. The numbers below are copied from those files; where a number is arithmetic rather than a measurement, it says so.
 
-The sibling case on the same class of hardware is Ternary-Bonsai-2-27B at 32k context (see [Tips and tricks to run a local model for Hermes Agent on your laptop](/farshid/content/localAI.md)), and the same model family on a 16 GB Apple Silicon machine — full-precision BF16, Metal build — is written up in [Running K2-Horizon Locally on Apple Silicon](/farshid/content/k2-horizon-local.md). This page is the 8 GB discrete-GPU version: the capacity math, the Windows landmine, the wiring into the agent, and the harness question that decides whether a small local model is actually useful.
+The sibling case on the same class of hardware is Ternary-Bonsai-2-27B at 32k context (see [Tips and tricks to run a local model for Hermes Agent on your laptop](/farshid/content/localAI.md)), and the same model family on a 16 GB Apple Silicon machine — full-precision BF16, Metal build — is written up in [Running K2-Horizon Locally on Apple Silicon](/farshid/content/k2-horizon-local.md). This page is the 8 GB discrete-[GPU](https://www.nvidia.com/) version: the capacity math, the [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows) landmine, the wiring into the agent, and the harness question that decides whether a small local model is actually useful.
 
 ## The KV cache decides the budget, not the weights
 
-A 3.7B model at 2 bits is tiny — 1,596 MiB. It still does not automatically fit, because the context is charged separately. Geometry parsed from the real GGUF header (not guessed): 36 blocks, 8 KV heads, head_dim 128, 32 Q heads (GQA 4:1), 2560 embedding, 524,288 native context.
+A 3.7B model at 2 bits is tiny — 1,596 MiB. It still does not automatically fit, because the context is charged separately. Geometry parsed from the real [GGUF](https://github.com/ggml-org/ggml) header (not guessed): 36 blocks, 8 KV heads, head_dim 128, 32 Q heads (GQA 4:1), 2560 embedding, 524,288 native context.
 
 KV cache per token = 2 (K, V) x 36 layers x 8 KV heads x 128 dim x bytes per element. At 64K context:
 
@@ -68,13 +68,13 @@ Two of the four "done" items, and the honest status matters more than the plan d
 | Serve at 64K and measure VRAM | not done — the 5,843 MiB figure is still arithmetic |
 | Select it inside the agent end to end | not done |
 
-The download task ran 582 seconds and passed all six acceptance checks, including "nothing written to the C: HuggingFace cache" and "the three pre-existing Ollama models still list". The one behaviour worth copying: the implementing bot noticed that the hash it recorded happened to resemble hash material quoted elsewhere in the spec, and asked for independent confirmation instead of declaring success. The confirming check (HuggingFace's `lfs.sha256`) went to the reviewer, not to the bot that wanted to believe itself.
+The download task ran 582 seconds and passed all six acceptance checks, including "nothing written to the C: HuggingFace cache" and "the three pre-existing [Ollama](https://en.wikipedia.org/wiki/Ollama) models still list". The one behaviour worth copying: the implementing bot noticed that the hash it recorded happened to resemble hash material quoted elsewhere in the spec, and asked for independent confirmation instead of declaring success. The confirming check (HuggingFace's `lfs.sha256`) went to the reviewer, not to the bot that wanted to believe itself.
 
-Ollama is not that runtime: its bundled llama.cpp ships a 147-entry architecture registry with zero `k2`, `k2_horizon` or `horizon` entries, the byte count for `k2_horizon` in its four native libraries is 0,0,0,0, and the upstream pull request to llama.cpp is still open. No prebuilt Windows binary exists (0 releases), so a source build was the only route.
+[Ollama](https://ollama.com/) is not that runtime: its bundled [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp) ships a 147-entry architecture registry with zero `k2`, `k2_horizon` or `horizon` entries, the byte count for `k2_horizon` in its four native libraries is 0,0,0,0, and the upstream pull request to [llama.cpp](https://github.com/ggml-org/llama.cpp) is still open. No prebuilt [Windows](https://www.microsoft.com/windows/) binary exists (0 releases), so a source build was the only route.
 
 ## The Windows landmine
 
-K2-Horizon's BPE pre-tokenizer uses `\u200C` and `\u200D` in a regex. MSVC's regex rejects those escapes at load time:
+K2-Horizon's BPE pre-tokenizer uses `\u200C` and `\u200D` in a [regex](https://en.wikipedia.org/wiki/Regular_expression). MSVC's regex rejects those escapes at load time:
 
 ```
 Regex error: regex_error(error_escape)

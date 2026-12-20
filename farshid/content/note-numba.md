@@ -5,9 +5,9 @@ permalink: /notes/docs/numba/
 description: "Tutorial on using Numba's @jit decorator to compile Python functions into optimized machine code for faster numerical computing."
 ---
 
-Tutorial on using Numba's @jit decorator to compile Python functions into optimized machine code for faster numerical computing.
+Tutorial on using [Numba](https://en.wikipedia.org/wiki/Numba)'s @jit decorator to compile [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) functions into optimized machine code for faster numerical computing.
 
-Accelerate Python with Numba’s `@jit(nopython=True)` 
+Accelerate [Python](https://www.python.org/) with [Numba](https://numba.pydata.org/)’s `@jit(nopython=True)` 
 
 <img src="/farshid/content/numba-jit.png" alt="Accelerate Python with Numba’s `@jit(nopython=True)` " style="max-width: 100%; height: auto;">
 
@@ -98,7 +98,7 @@ Time taken (with Numba): Y.YYYY seconds
 
 ## 🧑‍🏫 Why Is Numba So Fast?
 
-- **Machine Code Execution**: Numba converts Python code into **machine instructions**, which run **directly on the CPU**.
+- **Machine Code Execution**: Numba converts Python code into **machine instructions**, which run **directly on the [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) ([official](https://www.intel.com/))**.
 - **Optimized Loops**: Python’s for-loops are notoriously slow. Numba transforms these into fast, compiled loops.
 - **No Python Overhead**: By skipping the Python interpreter, Numba eliminates overhead from Python's dynamic type system.
 

@@ -5,8 +5,8 @@ permalink: /metamask/
 description: "Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page."
 ---
 
-> **MetaMask Connect** — Connect your wallet, receive, or send crypto automatically. — https://pirahansiah.com/metamask/
-Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page.
+> **[MetaMask](https://en.wikipedia.org/wiki/MetaMask) Connect** — Connect your wallet, receive, or send crypto automatically. — https://pirahansiah.com/metamask/
+Connect [MetaMask](https://metamask.io/) to auto-fill your [EVM](https://en.wikipedia.org/wiki/Ethereum_Virtual_Machine) address, send crypto, or reveal a receive address. Private test page.
 
 *Last updated: 2026-08-16.*  <!--ENHANCED-->
 
@@ -150,7 +150,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
   <div class="warn-box caution">
     <span class="warn-icon">&#9888;&#65039;</span>
     <div><b>Caution — send on the correct network</b>
-    Ethereum, Base and BNB Smart Chain share the same address (<code>0xFcE7&hellip;53B0C</code>). Sending on the wrong network — for example Base instead of Ethereum — can permanently lose your funds. The page auto-switches to the right network before sending.</div>
+    <a href="https://en.wikipedia.org/wiki/Ethereum">Ethereum</a>, Base and <a href="https://www.bnbchain.org/">BNB Smart Chain</a> share the same address (<code>0xFcE7&hellip;53B0C</code>). Sending on the wrong network — for example Base instead of <a href="https://ethereum.org/">Ethereum</a> — can permanently lose your funds. The page auto-switches to the right network before sending.</div>
   </div>
   <div class="warn-box note">
     <span class="warn-icon">&#8505;&#65039;</span>
@@ -160,7 +160,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
   <div class="warn-box when">
     <span class="warn-icon">&#128161;</span>
     <div><b>When to use it</b>
-    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, contact me on LinkedIn: <code>https://www.linkedin.com/in/pirahansiah/</code> instead.</div>
+    Use crypto to support the work anonymously or internationally with low fees. For contracts, invoices, consulting, or anything that needs a receipt, contact me on <a href="https://en.wikipedia.org/wiki/LinkedIn">LinkedIn</a>: <code>https://www.linkedin.com/in/pirahansiah/</code> instead.</div>
   </div>
 </div>
 
@@ -177,7 +177,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
     <span class="ticker" id="sel-ticker">&#9874; ETH</span>
     <span class="chain" id="sel-chain">Ethereum</span>
   </div>
-  <div class="panel-network" id="sel-network">Ethereum mainnet &middot; native ETH &amp; ERC-20 tokens</div>
+  <div class="panel-network" id="sel-network">Ethereum mainnet &middot; native ETH &amp; <a href="https://en.wikipedia.org/wiki/ERC-20">ERC-20</a> tokens</div>
   <div class="panel-live" id="sel-live">&#10003; Live from your connected MetaMask wallet</div>
   <div class="qr">
     <img id="sel-qr-img" src="/farshid/content/eth.svg" alt="Ethereum QR code">
@@ -185,7 +185,7 @@ Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive
   </div>
   <div class="addr" id="sel-addr">0xFcE78486AE65e006Dc0d235FDD5d1E9169D53B0C</div>
   <button class="copy-btn" id="sel-copy" type="button">Copy address</button>
-  <div class="panel-warn" id="sel-warn">Send only on the Ethereum network (ERC-20).</div>
+  <div class="panel-warn" id="sel-warn">Send only on the Ethereum network (<a href="https://ethereum.org/en/developers/docs/standards/tokens/erc-20/">ERC-20</a>).</div>
 </div>
 
 <div class="send-panel">

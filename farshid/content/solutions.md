@@ -26,7 +26,7 @@ markmap: |
   - Book Summaries
 ---
 
-> **Solutions — AI Courses & Workshops** — AI 2026 courses, workshops, and business solutions for production-ready products. — https://www.pirahansiah.com/notes/docs/solutions/
+> **Solutions — [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) [Courses](https://en.wikipedia.org/wiki/Course_(education)) & [Workshops](https://en.wikipedia.org/wiki/Workshop)** — [AI](https://www.aaai.org/) 2026 [courses](https://www.coursera.org/), workshops, and business solutions for production-ready products. — https://www.pirahansiah.com/notes/docs/solutions/
 AI 2026 courses, workshops, and business solutions for production-ready products.
 
 *Last updated: 2026-08-16.*  <!--ENHANCED-->

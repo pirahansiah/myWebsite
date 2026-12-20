@@ -7,9 +7,9 @@ tags: [local-llm, hermes, quantization, llamacpp, low-ram, edgeai]
 hashtags: "#localllm #hermes #quantization #llamacpp #edgeai"
 ---
 
-# A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU
+# A local LLM for [Hermes Agent](https://hermes-agent.nousresearch.com/docs) on an old machine: under 8 GB RAM, no [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit)
 
-I run a fully local model inside Hermes Agent with no cloud key and no GPU. The trick is not a smaller model, it is an aggressively quantized one: a 4B model whose weights are ternary, stored at ~1.75 bits per weight, 949 MB on disk. Runtime RAM is weights plus KV cache plus small buffers, so the whole thing lives in about 2 GB — an old machine with under 8 GB is enough. The only real cost of dropping the GPU is time, and most of that time is paid once per session, not once per message.
+I run a fully local model inside Hermes Agent with no cloud key and no [GPU](https://www.nvidia.com/). The trick is not a smaller model, it is an aggressively quantized one: a 4B model whose weights are ternary, stored at ~1.75 bits per weight, 949 MB on disk. Runtime RAM is weights plus KV cache plus small buffers, so the whole thing lives in about 2 GB — an old machine with under 8 GB is enough. The only real cost of dropping the GPU is time, and most of that time is paid once per session, not once per message.
 
 Everything below is the setup I published, with the numbers measured on the machine in the last table. Where a number is arithmetic instead of a measurement, the text says so.
 
@@ -23,7 +23,7 @@ Everything below is the setup I published, with the numbers measured on the mach
 ## What you need: three downloads, no build
 
 1. **The model** — [prism-ml/Ternary-Bonsai-2-4B-gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf), file `Ternary-Bonsai-2-4B-PTQ1_0.gguf` (949 MB). `PTQ1_0` is the smallest packing of the three that hold the same ternary weights: 0.95 GB against 1.15 GB for `PQ2_0` and 1.21 GB for `Q2_0`. Lowest RAM wins for this use case.
-2. **The runtime** — the [PrismML fork of llama.cpp](https://github.com/PrismML-Eng/llama.cpp) (branch `prism`), prebuilt binary `llama-prism-<tag>-bin-macos-arm64.tar.gz`, about 12 MB, with linux, windows and android builds in the same release. **Normal llama.cpp cannot load this file**, Homebrew's included: it fails with `gguf_init_from_reader: failed to read tensor info` because the packings use private tensor types (`PQ2_0` = 142, `PTQ1_0` = 143). That error is the runtime, not a broken download — check the sha256 against the repo's `SHA256SUMS` file before you re-download anything.
+2. **The runtime** — the [PrismML fork of llama.cpp](https://github.com/PrismML-Eng/llama.cpp) (branch `prism`), prebuilt binary `llama-prism-<tag>-bin-macos-arm64.tar.gz`, about 12 MB, with [linux](https://en.wikipedia.org/wiki/Linux), windows and android builds in the same release. **Normal [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp) cannot load this file**, Homebrew's included: it fails with `gguf_init_from_reader: failed to read tensor info` because the packings use private tensor types (`PQ2_0` = 142, `PTQ1_0` = 143). That error is the runtime, not a broken download — check the sha256 against the repo's `SHA256SUMS` file before you re-download anything.
 3. **Hermes Agent**, already installed.
 
 ## Serve it
@@ -47,9 +47,9 @@ curl http://127.0.0.1:8002/v1/models  # "n_ctx": 65536
 | flag | why it is there |
 | :--- | :--- |
 | `--ctx-size 65536` | Hermes' minimum is 64,000 tokens; below that it rejects the model outright. |
-| `--cache-type-k q4_0 --cache-type-v q4_0` | The KV cache is the second RAM eater. `q4_0` is the lowest type llama.cpp has — there is no 2-bit KV (allowed: `f32, f16, bf16, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1`). |
+| `--cache-type-k q4_0 --cache-type-v q4_0` | The KV cache is the second RAM eater. `q4_0` is the lowest type [llama.cpp](https://github.com/ggml-org/llama.cpp) has — there is no 2-bit KV (allowed: `f32, f16, bf16, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1`). |
 | `--flash-attn on` | Smaller compute buffers. |
-| `--n-gpu-layers 0` | No GPU: everything on CPU. Use `99` when you do have a GPU. |
+| `--n-gpu-layers 0` | No GPU: everything on [CPU](https://en.wikipedia.org/wiki/Central_processing_unit). Use `99` when you do have a GPU. |
 | `--jinja` | Uses the model's own chat template, which is what makes tool calling work. |
 | `--chat-template-kwargs '{"enable_thinking":false}'` | Turns the model's thinking mode off for every client at once (see gotcha 1). |
 | `--no-warmup` | Skips the warmup pass, so the server is ready sooner. |
@@ -83,8 +83,8 @@ hermes -m bonsai -z "Reply with exactly: hello"
 
 The alias does not start the server, it only points at it. Without persistence the local model is gone at the next restart.
 
-- **macOS**: a launchd user agent with `RunAtLoad` and `KeepAlive`, then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/<name>.plist`.
-- **Linux**: a systemd user unit with `Restart=always`.
+- **[macOS](https://en.wikipedia.org/wiki/MacOS)**: a launchd user agent with `RunAtLoad` and `KeepAlive`, then `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/<name>.plist`.
+- **[Linux](https://www.linuxfoundation.org/)**: a systemd user unit with `Restart=always`.
 - **Windows**: a scheduled task that runs at logon.
 
 ## The measured numbers
@@ -111,7 +111,7 @@ Machine used for the test: Apple M3, 16 GB RAM, macOS. Model: 949 MB, 4.21B para
 | cold start to healthy | 1.24 s |
 | the same prompt asked again | 0.23 s (prefix cache reused 18,018 of 18,022 tokens) |
 
-**Speed without a GPU (CPU only, `--n-gpu-layers 0`, 4 threads)**
+**Speed without a GPU ([CPU](https://www.intel.com/) only, `--n-gpu-layers 0`, 4 threads)**
 
 | measurement | value |
 | :--- | ---: |

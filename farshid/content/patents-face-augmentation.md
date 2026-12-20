@@ -7,7 +7,7 @@ description: "GAN-based method for augmenting face images from surveillance with
 
 # Face Image Augmentation WO2021060971A1
 
-GAN-based method for augmenting face images from surveillance with fuzzy logic quality filtering.
+[GAN](https://en.wikipedia.org/wiki/Generative_adversarial_network)-based method for augmenting face images from surveillance with [fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) quality filtering.
 
 [spotify](https://spotifyanchor-web.app.link/e/XZpmcmHCFNb)
 
@@ -22,9 +22,9 @@ GAN-based method for augmenting face images from surveillance with fuzzy logic q
 
   <img src="/farshid/content/face-image-augmentation.png" alt="A METHOD FOR AUGMENTING A PLURALITY OF FACE IMAGES WO2021060971A1" style="max-width: 100%; height: auto;">
 
-The patent WO2021060971A1 describes a method for augmenting face images, particularly for use in video surveillance systems. The invention addresses the limitations of traditional surveillance, where cameras capture face images from limited angles, leading to incomplete or substandard images. The method involves acquiring face images from both cameras and the internet, applying data augmentation techniques to increase the number of images, and using a Generative Adversarial Network (GAN) to create additional face images. This process helps generate better-quality face images that can improve facial recognition systems.
+The [patent](https://patents.google.com/) WO2021060971A1 describes a method for augmenting face images, particularly for use in video surveillance systems. The invention addresses the limitations of traditional surveillance, where [cameras](https://en.wikipedia.org/wiki/Camera) capture face images from limited angles, leading to incomplete or substandard images. The method involves acquiring face images from both cameras and the internet, applying [data augmentation](https://en.wikipedia.org/wiki/Data_augmentation) techniques to increase the number of images, and using a [Generative Adversarial Network](https://pytorch.org/) (GAN) to create additional face images. This process helps generate better-quality face images that can improve facial recognition systems.
 
-The system includes several components, such as an image acquisition module connected to a camera, data input and augmentation modules, and a GAN module. The data augmentation modules apply transformations like rotations and flips to increase the variety of face images, while the GAN module generates new images based on trained models. A fuzzy logic module is also employed to evaluate the quality of the generated images, ensuring that only the best images are selected and stored for training a deep learning module. This deep learning module further refines the facial recognition process by extracting higher-level features from the images.
+The system includes several components, such as an image acquisition module connected to a camera, data input and augmentation modules, and a GAN module. The [data augmentation](https://keras.io/api/layers/preprocessing_layers/) modules apply transformations like rotations and flips to increase the variety of face images, while the GAN module generates new images based on trained models. A fuzzy logic module is also employed to evaluate the quality of the generated images, ensuring that only the best images are selected and stored for training a [deep learning](https://en.wikipedia.org/wiki/Deep_learning) module. This [deep learning](https://www.deeplearning.ai/) module further refines the facial recognition process by extracting higher-level features from the images.
 
 The method also emphasizes the importance of image quality in improving recognition accuracy. By using a combination of data augmentation and GAN-generated images, the system can produce a diverse set of high-quality face images, which are essential for training deep learning models in surveillance and security applications. The invention claims a more effective way to enhance face images from different viewpoints and conditions, ultimately aiding in better identification and recognition in security systems.
 

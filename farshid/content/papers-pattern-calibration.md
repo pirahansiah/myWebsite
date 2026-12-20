@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/pattern-calibration/
 description: "Analysis of how pattern image design impacts camera calibration accuracy and reliability."
 ---
 
-Analysis of how pattern image design impacts camera calibration accuracy and reliability.
+Analysis of how pattern image design impacts [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning) [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) and reliability.
 
 Pattern_Image_Significance_for_Camera_Calibration
 
@@ -19,13 +19,13 @@ https://www.pirahansiah.com/notes/pubs/papers/Pattern_Image_Significance_for_Cam
 
   <img src="/farshid/content/pattern-image-calibration.png" alt="My Conference Paper: Pattern Image Significance for Camera Calibration "  style="max-width: 100%; height: auto;">
 
-# Pattern Image Significance for Camera Calibration
+# Pattern Image Significance for [Camera Calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)
 
 ## 1. Introduction
    - **Objective**: Discuss the significance of pattern images in camera calibration.
    - **Camera Calibration**:
-     - A method to estimate the parameters of a pinhole camera model.
-     - Used to correct lens distortion and for 3D reconstruction in applications like machine vision, robotics, and navigation systems.
+     - A method to estimate the parameters of a pinhole [camera](https://en.wikipedia.org/wiki/Camera) model.
+     - Used to correct lens distortion and for 3D reconstruction in applications like machine vision, [robotics](https://www.ieee-ras.org/), and [navigation](https://en.wikipedia.org/wiki/Navigation) systems.
 
 ## 2. Categories of Camera Calibration Methods
    - **Self-Calibration**:
@@ -56,4 +56,4 @@ https://www.pirahansiah.com/notes/pubs/papers/Pattern_Image_Significance_for_Cam
      - The number of calibration images and slope variation play a crucial role in calibration accuracy.
      - High-quality calibration patterns and field of view improve calibration results.
    - **Future Work**:
-     - Plans to integrate deep learning algorithms to optimize camera calibration.
+     - Plans to integrate [deep learning](https://en.wikipedia.org/wiki/Deep_learning) ([official](https://www.deeplearning.ai/)) algorithms to optimize camera calibration.

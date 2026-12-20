@@ -322,10 +322,10 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-11-28.</p>
-<h1 id="risc-v-for-ai">RISC-V for AI</h1>
-<p>RISC-V is an open instruction-set architecture: anyone can implement it without a licence
+<h1 id="risc-v-for-ai"><a href="https://en.wikipedia.org/wiki/RISC-V">RISC-V</a> for AI</h1>
+<p><a href="https://riscv.org/">RISC-V</a> is an open instruction-set architecture: anyone can implement it without a licence
 from ARM or Intel, which is exactly why it has become the default choice for cheap
-microcontrollers and for the new wave of small AI accelerators. For edge AI the practical
+<a href="https://en.wikipedia.org/wiki/Microcontroller">microcontrollers</a> and for the new wave of small AI accelerators. For edge AI the practical
 question is not "is RISC-V better than ARM" — it is <em>which</em> RISC-V core is on the board in
 front of you, what it can do at inference time, and which toolchain will actually flash it.</p>
 <p><strong>10+ years</strong> of embedded computer vision work, and the smallest end of that work is where
@@ -337,9 +337,9 @@ single-core RISC-V SoC.</p>
   unit, a DSP, an NPU) without a per-unit fee, which is how €3 boards with usable AI
   throughput exist at all.</li>
 <li><strong>Open toolchains</strong> — <code>riscv64-unknown-elf-gcc</code>, or Clang with a RISC-V target; ESP-IDF,
-  Zephyr and Linux all ship RISC-V support. No vendor IDE is required to build firmware.</li>
-<li><strong>From a microcontroller to Linux on one ISA</strong> — RV32 microcontrollers with a few hundred
-  kB of RAM up to RV64 application cores that run Linux and real OpenCV, so a pipeline can
+  Zephyr and <a href="https://en.wikipedia.org/wiki/Linux">Linux</a> all ship RISC-V support. No vendor IDE is required to build firmware.</li>
+<li><strong>From a microcontroller to <a href="https://www.linuxfoundation.org/">Linux</a> on one ISA</strong> — RV32 microcontrollers with a few hundred
+  kB of RAM up to RV64 application cores that run Linux and real <a href="https://en.wikipedia.org/wiki/OpenCV">OpenCV</a>, so a pipeline can
   move down or up the range without changing architecture family.</li>
 <li><strong>Vector extension (RVV 1.0, ratified 2021)</strong> — the piece that matters for computer
   vision: real SIMD for convolution, filtering and colour conversion on the CPU, and the
@@ -356,7 +356,7 @@ single-core RISC-V SoC.</p>
 </thead>
 <tbody>
 <tr>
-<td>ESP32-C3 / ESP32-C6</td>
+<td><a href="https://en.wikipedia.org/wiki/ESP32">ESP32-C3</a> / <a href="https://www.espressif.com/en/products/socs/esp32">ESP32-C6</a></td>
 <td>single-core RV32IMC @160 MHz (C6 adds Wi-Fi 6)</td>
 <td>sensor nodes, BLE HID, small displays, TinyML — <a href="https://pirahansiah.com/farshid/content/esp32-c3-oled/">four firmwares on a €3 board</a></td>
 </tr>
@@ -367,13 +367,13 @@ single-core RISC-V SoC.</p>
 </tr>
 <tr>
 <td>Kendryte K210 / K230</td>
-<td>RV64GC + KPU accelerator</td>
+<td>RV64GC + KPU <a href="https://www.nvidia.com/en-us/data-center/gpu-accelerated-applications/">accelerator</a></td>
 <td>camera inference at a few watts (face, keyword, objects)</td>
 </tr>
 <tr>
 <td>StarFive JH7110 (VisionFive 2) / Milk-V boards</td>
 <td>quad RV64GC</td>
-<td>Linux, OpenCV and a real vision pipeline on-device</td>
+<td>Linux, <a href="https://opencv.org/">OpenCV</a> and a real vision pipeline on-device</td>
 </tr>
 <tr>
 <td>Application-class RVA23 parts</td>

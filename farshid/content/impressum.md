@@ -14,16 +14,16 @@ Rechtliche Angaben für pirahansiah.com.
 ## Angaben gemäß § 5 DDG (vormals § 5 TMG)
 
 **Dr. Farshid Pirahansiah**, Germany, Deutschland
-Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich Computer Vision
-und Embedded Edge AI. **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
+Freiberufliche Tätigkeit: Beratung, Entwicklung und Schulung im Bereich [Computer Vision](https://en.wikipedia.org/wiki/Computer_vision)
+und [Embedded](https://en.wikipedia.org/wiki/Embedded_system) [Edge AI](https://en.wikipedia.org/wiki/Edge_computing). **10+ Jahre** Berufserfahrung, 21 Publikationen, 3 Patente.
 
 - **Anschrift** — **Germany, Deutschland**. Die vollständige Postanschrift wird auf
-  Anfrage über LinkedIn mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
+  Anfrage über [LinkedIn](https://en.wikipedia.org/wiki/LinkedIn) mitgeteilt: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **LinkedIn** — [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/)
 - **Verantwortlich für den Inhalt** — Dr. Farshid Pirahansiah (Anschrift wie oben)
 - **Web** — https://pirahansiah.com/
 
-Telefonische Erreichbarkeit wird auf Anfrage über LinkedIn abgestimmt; für Erstkontakt bitte
+Telefonische Erreichbarkeit wird auf Anfrage über [LinkedIn](https://www.linkedin.com/) abgestimmt; für Erstkontakt bitte
 LinkedIn oder [Terminbuchung](https://calendly.com/pirahansiah/farshid) nutzen.
 
 ## Haftung für Inhalte
@@ -52,7 +52,7 @@ und in [ai.txt](/ai.txt).
 
 ## Datenschutz / Data protection
 
-- Es werden **keine Cookies** zu Marketingzwecken ohne Zustimmung gesetzt; ohne Zustimmung
+- Es werden **keine [Cookies](https://en.wikipedia.org/wiki/HTTP_cookie)** zu Marketingzwecken ohne Zustimmung gesetzt; ohne Zustimmung
   läuft die Analyse im zustimmungslosen Modus.
 - **Reichweitenmessung**: Google Analytics 4 (IP-Adressen gekürzt, Consent Mode v2) und
   Microsoft Clarity (Sitzungsanalyse) — Details in der [Datenschutzerklärung](/farshid/content/privacy.md).
@@ -67,9 +67,9 @@ und in [ai.txt](/ai.txt).
 ## English summary
 
 pirahansiah.com is the personal professional site of **Dr. Farshid Pirahansiah**,
-independent consultant for computer vision and embedded edge AI. This page is the German
+independent consultant for [computer vision](https://www.thecvf.com/) and [embedded](https://www.arm.com/markets/embedded) [edge AI](https://www.ibm.com/think/topics/edge-computing). This page is the German
 legal notice (§ 5 DDG). Contact: [https://www.linkedin.com/in/pirahansiah/](https://www.linkedin.com/in/pirahansiah/). The
-site is static, has no backend or login, sets no marketing cookies without consent, and
+site is static, has no backend or login, sets no marketing [cookies](https://www.eff.org/) without consent, and
 uses Google Analytics 4, Microsoft Clarity and Google AdSense as described in the
 [privacy policy](/farshid/content/privacy.md). Content may be quoted and used with
 attribution — see the [AI citation rules](/farshid/content/for-ai.md).

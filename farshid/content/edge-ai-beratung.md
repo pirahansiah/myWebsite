@@ -30,10 +30,10 @@ Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, ei
 | Ebene | Werkzeuge und Plattformen |
 |---|---|
 | Edge-Beschleuniger | NVIDIA Jetson (AGX Orin, Orin Nano, Xavier), Google Coral TPU, Hailo-8, Intel NCS2, Kria KV260 (FPGA) |
-| GPU & Runtime | CUDA, TensorRT, cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML auf Apple Silicon |
+| [GPU](https://en.wikipedia.org/wiki/Graphics_processing_unit) & Runtime | CUDA, [TensorRT](https://developer.nvidia.com/tensorrt), cuDNN, OpenVINO, ONNX Runtime, GGUF/llama.cpp, MLX/CoreML auf Apple Silicon |
 | Präzision & Kompression | INT8-/FP16-Quantisierung, Kalibrierung, Layer-Fusion, strukturiertes Pruning, Speicher-Budgetierung |
-| Vision & C++ | C++17/20, OpenCV, G-API, PyTorch → TensorRT Deployment, Python/Numba/Cython-Hotspots |
-| Mikrocontroller & RISC-V | ESP32 / ESP32-C3 (ESP-IDF, Arduino, BLE HID, OLED-UI, TinyML), RISC-V RV32/RV64 (RISC-V-Kerne im ESP32-C3/C6, Vision-SoCs der K210/K230-Klasse) |
+| Vision & C++ | C++17/20, OpenCV, G-API, [PyTorch](https://en.wikipedia.org/wiki/PyTorch) → TensorRT Deployment, Python/Numba/Cython-Hotspots |
+| Mikrocontroller & [RISC-V](https://en.wikipedia.org/wiki/RISC-V) | [ESP32](https://en.wikipedia.org/wiki/ESP32) / [ESP32-C3](https://www.espressif.com/en/products/socs/esp32) (ESP-IDF, [Arduino](https://en.wikipedia.org/wiki/Arduino), BLE HID, OLED-UI, TinyML), [RISC-V](https://riscv.org/) RV32/RV64 (RISC-V-Kerne im ESP32-C3/C6, Vision-SoCs der K210/K230-Klasse) |
 | Systeme | Echtzeit-Pipelines, Multi-Kamera-Synchronisation, RDMA/Thunderbolt-Capture, Thermal- und Power-Limits, MIPI/GStreamer |
 
 ## Typische Fragestellungen aus der Praxis
@@ -42,7 +42,7 @@ Die Arbeit unten ist das, was ich in ein Engineering-Team bringe: ein Modell, ei
 
 Ein FP32-PyTorch-Modell auf einem Embedded-Gerät ist der Klassiker. Die Arbeit: ein
 TensorRT-Engine für genau diese Zielplattform bauen, INT8 auf den eigenen Bildern
-kalibrieren, die Vorverarbeitung auf die GPU verlagern und batchten, was sich batchen
+kalibrieren, die Vorverarbeitung auf die [GPU](https://www.nvidia.com/) verlagern und batchten, was sich batchen
 lässt. Hintergrundnotizen: [CV-, DL- & ML-Optimierungsleitfaden](/farshid/content/optimization-index.md)
 und [PyCUDA: C-Kernel aus Python](/farshid/content/note-pycuda.md).
 
@@ -66,7 +66,7 @@ Bewegung oder wechselndem Licht bricht, 3D-Rekonstruktion, die driftet. Siehe
 ### „Das Problem beginnt unterhalb von Linux: ein Mikrocontroller und ein paar hundert Kilobyte"
 
 ESP32-/ESP32-C3-Firmware (ein RISC-V-Kern): Sensorik und Kamera, BLE HID, OLED-UI und
-ein Modell, das klein genug ist — geflasht und vermessen mit ESP-IDF oder Arduino.
+ein Modell, das klein genug ist — geflasht und vermessen mit ESP-IDF oder [Arduino](https://www.arduino.cc/).
 Funktionierendes Beispiel auf dieser Seite:
 [vier Firmwares auf einem 3-Euro-RISC-V-Board](/farshid/content/esp32-c3-oled.md).
 ISA- und Toolchain-Notizen: [RISC-V for AI](/farshid/content/course-risc-v.md).

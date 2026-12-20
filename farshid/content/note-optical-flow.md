@@ -5,14 +5,14 @@ permalink: /notes/docs/optical-flow/
 description: "Comprehensive guide to optical flow challenges including illumination changes, occlusions, fast motion, and their solutions."
 ---
 
-# Optical Flow: Challenges and Solutions
+# [Optical Flow](https://en.wikipedia.org/wiki/Optical_flow): Challenges and Solutions
 
-Comprehensive guide to optical flow challenges including illumination changes, occlusions, fast motion, and their solutions.
+Comprehensive guide to [optical flow](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html) challenges including illumination changes, occlusions, fast motion, and their solutions.
 
 1. Illumination Variations
 
 	•	Problem: Changes in lighting conditions can distort motion estimation.
-	•	Solution: Use robust optical flow algorithms like Lucas-Kanade with pyramids or deep learning models trained on diverse lighting conditions.
+	•	Solution: Use robust optical flow algorithms like Lucas-Kanade with pyramids or [deep learning](https://en.wikipedia.org/wiki/Deep_learning) models trained on diverse lighting conditions.
  
 
 	•	Challenge: Changes in lighting distort motion estimation.
@@ -20,15 +20,15 @@ Comprehensive guide to optical flow challenges including illumination changes, o
 	•	Use algorithms robust to illumination changes, such as:
 	•	Horn-Schunck with brightness constancy assumption modifications.
 	•	Advanced methods like FlowNet2 or RAFT trained on diverse lighting conditions.
-	•	Normalize pixel intensities (e.g., histogram equalization) or use illumination-invariant feature descriptors.
+	•	Normalize pixel intensities (e.g., [histogram equalization](https://en.wikipedia.org/wiki/Histogram_equalization)) or use illumination-invariant feature descriptors.
 	•	Function/Algorithm Examples:
 	•	Normalized Cross-Correlation (NCC) for robust feature matching under varying lighting.
 	•	Illumination-Invariant Optical Flow in the Horn-Schunck model (custom implementations exist).
-	•	Deep learning models like RAFT and PWC-Net, trained on diverse lighting.
+	•	[Deep learning](https://www.deeplearning.ai/) models like RAFT and PWC-Net, trained on diverse lighting.
 
-	•	OpenCV functions:
+	•	[OpenCV](https://en.wikipedia.org/wiki/OpenCV) functions:
 	•	cv2.calcOpticalFlowFarneback(): Dense optical flow with Gaussian filtering (robust under moderate illumination changes).
-	•	cv2.createCLAHE(): Apply Contrast Limited Adaptive Histogram Equalization for preprocessing to normalize illumination.
+	•	cv2.createCLAHE(): Apply Contrast Limited Adaptive [Histogram Equalization](https://docs.opencv.org/4.x/d5/daf/tutorial_py_histogram_equalization.html) for preprocessing to normalize illumination.
 	•	cv2.equalizeHist(): Normalize brightness and contrast in grayscale images.
 
     Illumination Variations in Motion Estimation
@@ -156,7 +156,7 @@ Variable performance in extreme conditions
 	•	Backward-Forward Flow Consistency Check to detect occlusions (e.g., in PWC-Net).
 	•	Occlusion-aware models such as MaskFlowNet or FlowNet2-CSS.
 
-	•	OpenCV functions:
+	•	[OpenCV](https://opencv.org/) functions:
 	•	cv2.calcOpticalFlowPyrLK(): Tracks sparse feature points and can handle occlusion by limiting tracking failures.
 	•	cv2.findContours(): Detect occluded regions or irregularities to filter them out during processing.
 	•	cv2.remap(): Can warp images with flow fields for backward-forward consistency checks.
@@ -178,7 +178,7 @@ Variable performance in extreme conditions
 	•	OpenCV functions:
 	•	cv2.calcOpticalFlowPyrLK(): Pyramidal Lucas-Kanade for sparse optical flow with coarse-to-fine estimation.
 	•	cv2.calcOpticalFlowFarneback(): Dense optical flow with multi-resolution support for handling larger displacements.
-	•	CUDA module: cv2.cuda::calcOpticalFlowPyrLK() for GPU-accelerated motion estimation.
+	•	[CUDA](https://en.wikipedia.org/wiki/CUDA) module: cv2.cuda::calcOpticalFlowPyrLK() for GPU-accelerated motion estimation.
 
 4. Textureless Regions
 
@@ -228,7 +228,7 @@ Variable performance in extreme conditions
 	•	Solution: Opt for GPU-accelerated algorithms or lightweight deep learning models like RAFT.
 	•	Challenge: Real-time applications require high speed.
 	•	Solution:
-	•	Use GPU-accelerated libraries like CUDA-optimized OpenCV or TensorFlow/PyTorch.
+	•	Use GPU-accelerated libraries like [CUDA](https://developer.nvidia.com/cuda-zone)-optimized OpenCV or TensorFlow/PyTorch.
 	•	Opt for lightweight models like LiteFlowNet or pruned versions of RAFT.
 	•	Implement coarse-to-fine approaches to focus computational power on critical areas.
 

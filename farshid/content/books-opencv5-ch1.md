@@ -5,14 +5,14 @@ permalink: /notes/pubs/books/opencv5-ch1/
 description: "Glossary of AI/ML terms, references, and resources for computer vision practitioners."
 ---
 
-Glossary of AI/ML terms, references, and resources for computer vision practitioners.
+Glossary of [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)/ML terms, references, and resources for computer vision practitioners.
 
 tags: [opencv, image-processing, computer-vision, python]
 hashtags: "#opencv #imageprocessing #cv #python"
 
-# **Mastering AI and Machine Learning: Essential Glossary, Resources, and References**
+# **Mastering [AI](https://www.aaai.org/) and [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning): Essential Glossary, Resources, and References**
 
-In the rapidly evolving fields of Artificial Intelligence (AI) and Machine Learning (ML), staying updated with key terms, resources, and the latest research is crucial for both novices and seasoned professionals. To support your journey, I’ve compiled a comprehensive guide encompassing a **Glossary of Key Terms**, **References and Further Reading**, and an **Index** of essential concepts and tools. Whether you're looking to deepen your understanding or seeking valuable resources to enhance your projects, this guide serves as a valuable roadmap.
+In the rapidly evolving fields of Artificial Intelligence (AI) and [Machine Learning](https://scikit-learn.org/) (ML), staying updated with key terms, resources, and the latest research is crucial for both novices and seasoned professionals. To support your journey, I’ve compiled a comprehensive guide encompassing a **Glossary of Key Terms**, **References and Further Reading**, and an **Index** of essential concepts and tools. Whether you're looking to deepen your understanding or seeking valuable resources to enhance your projects, this guide serves as a valuable roadmap.
 
 ---
 
@@ -33,14 +33,14 @@ Understanding the foundational terminology is essential for navigating the compl
 
 ### **C**
 
-- **CNN (Convolutional Neural Network)**: A deep learning neural network primarily used for analyzing visual imagery.
+- **CNN (Convolutional Neural Network)**: A [deep learning](https://en.wikipedia.org/wiki/Deep_learning) [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) primarily used for analyzing visual imagery.
 - **CI/CD (Continuous Integration/Continuous Deployment)**: Software development practices that automate testing and deployment, enhancing efficiency and reducing errors.
 - **Cross-Validation**: A statistical method to estimate the skill of machine learning models by partitioning data into subsets for training and testing.
 
 ### **D**
 
 - **Data Augmentation**: Techniques to increase data diversity for training models without collecting new data.
-- **Deep Learning**: A subset of ML involving neural networks with many layers to learn representations from data.
+- **[Deep Learning](https://www.deeplearning.ai/)**: A subset of ML involving [neural networks](https://pytorch.org/) with many layers to learn representations from data.
 - **DevOps**: Practices combining software development and IT operations for continuous delivery and high software quality.
 
 *... [Include additional key terms as needed] ...*
@@ -51,7 +51,7 @@ For a complete glossary, refer to **Appendix B**.
 
 ## **References and Further Reading**
 
-Enhance your knowledge with these curated academic papers, books, online courses, and more:
+Enhance your knowledge with these curated academic papers, books, online [courses](https://www.coursera.org/), and more:
 
 ### **Academic Papers and Journals**
 
@@ -93,7 +93,7 @@ Enhance your knowledge with these curated academic papers, books, online courses
   - Insights and updates from OpenAI on their research and developments in AI.
   - [Visit OpenAI Blog](https://openai.com/blog/)
 
-### **Conferences and Events**
+### **[Conferences](https://en.wikipedia.org/wiki/Conference) and Events**
 
 - **NeurIPS (Conference on Neural Information Processing Systems)**
   - One of the most prestigious conferences in machine learning and computational neuroscience.

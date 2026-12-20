@@ -5,11 +5,11 @@ permalink: /notes/courses/full-stack-dl-2022/
 description: "Notes from Full Stack Deep Learning 2022 covering ML lifecycle, data management, and continual learning."
 ---
 
-Notes from Full Stack Deep Learning 2022 covering ML lifecycle, data management, and continual learning.
+Notes from [Full Stack Deep Learning](https://fullstackdeeplearning.com/) 2022 covering ML lifecycle, data management, and continual learning.
 
 # Full Stack Deep Learning 2022
 
-## Lecture 01: When to Use ML and Course Vision
+## Lecture 01: When to Use ML and [Course](https://en.wikipedia.org/wiki/Course_(education)) Vision
 - Formulating problems and estimating project cost
 - Sourcing, cleaning, processing, labeling data
 - Picking the right framework and compute
@@ -22,11 +22,11 @@ Notes from Full Stack Deep Learning 2022 covering ML lifecycle, data management,
 ## Lecture 03: Testing
 
 ## Lecture 04: Data Management
-- Data sources: filesystem, object storage, database, data warehouse, data lake
-- SQL and DataFrames (DASK, RAPIDS)
-- Airflow, Prefect, Dagster
-- Feature stores: Tecton, Feast, Featureform
-- Labeling: Label Studio, Diffgram, Snorkel.ai
+- Data sources: filesystem, object storage, database, [data warehouse](https://en.wikipedia.org/wiki/Data_lake), data lake
+- SQL and DataFrames ([DASK](https://en.wikipedia.org/wiki/Dask_(software)), RAPIDS)
+- [Airflow](https://en.wikipedia.org/wiki/Apache_Airflow) ([official](https://airflow.apache.org/)), [Prefect](https://www.prefect.io/), [Dagster](https://dagster.io/)
+- [Feature stores](https://en.wikipedia.org/wiki/Feature_store): Tecton, Feast, Featureform
+- Labeling: [Label Studio](https://labelstud.io/), Diffgram, Snorkel.ai
 - Data versioning: DVC
 
 ## Lecture 06: Continual Learning

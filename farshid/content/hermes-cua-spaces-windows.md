@@ -7,9 +7,9 @@ tags: "hermes, cua, windows, qemu, virtualization, wsl, ai agents"
 hashtags: "#hermes #cua #windows #qemu #virtualization"
 ---
 
-# Hermes + Cua Spaces on Windows: the complete guide
+# Hermes + Cua Spaces on [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows): the complete guide
 
-**What this is:** run Hermes's terminal, file and code tools inside an isolated Linux VM (a Cua Space) instead of on your Windows host.
+**What this is:** run Hermes's terminal, file and code tools inside an isolated Linux VM (a Cua Space) instead of on your [Windows](https://www.microsoft.com/windows/) host.
 
 **Tested on:** Windows 11, Intel Core Ultra 7 155H, 32 GB RAM. All files on `M:\_farshid\WSL`. Drive `D:` was never used.
 
@@ -43,7 +43,7 @@ From the catalog (id `cua-spaces`) or from source:
 hermes plugins install https://github.com/trycua/hermes-cua-spaces
 ```
 
-Say **yes** to the Python dependency prompt and **yes** to enabling the plugin.
+Say **yes** to the [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) dependency prompt and **yes** to enabling the plugin.
 
 ### 1.2 The cua CLI
 
@@ -58,9 +58,9 @@ Result: `M:\_farshid\WSL\cua\bin\cua.exe` (0.7.0 at install time).
 
 `-NoModifyPath` is deliberate — PATH is set once, later, on purpose.
 
-### 1.3 The cua Python package
+### 1.3 The cua [Python](https://www.python.org/) package
 
-The plugin declares `cua>=0.5.0,<0.8` in its `plugin.yaml`. Install it into **Hermes's own venv**.
+The plugin declares `cua>=0.5.0,<0.8` in its `plugin.yaml`. Install it into **Hermes's own [venv](https://en.wikipedia.org/wiki/Virtual_environment)**.
 
 Hermes uses a **uv** virtualenv **with no pip**. `pip install` fails with `No module named pip`. Use uv:
 
@@ -100,7 +100,7 @@ cua spaces ls        # must answer without an auth error
 
 > **Windows VMs on a Windows PC need QEMU, which Cua does not install for you. Install QEMU for Windows from https://qemu.weilnetz.de/ and add it to PATH, or create a Linux Space instead.**
 
-So `runtime setup` is a no-op here. Also: **a WSL distro is not a Cua runtime.** Cua needs QEMU or Docker.
+So `runtime setup` is a no-op here. Also: **a WSL distro is not a Cua runtime.** Cua needs QEMU or [Docker](https://en.wikipedia.org/wiki/Docker_(software)).
 
 ### 2.2 Two ways to get QEMU
 
@@ -187,7 +187,7 @@ cua config set default.kind vm
 cua spaces create linux --on local --runtime qemu --kind vm --name hermes-qemu-test
 ```
 
-`runtime.linux` accepts only `auto|builtin|system` — **not** `qemu`. With no Docker, `default.kind vm` makes `auto` resolve to QEMU. First creation downloads the image; several minutes.
+`runtime.linux` accepts only `auto|builtin|system` — **not** `qemu`. With no [Docker](https://www.docker.com/), `default.kind vm` makes `auto` resolve to QEMU. First creation downloads the image; several minutes.
 
 **Test it here, before touching Hermes.**
 
@@ -265,7 +265,7 @@ Test-Path C:\tmp\proof.txt        # must be False
 | `unable to find CPU model 'host'` | QEMU build lacks `host` | Install standard or portable QEMU (2.3) |
 | `Socket not found: //./pipe/dockerDesktopLinuxEngine` | Space missing; fell back to Docker | `cua spaces start <name>` |
 | `QEMU not found; missing: qemu-system-x86_64 / qemu-img` | QEMU not on PATH | Add `qemu-portable` folder to USER PATH |
-| `No module named 'cua'` | Package absent from Hermes venv | `uv pip install --python <venv>/Scripts/python.exe "cua>=0.5.0,<0.8"` |
+| `No module named 'cua'` | Package absent from Hermes [venv](https://docs.python.org/3/tutorial/venv.html) | `uv pip install --python <venv>/Scripts/python.exe "cua>=0.5.0,<0.8"` |
 | `No module named pip` | Hermes venv is uv-managed | Use `uv pip`, never `pip` |
 | `cua` not recognized | CLI not on PATH | Add `M:\_farshid\WSL\cua\bin` to USER PATH |
 | `Cua did not accept your sign-in` | Not signed in | `cua auth login` |
@@ -300,7 +300,7 @@ scp -i "$USERPROFILE/.cua/vmm/qemu/hermes-qemu-test/id_ed25519" \
 
 **3. scp into the Space** — same command, arguments swapped.
 
-**4. VS Code** — see section 8. Best for whole folders.
+**4. [VS Code](https://en.wikipedia.org/wiki/Visual_Studio_Code)** — see section 8. Best for whole folders.
 
 **Caution:** the forwarded port changes each boot. Read it on the host:
 
@@ -311,7 +311,7 @@ Select-String -Path "$env:USERPROFILE\.cua\vmm\qemu\hermes-qemu-test\cmdline" `
 
 ---
 
-## 8. VS Code remote access
+## 8. [VS Code](https://code.visualstudio.com/) remote access
 
 ### 8.1 It works, and you do not need sshd
 

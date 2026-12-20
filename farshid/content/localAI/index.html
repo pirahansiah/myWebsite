@@ -327,8 +327,8 @@
 <p>A local model on a laptop is small in one thing only: the context window. The tips below keep that window for the answer, not for the packing.</p>
 <h2 id="on-my-laptop-with-8gb-vram">On my laptop with 8gb vram</h2>
 <ul>
-<li>131k qwen3.5-9b q4</li>
-<li>32k Ternary-Bonsai-2-27B (based on qwen3.8-27b) it is q1</li>
+<li>131k <a href="https://en.wikipedia.org/wiki/Qwen">qwen3.5-9b</a> q4</li>
+<li>32k Ternary-Bonsai-2-27B (based on <a href="https://qwenlm.github.io/">qwen3.8-27b</a>) it is q1</li>
 </ul>
 <p>For the smallest setup I run — a 1-bit 4B model at 64k context, under 2 GB of RAM, no GPU — the whole recipe with measured RAM, prefill and tokens-per-second numbers is on <a href="https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/">A local LLM for Hermes Agent on an old machine</a>.</p>
 <h2 id="writing-prompts-on-a-32k-budget">Writing prompts on a 32k budget</h2>
@@ -353,7 +353,7 @@
 <p><strong>Shrink the history.</strong> Replace old chat turns with a short summary. Old turns waste space.</p>
 </li>
 <li>
-<p><strong>Check the real limit.</strong> If you use Ollama, the default context is much smaller than 32k. Set <code>num_ctx</code> to 32768 yourself. Otherwise the model quietly cuts your input and you see no error. Count the tokens with a tool; do not guess.</p>
+<p><strong>Check the real limit.</strong> If you use <a href="https://en.wikipedia.org/wiki/Ollama">Ollama</a>, the default context is much smaller than 32k. Set <code>num_ctx</code> to 32768 yourself. Otherwise the model quietly cuts your input and you see no error. Count the tokens with a tool; do not guess.</p>
 </li>
 </ol>
 <h2 id="let-jev-pick-the-chunks-before-the-model-writes">Let Jev pick the chunks before the model writes</h2>
@@ -390,10 +390,10 @@ def rank(question, chunks):
 <li><strong>Access.</strong> It is in early access with a waitlist. Keys are at console.typesafe.ai/settings/keys.</li>
 <li><strong>Pin the version.</strong> <code>jev-latest</code> can change under you, so use <code>jev-1.13.0</code>.</li>
 </ul>
-<h2 id="what-i-tested-on-two-amd-laptops">What I tested on two AMD laptops</h2>
-<p>Both machines use AMD Ryzen AI processors: the Ryzen AI 400 series in the Legion, and Ryzen AI Max with unified memory in the ZBook.</p>
+<h2 id="what-i-tested-on-two-amd-laptops">What I tested on two <a href="https://en.wikipedia.org/wiki/AMD">AMD</a> laptops</h2>
+<p>Both machines use <a href="https://www.amd.com/">AMD</a> Ryzen <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a> processors: the Ryzen <a href="https://www.aaai.org/">AI</a> 400 series in the Legion, and Ryzen AI Max with unified memory in the ZBook.</p>
 <h3 id="ternary-bonsai-2-27b-on-a-lenovo-legion-5-15agp11">Ternary-Bonsai-2-27B on a Lenovo Legion 5 15AGP11</h3>
-<p>The laptop has an AMD Ryzen AI 7 450 processor, 32 GB of RAM, a 1 TB SSD and an NVIDIA GeForce RTX 5060 GPU. Ternary-Bonsai-2-27B performed quickly and accurately. The updated model, Ternary Bonsai 2 27B PTQ1_0, needs a different version of the Ollama server, so it needs custom compilation and build procedures. The same PTQ1_0 packing is why the 4B version needs the fork's llama-server instead of the stock one — the prebuilt binary and the exact flags are in <a href="https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/">the low-RAM page</a>. With 8 GB of VRAM the context window is limited to 32k tokens, which makes the model well suited to short tasks. For larger projects I use Qwen3.5-9B, which supports a 100k token context window.</p>
+<p>The laptop has an AMD Ryzen AI 7 450 processor, 32 GB of RAM, a 1 TB SSD and an NVIDIA GeForce RTX 5060 GPU. Ternary-Bonsai-2-27B performed quickly and accurately. The updated model, Ternary Bonsai 2 27B PTQ1_0, needs a different version of the <a href="https://ollama.com/">Ollama</a> server, so it needs custom compilation and build procedures. The same PTQ1_0 packing is why the 4B version needs the fork's llama-server instead of the stock one — the prebuilt binary and the exact flags are in <a href="https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/">the low-RAM page</a>. With 8 GB of VRAM the context window is limited to 32k tokens, which makes the model well suited to short tasks. For larger projects I use Qwen3.5-9B, which supports a 100k token context window.</p>
 <h3 id="hp-zbook-ultra-g1a-ryzen-ai-max-pro-395-128-gb-unified-memory">HP ZBook Ultra G1a — Ryzen AI Max+ Pro 395, 128 GB unified memory</h3>
 <p>The 14-inch 2.8K touch display model. Performance was quick and accurate, but the AMD architecture needed extensive compilation and configuration, because no component worked out of the box.</p>
 <h2 id="tasks-that-stay-with-the-specialist">Tasks that stay with the specialist</h2>
@@ -414,8 +414,8 @@ def rank(question, chunks):
 <li>Decide when to use AI, and when to write or redesign the code by hand.</li>
 </ul>
 <p>These responsibilities move the specialist from pure code production towards oversight, architecture, quality control and strategic guidance.</p>
-<h2 id="scheduling-a-job-on-windows">Scheduling a job on Windows</h2>
-<p>Windows Task Scheduler is close to cron jobs on Linux and macOS.</p>
+<h2 id="scheduling-a-job-on-windows">Scheduling a job on <a href="https://en.wikipedia.org/wiki/Microsoft_Windows">Windows</a></h2>
+<p><a href="https://www.microsoft.com/windows/">Windows</a> Task Scheduler is close to cron jobs on Linux and macOS.</p>
 <ol>
 <li>Press the Windows key and S, then search for "Task Scheduler".</li>
 <li>Or run <code>taskschd.msc</code> in the Run dialog (Win + R).</li>

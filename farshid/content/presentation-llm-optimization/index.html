@@ -297,12 +297,12 @@
         <div style="padding:34px 40px; border-radius:18px">
           <div style="font-size:.6em; letter-spacing:.18em; color:#1a56db; text-transform:uppercase">Inference Engineering · 2026</div>
           <h1>New LLM Optimization Methods</h1>
-          <p style="color:#2b3038; max-width:760px">How to run frontier-scale models on a laptop, a single GPU, or Apple Silicon — fast and cheap. One method per page, with a visualization, then a synthesis for the <b>Qwen3.8-Flash</b> class.</p>
+          <p style="color:#2b3038; max-width:760px">How to run frontier-scale models on a laptop, a single <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a>, or <a href="https://en.wikipedia.org/wiki/Apple_silicon">Apple Silicon</a> — fast and cheap. One method per page, with a visualization, then a synthesis for the <b><a href="https://en.wikipedia.org/wiki/Qwen">Qwen3.8-Flash</a></b> class.</p>
           <div style="margin-top:18px">
             <div class="strip"><b>5</b><span>core methods</span></div>
             <div class="strip"><b>2×–10×</b><span>typical speedup</span></div>
             <div class="strip"><b>1-bit</b><span>to 4-bit viable</span></div>
-            <div class="strip"><b>Qwen3.8</b><span>target model</span></div>
+            <div class="strip"><b><a href="https://qwenlm.github.io/">Qwen3.8</a></b><span>target model</span></div>
           </div>
         </div>
       </section>
@@ -353,7 +353,7 @@ tile→SRAM, online softmax, never materialize S
             <ul style="font-size:.62em">
               <li>Improved <b>imatrix calibration</b> tuned for agentic coding, chat, multilingual</li>
               <li>Per-model, per-layer quantization schemes (Gemma-3 ≠ Llama-4 ≠ Qwen)</li>
-              <li>Ships as GGUF (llama.cpp, Ollama) and safetensors</li>
+              <li>Ships as GGUF (<a href="https://en.wikipedia.org/wiki/Llama.cpp">llama.cpp</a>, Ollama) and safetensors</li>
               <li>New metric <b>Divergence-300@32</b>: 32-token trajectory vs BF16 (vs Top-1 / KL-Div)</li>
               <li>Calibration & test sets fully separated → low overfit risk</li>
             </ul>
@@ -409,10 +409,10 @@ accept longest prefix where argmax(L) == draft
             <ul style="font-size:.58em">
               <li>Qwen3.5: <b>~70 → 131 tok/s</b> (GB10); <b>1.5–1.6×</b> on M4 Pro</li>
               <li>Acceptance ~80–88% (temp 0–1)</li>
-              <li>Sweet spot: depth <b>1</b> on Metal; n_max <b>2–3</b> on CUDA</li>
+              <li>Sweet spot: depth <b>1</b> on Metal; n_max <b>2–3</b> on <a href="https://en.wikipedia.org/wiki/CUDA">CUDA</a></li>
               <li>Does not affect prefill (prompt is parallel anyway)</li>
             </ul>
-            <p style="font-size:.5em; color:#92400e">Gotcha: single-head MTP → acceptance decays geometrically with depth; llama.cpp default was 16 (catastrophic) → now 3. MoE wants n_max=2, dense wants 3.</p>
+            <p style="font-size:.5em; color:#92400e">Gotcha: single-head MTP → acceptance decays geometrically with depth; <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> default was 16 (catastrophic) → now 3. MoE wants n_max=2, dense wants 3.</p>
           </div>
         </div>
       </section>
@@ -427,7 +427,7 @@ accept longest prefix where argmax(L) == draft
             <ul style="font-size:.6em">
               <li>+21% acceptance length over DFlash (16–25% per case)</li>
               <li>Runs on SGLang, vLLM, llama.cpp (PR #27342), oMLX</li>
-              <li>MLX build for Apple Silicon (Qwen3.8-27B)</li>
+              <li><a href="https://ml-explore.github.io/mlx/">MLX</a> build for <a href="https://www.apple.com/mac/">Apple Silicon</a> (Qwen3.8-27B)</li>
               <li>Depth/default block-size 5–8; small quality loss vs AR = 0</li>
             </ul>
           </div>
@@ -455,7 +455,7 @@ RTX 5050 (8GB, starved)   6.8     11.6       1.7×
         <div class="m-2">
           <div class="c">
             <h3 style="color:#1a56db">Unified memory advantage</h3>
-            <p>MLX (Apple ML Research) keeps tensors in <b>shared memory</b> — no CPU↔GPU copy. On 128 GB M-series, a 27B model sits fully resident and bandwidth-efficient, so quantized + MTP/DFlash overhead is amortized.</p>
+            <p>MLX (Apple ML Research) keeps tensors in <b>shared memory</b> — no CPU↔<a href="https://www.nvidia.com/">GPU</a> copy. On 128 GB M-series, a 27B model sits fully resident and bandwidth-efficient, so quantized + MTP/DFlash overhead is amortized.</p>
             <div class="code-box">
 <span class="cmd">pip install mlx-lm</span>
 mlx_lm.generate --model Qwen3.8-27B-4bit --mtp

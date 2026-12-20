@@ -7,18 +7,18 @@ description: "Mentoring, project coaching and consulting for computer vision and
 
 # Mentoring, Consulting & Coaching
 
-I mentor engineers and consult for teams building computer vision and edge AI systems that have to survive production — from camera calibration and image processing to CUDA kernels, model optimization and on-device LLMs.
+I mentor engineers and consult for teams building [computer vision](https://en.wikipedia.org/wiki/Computer_vision) and [edge AI](https://en.wikipedia.org/wiki/Edge_computing) ([official](https://www.ibm.com/think/topics/edge-computing)) systems that have to survive production — from [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning) ([official](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html)) and image processing to CUDA kernels, model optimization and on-device [LLMs](https://en.wikipedia.org/wiki/Large_language_model).
 
-**10+ years** in the field · **21 publications** · **3 patents**.
+**10+ years** in the field · **21 publications** · **3 [patents](https://patents.google.com/)**.
 
 ## What I do
 
 - **One-on-one mentoring & tutoring** — your pace, your code, your problem, from CV fundamentals to edge deployment
-- **Group workshops** — one topic worked through together, with hands-on exercises
+- **Group [workshops](https://en.wikipedia.org/wiki/Workshop)** — one topic worked through together, with hands-on exercises
 - **Project-based coaching** — architecture, milestones and debugging while you build
 - **Code review** — a read of your implementation, with concrete suggestions
-- **Career guidance** — mentorship for computer vision careers and research
-- **Consulting & engineering** — when the system has to ship: real-time vision, GPU acceleration, model optimization, on-device LLMs
+- **Career guidance** — mentorship for [computer vision](https://www.thecvf.com/) careers and research
+- **Consulting & engineering** — when the system has to ship: real-time vision, GPU acceleration, model optimization, on-device [LLMs](https://huggingface.co/)
 
 ## The resources
 

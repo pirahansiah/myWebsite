@@ -336,8 +336,8 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-10-16.</p>
-<h1 id="a-local-llm-for-hermes-agent-on-an-old-machine-under-8-gb-ram-no-gpu">A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU</h1>
-<p>I run a fully local model inside Hermes Agent with no cloud key and no GPU. The trick is not a smaller model, it is an aggressively quantized one: a 4B model whose weights are ternary, stored at ~1.75 bits per weight, 949 MB on disk. Runtime RAM is weights plus KV cache plus small buffers, so the whole thing lives in about 2 GB — an old machine with under 8 GB is enough. The only real cost of dropping the GPU is time, and most of that time is paid once per session, not once per message.</p>
+<h1 id="a-local-llm-for-hermes-agent-on-an-old-machine-under-8-gb-ram-no-gpu">A local LLM for <a href="https://hermes-agent.nousresearch.com/docs">Hermes Agent</a> on an old machine: under 8 GB RAM, no <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a></h1>
+<p>I run a fully local model inside Hermes Agent with no cloud key and no <a href="https://www.nvidia.com/">GPU</a>. The trick is not a smaller model, it is an aggressively quantized one: a 4B model whose weights are ternary, stored at ~1.75 bits per weight, 949 MB on disk. Runtime RAM is weights plus KV cache plus small buffers, so the whole thing lives in about 2 GB — an old machine with under 8 GB is enough. The only real cost of dropping the GPU is time, and most of that time is paid once per session, not once per message.</p>
 <p>Everything below is the setup I published, with the numbers measured on the machine in the last table. Where a number is arithmetic instead of a measurement, the text says so.</p>
 <h2 id="the-idea-in-four-lines">The idea in four lines</h2>
 <ul>
@@ -349,7 +349,7 @@
 <h2 id="what-you-need-three-downloads-no-build">What you need: three downloads, no build</h2>
 <ol>
 <li><strong>The model</strong> — <a href="https://huggingface.co/prism-ml/Ternary-Bonsai-2-4B-gguf">prism-ml/Ternary-Bonsai-2-4B-gguf</a>, file <code>Ternary-Bonsai-2-4B-PTQ1_0.gguf</code> (949 MB). <code>PTQ1_0</code> is the smallest packing of the three that hold the same ternary weights: 0.95 GB against 1.15 GB for <code>PQ2_0</code> and 1.21 GB for <code>Q2_0</code>. Lowest RAM wins for this use case.</li>
-<li><strong>The runtime</strong> — the <a href="https://github.com/PrismML-Eng/llama.cpp">PrismML fork of llama.cpp</a> (branch <code>prism</code>), prebuilt binary <code>llama-prism-&lt;tag&gt;-bin-macos-arm64.tar.gz</code>, about 12 MB, with linux, windows and android builds in the same release. <strong>Normal llama.cpp cannot load this file</strong>, Homebrew's included: it fails with <code>gguf_init_from_reader: failed to read tensor info</code> because the packings use private tensor types (<code>PQ2_0</code> = 142, <code>PTQ1_0</code> = 143). That error is the runtime, not a broken download — check the sha256 against the repo's <code>SHA256SUMS</code> file before you re-download anything.</li>
+<li><strong>The runtime</strong> — the <a href="https://github.com/PrismML-Eng/llama.cpp">PrismML fork of llama.cpp</a> (branch <code>prism</code>), prebuilt binary <code>llama-prism-&lt;tag&gt;-bin-macos-arm64.tar.gz</code>, about 12 MB, with <a href="https://en.wikipedia.org/wiki/Linux">linux</a>, windows and android builds in the same release. <strong>Normal <a href="https://en.wikipedia.org/wiki/Llama.cpp">llama.cpp</a> cannot load this file</strong>, Homebrew's included: it fails with <code>gguf_init_from_reader: failed to read tensor info</code> because the packings use private tensor types (<code>PQ2_0</code> = 142, <code>PTQ1_0</code> = 143). That error is the runtime, not a broken download — check the sha256 against the repo's <code>SHA256SUMS</code> file before you re-download anything.</li>
 <li><strong>Hermes Agent</strong>, already installed.</li>
 </ol>
 <h2 id="serve-it">Serve it</h2>
@@ -382,7 +382,7 @@ curl http://127.0.0.1:8002/v1/models  # &quot;n_ctx&quot;: 65536
 </tr>
 <tr>
 <td style="text-align: left;"><code>--cache-type-k q4_0 --cache-type-v q4_0</code></td>
-<td style="text-align: left;">The KV cache is the second RAM eater. <code>q4_0</code> is the lowest type llama.cpp has — there is no 2-bit KV (allowed: <code>f32, f16, bf16, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1</code>).</td>
+<td style="text-align: left;">The KV cache is the second RAM eater. <code>q4_0</code> is the lowest type <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> has — there is no 2-bit KV (allowed: <code>f32, f16, bf16, q8_0, q4_0, q4_1, iq4_nl, q5_0, q5_1</code>).</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>--flash-attn on</code></td>
@@ -390,7 +390,7 @@ curl http://127.0.0.1:8002/v1/models  # &quot;n_ctx&quot;: 65536
 </tr>
 <tr>
 <td style="text-align: left;"><code>--n-gpu-layers 0</code></td>
-<td style="text-align: left;">No GPU: everything on CPU. Use <code>99</code> when you do have a GPU.</td>
+<td style="text-align: left;">No GPU: everything on <a href="https://en.wikipedia.org/wiki/Central_processing_unit">CPU</a>. Use <code>99</code> when you do have a GPU.</td>
 </tr>
 <tr>
 <td style="text-align: left;"><code>--jinja</code></td>
@@ -432,8 +432,8 @@ EOF
 <h2 id="keep-it-alive-after-a-reboot">Keep it alive after a reboot</h2>
 <p>The alias does not start the server, it only points at it. Without persistence the local model is gone at the next restart.</p>
 <ul>
-<li><strong>macOS</strong>: a launchd user agent with <code>RunAtLoad</code> and <code>KeepAlive</code>, then <code>launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/&lt;name&gt;.plist</code>.</li>
-<li><strong>Linux</strong>: a systemd user unit with <code>Restart=always</code>.</li>
+<li><strong><a href="https://en.wikipedia.org/wiki/MacOS">macOS</a></strong>: a launchd user agent with <code>RunAtLoad</code> and <code>KeepAlive</code>, then <code>launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/&lt;name&gt;.plist</code>.</li>
+<li><strong><a href="https://www.linuxfoundation.org/">Linux</a></strong>: a systemd user unit with <code>Restart=always</code>.</li>
 <li><strong>Windows</strong>: a scheduled task that runs at logon.</li>
 </ul>
 <h2 id="the-measured-numbers">The measured numbers</h2>
@@ -500,7 +500,7 @@ EOF
 </tr>
 </tbody>
 </table>
-<p><strong>Speed without a GPU (CPU only, <code>--n-gpu-layers 0</code>, 4 threads)</strong></p>
+<p><strong>Speed without a GPU (<a href="https://www.intel.com/">CPU</a> only, <code>--n-gpu-layers 0</code>, 4 threads)</strong></p>
 <table>
 <thead>
 <tr>

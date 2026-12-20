@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/global-feature-recognition/
 description: "Hybrid GLCM and EDMS method for character recognition in OCR applications."
 ---
 
-Hybrid GLCM and EDMS method for character recognition in OCR applications.
+Hybrid [GLCM](https://en.wikipedia.org/wiki/Co-occurrence_matrix) and EDMS method for character recognition in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) ([official](https://tesseract-ocr.github.io/)) applications.
 
 Character_Recognition_Based_on_Global_Feature
 
@@ -19,12 +19,12 @@ https://www.pirahansiah.com/notes/pubs/papers/Character_Recognition_Based_on_Glo
 
   <img src="/farshid/content/character-recognition-global-feature.png" alt="My Conference Paper: Character Recognition Based on Global Feature "  style="max-width: 100%; height: auto;">
 
-# Character Recognition Based on Global Feature Extraction
+# Character Recognition Based on Global [Feature Extraction](https://en.wikipedia.org/wiki/Feature_extraction)
 
 ## 1. Introduction
-   - **Objective**: Propose a combination of two feature extraction techniques for character recognition.
+   - **Objective**: Propose a combination of two [feature extraction](https://scikit-image.org/docs/stable/api/skimage.feature.html) techniques for character recognition.
    - **Key Techniques**:
-     - Gray Level Co-occurrence Matrix (GLCM)
+     - [Gray Level Co-occurrence Matrix](https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.graycomatrix) (GLCM)
      - Edge Direction Matrix (EDMS)
    - **Challenges**:
      - Selecting the best feature extraction technique for various character recognition tasks.
@@ -40,11 +40,11 @@ https://www.pirahansiah.com/notes/pubs/papers/Character_Recognition_Based_on_Glo
 ## 3. Proposed Method
    - **Combination of GLCM and EDMS**:
      - A hybrid approach that leverages both texture and edge features.
-     - Aims to improve accuracy over using either GLCM or EDMS alone.
+     - Aims to improve [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) over using either GLCM or EDMS alone.
 
 ## 4. Classification Techniques
    - **Classifiers Used**:
-     - Neural Networks (NN)
+     - [Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) ([official](https://pytorch.org/)) (NN)
      - Bayesian Networks (BN)
      - Decision Tree Classifiers
    - **Objective**: Find the best classifier to complement the hybrid feature extraction method.

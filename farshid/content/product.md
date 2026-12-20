@@ -24,8 +24,8 @@ markmap: |
   - Shell & Vim
 ---
 
-> **Product — Embedded CV & Edge AI** — Embedded computer vision and edge AI systems portfolio. — https://www.pirahansiah.com/farshid/content/product.md
-Embedded computer vision and edge AI systems portfolio.
+> **Product — [Embedded](https://en.wikipedia.org/wiki/Embedded_system) CV & [Edge AI](https://en.wikipedia.org/wiki/Edge_computing)** — [Embedded](https://www.arm.com/markets/embedded) [computer vision](https://en.wikipedia.org/wiki/Computer_vision) and [edge AI](https://www.ibm.com/think/topics/edge-computing) systems portfolio. — https://www.pirahansiah.com/farshid/content/product.md
+Embedded [computer vision](https://www.thecvf.com/) and edge AI systems portfolio.
 
 *Last updated: 2026-08-16.*  <!--ENHANCED-->
 
@@ -196,7 +196,7 @@ Embedded computer vision and edge AI systems portfolio.
 
   <div class="sitemap-section">
     <span class="section-icon">&#9889;</span>
-    <div class="section-title">CUDA & GPU <span class="badge">Dev</span></div>
+    <div class="section-title"><a href="https://en.wikipedia.org/wiki/CUDA">CUDA</a> (<a href="https://developer.nvidia.com/cuda-zone">official</a>) & <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> (<a href="https://www.nvidia.com/">official</a>) <span class="badge">Dev</span></div>
     <ul class="sitemap-links">
       <li><a href="/notes/docs/cuda/numba/"><span class="link-arrow">&#8594;</span> Numba JIT Tutorial</a></li>
       <li><a href="/notes/docs/cuda/pycuda/"><span class="link-arrow">&#8594;</span> PyCUDA Kernels</a></li>

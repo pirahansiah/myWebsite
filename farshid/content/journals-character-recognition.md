@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/character-recognition/
 description: "Global feature extraction methods for character and object recognition in computer vision."
 ---
 
-Global feature extraction methods for character and object recognition in computer vision.
+Global [feature extraction](https://en.wikipedia.org/wiki/Feature_extraction) methods for character and object recognition in computer vision.
 
 CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 
@@ -17,13 +17,13 @@ CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 
   <img src="/farshid/content/character-object-recognition.png" alt="CHARACTER AND OBJECT RECOGNITION BASED ON GLOBAL FEATURE EXTRACTION" style="max-width: 100%; height: auto;">
 
-# Mind Map: Character and Object Recognition Based on Global Feature Extraction
+# Mind Map: Character and Object Recognition Based on Global [Feature Extraction](https://scikit-image.org/docs/stable/api/skimage.feature.html)
 
 ## 1. Introduction
-- **Optical Character Recognition (OCR)**: Recognizes handwritten, irregular, and machine-printed characters.
+- **[Optical Character Recognition](https://en.wikipedia.org/wiki/Optical_character_recognition) ([OCR](https://tesseract-ocr.github.io/))**: Recognizes handwritten, irregular, and machine-printed characters.
 - **Key Tasks in OCR**:
   - Pre-processing
-  - Segmentation
+  - [Segmentation](https://docs.opencv.org/4.x/d3/d47/group__imgproc__segmentation.html)
   - Feature Extraction
   - Classification
   - Recognition
@@ -32,7 +32,7 @@ CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 ### 2.1 Global Feature Extraction
 - **Definition**: Uses entire image characteristics to extract features.
 - **Methods**:
-  - **Gray Level Co-occurrence Matrix (GLCM)**: Uses spatial distribution of gray-level values.
+  - **[Gray Level Co-occurrence Matrix](https://en.wikipedia.org/wiki/Co-occurrence_matrix) ([GLCM](https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.graycomatrix))**: Uses spatial distribution of gray-level values.
   - **Edge Direction Matrix (EDMS)**: Captures edge directions but produces a limited number of features.
 - **Challenges**: 
   - Less discriminative features.
@@ -53,7 +53,7 @@ CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 
 ## 4. Experimental Results
 - **Performance Metrics**:
-  - **Character Recognition Accuracy**:
+  - **Character Recognition [Accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision)**:
     - Proposed method: 85.99% with feature selection.
     - EDMS: 80.19%, GLCM: 38.84%, Combination without feature selection: 58.78%.
   - **Object Recognition Accuracy**:
@@ -63,7 +63,7 @@ CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 
 ## 5. Applications
 - **Character Recognition**:
-  - License Plate Recognition (LPR).
+  - [License Plate Recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) ([official](https://github.com/openalpr/openalpr)) (LPR).
   - Handwritten text recognition.
 - **Object Recognition**:
   - Recognizing binary shapes in images.

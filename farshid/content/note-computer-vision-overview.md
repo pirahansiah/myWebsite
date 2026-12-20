@@ -5,11 +5,11 @@ permalink: /notes/docs/computer-vision-overview/
 description: "Computer vision topics: 3D vision, optical flow, multi-camera systems."
 ---
 
-Overview of Dr. Farshid Pirahansiah's computer vision and AI expertise: 3D vision, multi-camera systems, optical flow, model optimization, and edge AI deployment.
+Overview of Dr. Farshid Pirahansiah's [computer vision](https://en.wikipedia.org/wiki/Computer_vision) and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) expertise: 3D vision, multi-[camera](https://en.wikipedia.org/wiki/Camera) systems, optical flow, model optimization, and [edge AI](https://en.wikipedia.org/wiki/Edge_computing) deployment.
 
 # Dr. Farshid Pirahansiah
 
-Computer Vision Research Engineer & Technical Lead | Germany
+[Computer Vision](https://www.thecvf.com/) Research Engineer & Technical Lead | Germany
 
 ## About Me
 
@@ -19,20 +19,20 @@ I am an accomplished Research Engineer with 10+ years of experience, including a
 
 Within those 10+ years in the field:
 
-- **Computer Vision, C++ and R&D** — the core of the whole period
-- **Machine Learning, Deep Learning, Python** — alongside it from the start
+- **Computer Vision, [C++](https://isocpp.org/) and R&D** — the core of the whole period
+- **Machine Learning, Deep Learning, [Python](https://en.wikipedia.org/wiki/Python_(programming_language))** — alongside it from the start
 - **Embedded systems, multi-camera rigs, model optimization** — most of that time on production deployments
 - **IoT, robotics, medical imaging, cloud (AWS)** — recurring across projects
 - **Technical lead and global collaboration** — multi-team work
-- **LLMs, multimodal AI, RAG, agentic workflows** — the most recent years
+- **LLMs, multimodal [AI](https://www.aaai.org/), RAG, agentic workflows** — the most recent years
 
 ## Core Skills
 
 - **Computer Vision & AI:** Image processing, deep learning, real-time systems
-- **Languages:** Python, C++, MATLAB
+- **Languages:** [Python](https://www.python.org/), C++, MATLAB
 - **Frameworks:** PyTorch, TensorFlow, ONNX Runtime, TensorRT, OpenVINO
 - **Tools:** Docker, Kubernetes, AWS, Git, MLflow, CI/CD
-- **Edge AI:** Jetson, Coral TPU, model quantization (INT8/FP16)
+- **[Edge AI](https://www.ibm.com/think/topics/edge-computing):** Jetson, Coral TPU, model quantization (INT8/FP16)
 
 ## Published Research
 

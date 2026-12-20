@@ -413,7 +413,7 @@
 <div id="content" class="wrap">
 <article class="article prose-cols">
 <p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-19.</p>
-<p>Real-time 3D point cloud generation, depth sensing, and multi-camera synchronization for computer vision applications.</p>
+<p>Real-time 3D point cloud generation, depth sensing, and multi-<a href="https://en.wikipedia.org/wiki/Camera">camera</a> synchronization for computer vision applications.</p>
 <h2 id="-mast3r-slam-real-time-dense-slam-with-3d-reconstruction-priors">- <a href="https://edexheim.github.io/mast3r-slam/">MASt3R-SLAM: Real-Time Dense SLAM with 3D Reconstruction Priors</a></h2>
 <h1 id="real-time-3d-point-cloud-generation-and-visualization-from-depth-data">Real-Time 3D Point Cloud Generation and Visualization from Depth Data</h1>
 <p>The fusion of depth sensing and 3D visualization opens remarkable possibilities for interactive applications. By converting 2D depth maps into 3D point clouds, we can build systems that bridge physical and digital realms in real-time.</p>
@@ -503,7 +503,7 @@
 <h2 id="reality-check-why-this-is-hard">🚨 Reality Check: Why This Is Hard</h2>
 <ul>
 <li><strong>Bandwidth</strong>: 100 HD (720p) cameras @ 30 FPS ≈ 6.5 Gbps raw data (uncompressed).</li>
-<li><strong>CPU/GPU Load</strong>: Decoding 100 video streams simultaneously requires massive parallel compute.</li>
+<li><strong>CPU/<a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a> Load</strong>: Decoding 100 video streams simultaneously requires massive parallel compute.</li>
 <li><strong>USB/PCIe Bottlenecks</strong>: USB controllers share bandwidth. PCIe lanes limit capture cards.</li>
 <li><strong>Memory</strong>: 100 frames in memory ≈ 2–4 GB just for buffers (depending on resolution).</li>
 <li><strong>Latency &amp; Sync</strong>: Hardware-level sync (e.g., genlock) is needed for true frame alignment.</li>
@@ -516,7 +516,7 @@
 <li><strong>Software Sync (Display/Processing Sync)</strong>: All frames are read/displayed together in your app.</li>
 <li><strong>Trigger Sync</strong>: Cameras start/stop recording simultaneously.</li>
 </ol>
-<p>We’ll focus on <strong>software sync</strong> for display/processing using OpenCV. True hardware sync requires specialized cameras and capture hardware.</p>
+<p>We’ll focus on <strong>software sync</strong> for display/processing using <a href="https://en.wikipedia.org/wiki/OpenCV">OpenCV</a>. True hardware sync requires specialized cameras and capture hardware.</p>
 <hr>
 <h1 id="architecture-overview">🧩 Architecture Overview</h1>
 <pre><code>[100 Webcams]
@@ -535,10 +535,10 @@
 <ul>
 <li>Multiple PCIe USB 3.0/3.1 expansion cards (each with independent controllers).</li>
 <li>Possibly multiple capture cards if using SDI/HDMI cameras.</li>
-<li>64+ GB RAM, 32+ logical cores, high-end GPU (RTX 4090 or multi-GPU).</li>
+<li>64+ GB RAM, 32+ logical cores, high-end <a href="https://www.nvidia.com/">GPU</a> (RTX 4090 or multi-GPU).</li>
 <li>NVMe SSD for buffering if needed.</li>
 </ul>
-<h3 id="software-stack-c-recommended">Software Stack (C++ Recommended)</h3>
+<h3 id="software-stack-c-recommended">Software Stack (<a href="https://isocpp.org/">C++</a> Recommended)</h3>
 <h4 id="step-1-multi-threaded-camera-capture">Step 1: Multi-threaded Camera Capture</h4>
 <p>Use <code>std::thread</code> per camera (or thread pool) to avoid blocking.</p>
 <pre><code class="language-cpp">#include &lt;opencv2/opencv.hpp&gt;
@@ -651,7 +651,7 @@ void sync_display_thread() {
 </code></pre>
 <hr>
 <h1 id="python-version-not-recommended-for-100-cameras">🐍 Python Version (Not Recommended for 100 Cameras)</h1>
-<p>Python’s GIL and OpenCV overhead make it unsuitable for 100 real-time streams. But for &lt;20 cameras, you can try:</p>
+<p>Python’s GIL and <a href="https://opencv.org/">OpenCV</a> overhead make it unsuitable for 100 real-time streams. But for &lt;20 cameras, you can try:</p>
 <pre><code class="language-python">import cv2
 import threading
 import queue
@@ -728,13 +728,13 @@ cap.set(cv::CAP_PROP_AUTO_EXPOSURE, 0);
 <ol>
 <li>Start with 5 cameras → profile CPU, memory, USB bandwidth.</li>
 <li>Scale to 10 → 20 → monitor bottlenecks.</li>
-<li>Use tools: Windows Task Manager, <code>USBTreeView</code>, <code>GPU-Z</code>, <code>RAMMap</code>.</li>
+<li>Use tools: <a href="https://en.wikipedia.org/wiki/Microsoft_Windows">Windows</a> Task Manager, <code>USBTreeView</code>, <code>GPU-Z</code>, <code>RAMMap</code>.</li>
 <li>Consider industrial cameras with external trigger (e.g., FLIR, Basler) for true sync.</li>
 </ol>
 <hr>
 <h1 id="alternative-libraries-tools">🧰 Alternative Libraries &amp; Tools</h1>
 <ul>
-<li><strong>DirectShow / Media Foundation (Windows)</strong> — lower-level, more control.</li>
+<li><strong>DirectShow / Media Foundation (<a href="https://www.microsoft.com/windows/">Windows</a>)</strong> — lower-level, more control.</li>
 <li><strong>Spinnaker SDK (FLIR)</strong> — for industrial cameras with hardware sync.</li>
 <li><strong>Aravis (GigE Vision)</strong> — Linux but useful conceptually.</li>
 <li><strong>Pylon (Basler)</strong> — excellent multi-camera sync support.</li>
@@ -1033,8 +1033,8 @@ SyncedBatch WaitForSyncedBatch() {
 <p>🎮 Example: Render using <code>ID3D11DeviceContext::PSSetShaderResources()</code> + custom HLSL.</p>
 </blockquote>
 <hr>
-<h1 id="part-4-gstreamer-interop-optional">🚀 PART 4: GStreamer Interop (Optional)</h1>
-<p>If you prefer GStreamer (e.g., for network streaming or advanced pipelines):</p>
+<h1 id="part-4-gstreamer-interop-optional">🚀 PART 4: <a href="https://en.wikipedia.org/wiki/GStreamer">GStreamer</a> Interop (Optional)</h1>
+<p>If you prefer <a href="https://gstreamer.freedesktop.org/">GStreamer</a> (e.g., for network streaming or advanced pipelines):</p>
 <pre><code class="language-bash">gst-launch-1.0 ksvideosrc device-path=&quot;\\?\usb#vid_XXXX&amp;pid_YYYY#...&quot; ! image/jpeg,framerate=30/1 ! ...
 </code></pre>
 <p>You can:</p>

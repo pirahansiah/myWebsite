@@ -5,9 +5,9 @@ permalink: /notes/courses/modern-cpp/
 description: "Modern C++23 for image processing: memory management, design patterns, CUDA, and OpenCV."
 ---
 
-Modern C++23 for image processing: memory management, design patterns, CUDA, and OpenCV.
+Modern C++23 for image processing: memory management, design patterns, [CUDA](https://en.wikipedia.org/wiki/CUDA), and [OpenCV](https://en.wikipedia.org/wiki/OpenCV).
 
-# Advanced Programming with Modern C++ 23 for Image Processing
+# Advanced Programming with Modern [C++](https://en.wikipedia.org/wiki/C%2B%2B) 23 for Image Processing
 
 ## Key Topics
 
@@ -15,7 +15,7 @@ Modern C++23 for image processing: memory management, design patterns, CUDA, and
 - Call by value (stack) vs call by reference (heap)
 - Stack: LIFO, compile-time, 8MB limit, fast
 - Heap: manual management, runtime, dynamic, slower
-- Tools: valgrind, fsanitize
+- Tools: [valgrind](https://en.wikipedia.org/wiki/Valgrind) ([official](https://valgrind.org/)), fsanitize
 
 ### Design Patterns (Gang of Four)
 **Creational (5):** Factory method, Abstract factory, Builder, Prototype, Singleton
@@ -29,10 +29,10 @@ Modern C++23 for image processing: memory management, design patterns, CUDA, and
 - Rule of five for custom memory management
 
 ### Compilation
-- CUDA Jetson: `nvcc -std=c++14 -arch=sm_62 -o main.run main.cu`
+- [CUDA](https://developer.nvidia.com/cuda-zone) [Jetson](https://en.wikipedia.org/wiki/Nvidia_Jetson) ([official](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/)): `nvcc -std=c++14 -arch=sm_62 -o main.run main.cu`
 - C++20 modules: `clang++ -std=c++2a -c file.cpp -Xclang -emit-module-interface -o file.pcm`
 
-## OpenCV C++ Tips
+## [OpenCV](https://opencv.org/) [C++](https://isocpp.org/) Tips
 - `cv::Mat` is a smart pointer — use `.clone()` for deep copy in vectors
 - `imagesVector.push_back(imageMat.clone());`
 

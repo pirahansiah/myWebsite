@@ -5,7 +5,7 @@ permalink: /notes/wiki/
 description: "A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base."
 ---
 
-A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base.
+A complete alphabetical index of every page on pirahansiah.com — [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [AI](https://en.wikipedia.org/wiki/Artificial_intelligence), LLM, [CUDA](https://developer.nvidia.com/cuda-zone) and edge-deployment knowledge base.
 
 *Last updated: 2026-08-16.*  <!--ENHANCED-->
 <style>
@@ -49,11 +49,11 @@ A complete alphabetical index of every page on pirahansiah.com — computer visi
 
   <div>
     <span class="wiki-stat"><strong>{{ site.pages | size }}</strong> pages</span>
-    <span class="wiki-stat"><strong>3</strong> patents</span>
+    <span class="wiki-stat"><strong>3</strong> <a href="https://en.wikipedia.org/wiki/Patent">patents</a></span>
     <span class="wiki-stat"><strong>6</strong> journals</span>
     <span class="wiki-stat"><strong>11</strong> papers</span>
-    <span class="wiki-stat"><strong>7</strong> books</span>
-    <span class="wiki-stat"><strong>19</strong> courses</span>
+    <span class="wiki-stat"><strong>7</strong> <a href="https://en.wikipedia.org/wiki/Book">books</a></span>
+    <span class="wiki-stat"><strong>19</strong> <a href="https://en.wikipedia.org/wiki/Course_(education)">courses</a></span>
   </div>
 
   <div class="wiki-toc">
@@ -86,10 +86,10 @@ A complete alphabetical index of every page on pirahansiah.com — computer visi
   </div>
 
   <div class="wiki-section" data-section="cv">
-    <h2 id="computer-vision">Computer Vision</h2>
+    <h2 id="computer-vision"><a href="https://www.thecvf.com/">Computer Vision</a></h2>
     <ul class="wiki-cols">
       <li><a href="/notes/docs/cv/3d/">3D Vision &amp; Multi-Camera Systems</a></li>
-      <li><a href="/notes/docs/cv/optical-flow/">Optical Flow</a> <span class="wiki-badge">AI</span></li>
+      <li><a href="/notes/docs/cv/optical-flow/">Optical Flow</a> <span class="wiki-badge"><a href="https://www.aaai.org/">AI</a></span></li>
       <li><a href="/notes/docs/cv/multi-camera/">Multi-Camera Systems</a></li>
       <li><a href="/notes/docs/coaching/">CV Coaching Roadmap</a></li>
       <li><a href="/farshid/content/product.md">Product — Embedded CV &amp; Edge AI</a></li>
@@ -159,7 +159,7 @@ A complete alphabetical index of every page on pirahansiah.com — computer visi
   </div>
 
   <div class="wiki-section" data-section="patents">
-    <h2 id="patents">Patents</h2>
+    <h2 id="patents"><a href="https://patents.google.com/">Patents</a></h2>
     <ul>
       <li><a href="/notes/pubs/patents/">All Patents</a> <span class="wiki-badge">3</span></li>
       <li><a href="/notes/pubs/patents/face-augmentation/">Face Image Augmentation</a></li>
@@ -223,7 +223,7 @@ A complete alphabetical index of every page on pirahansiah.com — computer visi
   </div>
 
   <div class="wiki-section" data-section="courses">
-    <h2 id="courses">Courses &amp; Workshops</h2>
+    <h2 id="courses"><a href="https://www.coursera.org/">Courses</a> &amp; Workshops</h2>
     <ul class="wiki-cols">
       <li><a href="/notes/courses/">All Topics</a></li>
       <li><a href="/notes/courses/ml-spec/">ML Specialization</a></li>
