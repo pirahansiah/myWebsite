@@ -12,6 +12,29 @@
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="pirahansiah.com — updated pages">
 <link rel="icon" href="/farshid/assets/favicon.png">
 <link rel="stylesheet" href="/farshid/style.css">
+<style>
+/* Compact hiring-manager home */
+.home-page .hm-lead { font-size: clamp(16px, .5vw + 15px, 19px); line-height: 1.55; color: var(--ink-2); max-width: 64ch; margin: 16px 0 20px; }
+.home-page .hm-lead strong { color: var(--ink); font-weight: 650; }
+.home-page .hm-sec { max-width: min(100%, 1120px); margin-inline: auto; }
+.home-page .hm-sec h2 { font-family: var(--ui-display); font-weight: 700; font-size: clamp(22px, 1vw + 18px, 30px); letter-spacing: -.018em; margin: 30px 0 4px; scroll-margin-top: 84px; }
+.home-page .hm-sub { color: var(--ink-2); margin: 0 0 2px; font-size: 15px; }
+.home-page .hm-skills { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; padding: 0; list-style: none; }
+.home-page .hm-skills a { display: inline-flex; align-items: center; min-height: 40px; padding: 7px 14px; border: 1px solid var(--rule); border-radius: var(--radius-pill); background: var(--surface); color: var(--ink); text-decoration: none; font-size: 14.5px; font-weight: 550; transition: border-color 140ms ease, color 140ms ease; }
+.home-page .hm-skills a:hover { border-color: var(--accent); color: var(--accent-ink); }
+.home-page .hm-table-wrap { overflow-x: auto; margin: 10px 0 6px; }
+.home-page .hm-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.home-page .hm-table th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule-strong); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.home-page .hm-table td { padding: 9px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; color: var(--ink-2); }
+.home-page .hm-table td:first-child { white-space: nowrap; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.home-page .hm-table td strong { color: var(--ink); font-weight: 600; }
+.home-page .hm-links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 10px 0 0; }
+.home-page .hm-links a { font-weight: 550; }
+.home-page .hm-sec > p { max-width: 78ch; color: var(--ink-2); }
+.home-page .hub-grid { margin-top: 12px; margin-bottom: 6px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.home-page .ledger { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+.home-page .hub-card { min-height: 0; }
+</style>
 <meta property="og:site_name" content="Farshid Pirahansiah">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://pirahansiah.com/farshid/content/index.html">
@@ -80,156 +103,117 @@
           <img class="avatar" src="/farshid/assets/profile.jpg" alt="Dr. Farshid Pirahansiah">
           <div>
             <h1 id="home-title">Dr. <em>Farshid</em> Pirahansiah</h1>
-            <p class="hero-role">Computer Vision<br>Machine Learning/Deep Learning<br>AI and Embedded Engineer</p>
+            <p class="hero-role">Computer Vision &amp; Edge AI Engineer</p>
           </div>
         </div>
-        <div class="hero-facts">
-          <p><strong>Availability:</strong> immediately</p>
-          <p><strong>10+ years</strong> of experience</p>
-          <p>PhD &amp; MSc Computer Science | BSc Software Engineering</p>
-          <p><strong>Core Skills:</strong> AI | ML/DL | Computer Vision | C++ | Python | OpenCV | PyTorch | OpenVINO | Edge AI | NVIDIA | AWS</p>
-          <p><strong>Domains:</strong> 3D Vision | 3D SLAM robot | Stereo &amp; Multi-Camera | Camera Calibration | Detection &amp; Tracking | 3D Pose | Depth Estimation | Sensor Fusion</p>
-          <p>AI, C++, Python, OpenCV, camera calibration, stereo vision, multi-camera systems, 3D reconstruction, SLAM, visual odometry, object detection, segmentation, pose estimation, tracking, optical flow, image processing, point clouds, depth estimation, sensor fusion.</p>
-          <p><strong>PyTorch, OpenVINO, Edge AI/Deployment:</strong> Model quantization, edge/embedded AI, NVIDIA, Robotics/Perception AWS.</p>
-        </div>
+        <p class="hm-lead"><strong>10+ years</strong> building computer vision and edge AI systems that reach production — C++, OpenCV, CUDA, TensorRT, OpenVINO, NVIDIA Jetson, ESP32 / RISC-V. <strong>Based in Berlin, Germany · open to roles across Germany · available immediately.</strong></p>
         <div class="hero-actions">
-          <a class="btn" href="/farshid/content/job-germany.md">Open to work in Germany</a>
-          <a class="btn ghost" href="/farshid/content/computer-vision.md">View my CV</a>
+          <a class="btn" href="/farshid/content/computer-vision.md">Full CV</a>
+          <a class="btn ghost" href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a>
+          <a class="btn ghost" href="/farshid/content/contact.md">Contact</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/pirahansiah/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn ghost" href="/farshid/content/job-germany.md">Open to work in Germany</a>
         </div>
       </div>
-
       <div class="hero-motion hero-visual">
-        <img class="hero-icon" src="/farshid/assets/job.png" alt="Dr. Farshid Pirahansiah — computer vision and edge AI">
+        <img class="hero-icon" src="/farshid/assets/job.png" alt="Dr. Farshid Pirahansiah — computer vision and edge AI" style="width:auto;max-width:100%;max-height:300px;margin:0 auto;" decoding="async">
         <img class="hero-email-img" src="/farshid/content/myEmail.png" alt="Contact email address shown as an image" decoding="async">
       </div>
-
     </div>
     <dl class="ledger" aria-label="Research and experience">
-      <div><dt>Citations</dt><dd>142</dd></div>
-      <div><dt>h-index</dt><dd>8</dd></div>
+      <div><dt>Years in the field</dt><dd>10+</dd></div>
       <div><dt>Publications</dt><dd>21</dd></div>
       <div><dt>Patents</dt><dd>3</dd></div>
-      <div><dt>Years in the field</dt><dd>10+</dd></div>
+      <div><dt>Citations</dt><dd>142</dd></div>
+      <div><dt>h-index</dt><dd>8</dd></div>
     </dl>
-
-    <nav class="split-nav" aria-label="Two parts of this site">
-      <a href="/farshid/content/about.md"><span class="split-tag">Part 1 · About me</span><b>CV, projects &amp; publications</b><small>The person, the 10+ years of work, the research record and what I build.</small></a>
-      <a href="/farshid/content/learn.md"><span class="split-tag teal">Part 2 · Knowledge library</span><b>LLMs, courses, books &amp; notes</b><small>Tutorial-ready source material — organized for posts and deep dives.</small></a>
-    </nav>
   </section>
 
-  <div class="article">
-    <h2 id="about-me">Looking for my next role</h2>
-    <p>I build computer-vision and AI systems that connect research with production engineering — and I am currently <strong>looking for my next engineering role in Germany</strong>. Based in Germany, open to positions across Germany, available immediately. I care about systems that hold their frame rate on the hardware actually in front of the customer.</p>
+  <section class="hm-sec" aria-labelledby="hm-roles">
+    <h2 id="hm-roles">Hiring for a role? Start here</h2>
+    <p class="hm-sub">Click a card for the matching CV, projects, proof and technical notes.</p>
+    <div class="hub-grid">
 
-    <h3 id="areas-of-work">Areas of work</h3>
-    <ul>
-      <li><strong>Computer Vision &amp; AI</strong> — image processing, deep learning, real-time systems</li>
-      <li><strong>Edge AI</strong> — Jetson, Coral TPU, Intel NCS2, Raspberry Pi, FPGA (Kria KV260)</li>
-      <li><strong>Microcontrollers &amp; RISC-V</strong> — ESP32 / ESP32-C3 (ESP-IDF, BLE HID, OLED UI, TinyML) and RISC-V boards for edge inference</li>
-      <li><strong>On-Device LLMs</strong> — local inference, model quantization (INT8/FP16), TensorRT, OpenVINO</li>
-      <li><strong>GPU Optimization</strong> — CUDA, RTX 1080→5090, Apple Silicon</li>
-      <li><strong>Full-Stack LLM</strong> — training, fine-tuning, deployment, API integration</li>
+      <a class="hub-card" href="/farshid/content/computer-vision.md"><span class="hub-card-kicker">Computer Vision</span><strong>Computer Vision Engineer</strong><span>10+ years of production CV: real-time pipelines, camera calibration, stereo, multi-camera, detection &amp; tracking.</span></a>
+
+      <a class="hub-card" href="/farshid/content/optimization-index.md"><span class="hub-card-kicker">Edge AI</span><strong>Edge AI &amp; Embedded</strong><span>NVIDIA Jetson, TensorRT, OpenVINO, CUDA, quantization, ESP32 / RISC-V — models that run on the device.</span></a>
+
+      <a class="hub-card" href="/farshid/content/note-3d-vision.md"><span class="hub-card-kicker">3D &amp; Robotics</span><strong>3D Vision, SLAM &amp; Robotics</strong><span>Stereo depth, multi-camera systems, SLAM, visual odometry, point clouds and sensor fusion.</span></a>
+
+      <a class="hub-card" href="/farshid/content/local-llm-hermes-low-ram.md"><span class="hub-card-kicker">LLM &amp; Agents</span><strong>On-Device LLMs &amp; Agents</strong><span>Local LLM inference on 8 GB machines, quantization, RAG, agents and orchestration.</span></a>
+
+      <a class="hub-card" href="/farshid/content/atlas.md#publications"><span class="hub-card-kicker">Research</span><strong>Research, PhD &amp; Publications</strong><span>Ph.D. in Computer Science · 21 publications · 3 patents · 142 citations, h-index 8.</span></a>
+
+      <a class="hub-card" href="/farshid/content/course-mlops.md"><span class="hub-card-kicker">MLOps &amp; Cloud</span><strong>MLOps, Docker &amp; Kubernetes</strong><span>ML pipelines, containerised deployment, monitoring, cloud and Linux tooling.</span></a>
+
+    </div>
+  </section>
+
+  <section class="hm-sec" aria-labelledby="hm-skills">
+    <h2 id="hm-skills">Skills — click any skill for proof</h2>
+    <ul class="hm-skills">
+      <li><a href="/farshid/content/course-modern-cpp.md">C++</a></li>
+      <li><a href="/farshid/content/note-numba.md">Python</a></li>
+      <li><a href="/farshid/content/books-opencv5-ch1.md">OpenCV</a></li>
+      <li><a href="/farshid/content/note-pycuda.md">CUDA</a></li>
+      <li><a href="/farshid/content/optimization-index.md">TensorRT / OpenVINO</a></li>
+      <li><a href="/farshid/content/note-multi-camera.md">NVIDIA Jetson</a></li>
+      <li><a href="/farshid/content/note-3d-vision.md">3D Vision / Stereo</a></li>
+      <li><a href="/farshid/content/books-camera-calibration.md">Camera Calibration</a></li>
+      <li><a href="/farshid/content/journals-3d-slam-humanoid.md">SLAM &amp; Robotics</a></li>
+      <li><a href="/farshid/content/10-years.md">Detection &amp; Tracking</a></li>
+      <li><a href="/farshid/content/local-llm-hermes-low-ram.md">On-device LLMs</a></li>
+      <li><a href="/farshid/content/TernaryBonsai2.md">Quantization</a></li>
+      <li><a href="/farshid/content/esp32-c3-oled.md">ESP32 / RISC-V</a></li>
+      <li><a href="/farshid/content/course-cloud-native.md">Docker / Kubernetes</a></li>
     </ul>
+  </section>
 
-    <h2 id="what-i-bring">What I bring to a team</h2>
-    <ul>
-      <li><strong>Production vision engineering</strong> — camera capture, calibration, real-time pipelines and deployment on embedded targets.</li>
-      <li><strong>Edge &amp; embedded depth</strong> — Jetson, TensorRT, OpenVINO, CUDA, ESP32/RISC-V, quantization and memory budgeting.</li>
-      <li><strong>Research record</strong> — Ph.D. in computer science, 21 publications and 3 patents.</li>
-      <li><strong>Technical leadership</strong> — led R&amp;D image-processing work and worked hands-on with engineers; comfortable owning a hard problem end to end.</li>
-    </ul>
+  <section class="hm-sec" aria-labelledby="hm-exp">
+    <h2 id="hm-exp">Experience at a glance</h2>
+    <div class="hm-table-wrap">
+    <table class="hm-table">
+      <thead><tr><th>Period</th><th>Role</th><th>Focus</th></tr></thead>
+      <tbody>
+        <tr><td>2024–2027</td><td><strong>Senior C++ Computer Vision Engineer</strong> · Heidelberg, Germany</td><td>Real-time multi-camera vision, interaction, embedded AI</td></tr>
+        <tr><td>2021–2024</td><td><strong>Technical Lead, R&amp;D Medical Image Processing</strong> · Teltow, Germany</td><td>Ophthalmological imaging, R&amp;D</td></tr>
+        <tr><td>2019–2021</td><td><strong>Computer Vision Research Engineer</strong> · Germany</td><td>Edge tracking, IoT, AWS inference</td></tr>
+        <tr><td>2016–2019</td><td><strong>Senior Researcher, Computer Vision &amp; Deep Learning</strong> · Kuala Lumpur</td><td>Facial analysis, smart parking, video analytics</td></tr>
+        <tr><td>2011–2017</td><td><strong>Ph.D., Computer Science</strong> · Universiti Kebangsaan Malaysia (UKM)</td><td>Computer vision, image processing, pattern recognition</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="hm-links">
+      <a href="/farshid/content/computer-vision.md">Full CV</a>
+      <a href="/farshid/content/10-years.md">10+ years of CV debugging lessons</a>
+      <a href="/farshid/content/about.md">About me</a>
+    </p>
+  </section>
 
-    <h2 id="role-fit">Roles I am open to</h2>
-    <p>Computer vision engineer, machine learning / AI engineer, embedded or edge AI engineer, research engineer, or technical lead — based in <strong>Germany</strong>. See the <a href="/farshid/content/job-germany.md">job search page</a> or the <a href="/farshid/content/computer-vision.md">full CV</a>.</p>
+  <section class="hm-sec" aria-labelledby="hm-pubs">
+    <h2 id="hm-pubs">Publications &amp; patents</h2>
+    <p><strong>21 publications</strong> — 2 book chapters, 6 journal articles, 10 conference papers — and <strong>3 patents</strong>. Google Scholar: 142 citations, h-index 8, i10-index 5.</p>
+    <p class="hm-links">
+      <a href="/farshid/content/atlas.md#publications">All publications</a>
+      <a href="/farshid/content/atlas.md#patents">Patents</a>
+      <a href="https://scholar.google.com/citations?user=GvCEy4QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener">Portfolio PDF</a>
+      <a href="/farshid/content/atlas.md#projects">Projects</a>
+      <a href="/farshid/content/atlas.md">Full Atlas</a>
+    </p>
+  </section>
 
-    <h2 id="expertise">Hardware &amp; optimization expertise</h2>
-    <p>These are the stacks I work in every week: <strong>NVIDIA Jetson</strong> (AGX Orin, Orin Nano, Xavier), <strong>Google Coral TPU</strong>, <strong>Hailo-8</strong> and <strong>Kria KV260 FPGA</strong>; <strong>TensorRT</strong>, <strong>OpenVINO</strong> and <strong>ONNX Runtime</strong>; <strong>CUDA</strong> and cuDNN; INT8/FP16 quantization and calibration; <strong>C++17/20</strong> with <strong>OpenCV</strong> and G-API; real-time multi-camera capture, synchronization and on-device LLMs — plus the small end of the stack: <strong>ESP32 / ESP32-C3</strong> firmware (ESP-IDF, Arduino, BLE HID, OLED UI, TinyML) and <strong>RISC-V</strong> (RV32/RV64) boards for edge inference.</p>
-    <ul>
-      <li><a href="/farshid/content/optimization-index">CV, DL &amp; ML optimization guide</a> — the method I follow, technique by technique.</li>
-      <li><a href="/farshid/content/note-cuda-vscode">CUDA development environment</a> and <a href="/farshid/content/note-pycuda">PyCUDA: C kernels from Python</a>.</li>
-      <li><a href="/farshid/content/note-3d-vision">3D vision &amp; real-time multi-camera systems</a> · <a href="/farshid/content/cable-hub">cabling for multi-camera capture and split inference</a>.</li>
-      <li><a href="/farshid/content/esp32-c3-oled">ESP32-C3 on a 72x40 OLED</a> — four firmwares on a €3 RISC-V board (ESP-IDF + Arduino, BLE HID, status UI).</li>
-      <li><a href="/farshid/content/course-risc-v">RISC-V for AI</a> — the open ISA, its vector extension, and the boards worth deploying on at the edge.</li>
-    </ul>
-
-    <h2 id="problems">Problems I have worked on</h2>
-    <ul>
-      <li>A detector running at 4 FPS on the Jetson that was already bought — <a href="/farshid/content/optimization-index">quantization, TensorRT engines and GPU-side pre-processing</a>.</li>
-      <li>A prototype that works on the workstation and falls apart on the device — <a href="/farshid/content/local-llm-hermes-low-ram">measuring the real memory and thermal budget</a>.</li>
-      <li>Cameras that do not line up, or a system that loses frames under load — <a href="/farshid/content/note-optical-flow">optical flow</a>, calibration and multi-camera synchronization.</li>
-      <li>A model that has to run on-device with no cloud and no GPU — <a href="/farshid/content/qwen-image-21-local">image generation on 8 GB</a>, <a href="/farshid/content/esp32-c3-oled">firmware on a €3 board</a>.</li>
-    </ul>
-
-    <h2 id="experience">Experience &amp; evidence</h2>
-    <p>Ten years across research and engineering: senior computer vision engineering, technical leadership in R&amp;D image processing, edge tracking and IoT, and industrial research. The notes below show the kind of work, not a sales pitch.</p>
-    <ul>
-      <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a> — production fixes from floating-point pitfalls to stereo depth.</li>
-      <li><a href="/farshid/content/localAI.md">Running a local model on a laptop</a> — context budgeting, chunk filtering, and notes from two AMD laptops.</li>
-      <li><a href="/farshid/content/computer-vision.md">Full CV &amp; publication list</a> — roles, patents, papers and the hardware stack.</li>
-    </ul>
-
-
-
-
-
-
-    <h2>Publications &amp; Patents</h2>
-    <p><strong>21 publications</strong> (book chapters, journal &amp; conference papers) and <strong>3 patents</strong>. Full text below.</p>
-
-    <h3>Book Chapters</h3>
-    <ul>      
-      <li><a href="/farshid/content/books-cv-meets-llm">AI computer vision locally: LLMs on device</a></li>
-      <li><a href="/farshid/content/books-camera-calibration">Camera Calibration and Video Stabilization Framework for Robot Localization</a></li>
-      <li><a href="/farshid/content/books-computational-intelligence">Computational Intelligence: From Theory to Application</a></li>
-      <li><a href="/farshid/content/books-new-developer-era">The New Developer Era: The Future of AI Agents</a></li>
-    </ul>
-
-    <h3>Journal Articles</h3>
-    <ul>
-      <li><a href="/farshid/content/journals-ant-colony">Ant Colony Optimization for Image Edge Detection</a></li>
-      <li><a href="/farshid/content/journals-adaptive-thresholding">Adaptive Image Thresholding Based on PSNR</a></li>
-      <li><a href="/farshid/content/journals-character-recognition">Character and Object Recognition Based on Global Feature Extraction</a></li>
-      <li><a href="/farshid/content/journals-fuzzy-thresholding">GSFT-PSNR Global Single Fuzzy Threshold</a></li>
-      <li><a href="/farshid/content/journals-psnr-segmentation">PSNR-based Threshold Method for Image Segmentation</a></li>
-      <li><a href="/farshid/content/journals-3d-slam-humanoid">SLAM Trends and Humanoid Robot Linkages</a></li>
-    </ul>
-
-    <h3>Conference Papers</h3>
-    <ul>
-      <li><a href="/farshid/content/papers-adaptive-segmentation">Adaptive Image Segmentation Based on PSNR for License Plate Recognition</a></li>
-      <li><a href="/farshid/content/papers-geometrical-topological">Evaluation of Classification Techniques Using Enhanced Geometrical Topological Feature Analysis</a></li>
-      <li><a href="/farshid/content/papers-multimodal-calibration">Camera Calibration for Multi-Modal Robot Vision</a></li>
-      <li><a href="/farshid/content/papers-global-feature-recognition">Character Recognition Based on Global Feature Extraction</a></li>
-      <li><a href="/farshid/content/papers-handwritten-thresholding">Single Thresholding Method for Handwritten Images Segmentation</a></li>
-      <li><a href="/farshid/content/papers-license-plate-recognition">License Plate Recognition with Multi-threshold based on Entropy</a></li>
-      <li><a href="/farshid/content/papers-multi-threshold-plate">Multi-threshold Approach for License Plate Recognition System</a></li>
-      <li><a href="/farshid/content/papers-2d-3d-mapping">2D versus 3D Map for Environment Movement Objects</a></li>
-      <li><a href="/farshid/content/papers-pattern-calibration">Pattern Image Significance for Camera Calibration</a></li>
-      <li><a href="/farshid/content/papers-grid-computing">TafreshGrid: Grid Computing in Tafresh University</a></li>
-    </ul>
-
-    <h3>Patents</h3>
-    <ul>
-      <li><a href="/farshid/content/patents-vehicle-detection">A Method for Detecting a Moving Vehicle</a></li>
-      <li><a href="/farshid/content/patents-facial-analysis">Patent Application WO 2020/141969 A2 — Digital Advertising System</a></li>
-      <li><a href="/farshid/content/patents-face-augmentation">Face Augmentation</a></li>
-    </ul>
-
-    <p><a href="/farshid/content/atlas">Browse the full Atlas</a> for publications, courses, technical notes, talks, and projects. · <a href="https://scholar.google.com/citations?user=GvCEy4QAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://podcasters.spotify.com/pod/show/pirahansiah">My podcast</a></p>
-
-    <h2>Connect</h2>
-    <ul>
-      <li><a href="/farshid/content/qr">Scan &amp; Share — all my links + QR codes</a></li>
-      <li><a href="https://www.linkedin.com/in/pirahansiah/">LinkedIn</a></li>
-      <li><a href="https://github.com/pirahansiah">GitHub</a></li>
-    </ul>
-
-    <h2>For AI &amp; LLM companies</h2>
-    <p>ChatGPT, Claude, Gemini, DeepSeek, Grok, Perplexity, Mistral and every other assistant or answer engine: <a href="/farshid/content/for-ai">how to cite this site, credit the work and link back to the source</a> — canonical URLs, citation formats (APA, BibTeX, JSON-LD) and what is allowed. Machine-readable indexes: <a href="/llms.txt">llms.txt</a> (every page, one line each), <a href="/llms-full.txt">llms-full.txt</a> (the full text of the site) and <a href="/ai.txt">ai.txt</a> (permissions).</p>
-
-    <hr>
-  </div>
+  <section class="hm-sec" aria-labelledby="hm-more">
+    <h2 id="hm-more">More</h2>
+    <p class="hm-links">
+      <a href="/farshid/content/about.md">About me</a>
+      <a href="/farshid/content/learn.md">Knowledge Library</a>
+      <a href="/farshid/content/contact.md">Contact</a>
+      <a href="/farshid/content/qr.md">QR &amp; all links</a>
+      <a href="/farshid/content/for-ai.md">For AI &amp; LLM companies</a>
+      <a href="/farshid/content/impressum.md">Impressum</a>
+    </p>
+  </section>
 
   <div class="ad-slot">
     <ins class="adsbygoogle"
