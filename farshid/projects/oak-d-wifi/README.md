@@ -21,7 +21,7 @@ over SPI + 2.4 GHz Wi-Fi in Safari, and a combined RGB + depth dashboard.
 
 - **Full page** — [index.html](index.html): hardware, DepthAI 3.13 depth over USB, ESP32 bring-up, Wi-Fi join, end-to-end MJPEG stream, depth dashboard, gotchas, runbook, all source code, 8 cards.
 - **Code** — [code/](code/): `oak_depth_live.py`, `oak_depth_snapshot.py`, `oak_feeder_depth_server.py`, `oak_make_cards.py`, `oak_doc_assets.py`, `reflash_esp32.sh`, `idf_run.sh`, `setup_idf.sh`, `feeder_main.py`.
-- **Images** — [images/](images/): board photo from `a.DNG` (`hardware_photo.jpg`), dashboard screenshot (`dashboard.png` from `b.png`), RGB, depth, rectified left, stream frame.
+- **Images** — [images/](images/): board photo from `a.DNG` (`hardware_photo.jpg`), dashboard screenshot (`dashboard.png` from `b.png`), `depth_vis.png`, `depth16.png`, `depth_vis_raw.png`.
 - **X post cards** — [cards/](cards/): `x_post_01_cover.png` … `x_post_08_runbook.png` (1080×1350, 4 images per post, 2-post thread).
 - **Docs** — [docs/README.txt](docs/README.txt) (runbook text) and [docs/X_POST.md](docs/X_POST.md) (post copy + alt text).
 

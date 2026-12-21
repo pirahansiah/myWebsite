@@ -116,10 +116,7 @@ footer{margin-top:56px;border-top:1px solid var(--bd);padding-top:16px;font:13px
 </table>
 <div class="flow"><div class="fbox">Cameras ×3<small>IMX378 + 2× OV9282</small></div><div class="arr">→<span>MIPI</span></div><div class="fbox">Myriad X<small>DepthAI pipeline</small></div><div class="arr">→<span>SPI</span></div><div class="fbox">ESP32-WROOM-32D<small>HTTP MJPEG server</small></div></div>
 <p class="sub">The ESP32 is a blank-slate Wi-Fi modem: it does not see DepthAI streams by itself — firmware on it pulls frames from the Myriad X over SPI and serves them as MJPEG. Myriad X does vision, depth and MJPEG encode; the ESP32 is only the 2.4 GHz Wi-Fi + HTTP bridge to the network.</p>
-<div class="hero">
-<figure><img src="images/rgb.png" alt="Colour camera RGB still"><figcaption>COLOUR · CAM_A IMX378 640×360</figcaption></figure>
-<figure><img src="images/depth_vis.png" alt="Colourised depth map, Turbo"><figcaption>DEPTH · 320×200 · 16-bit mm · Turbo</figcaption></figure>
-</div>
+<figure class="shot"><img src="images/depth_vis.png" alt="Colourised depth map, Turbo"><figcaption>DEPTH · 320×200 · 16-bit mm · Turbo (CAM_A IMX378 RGB + rectified left were removed from this page)</figcaption></figure>
 </section>
 
 <section id="depth">
@@ -139,10 +136,6 @@ stereo = pipeline.create(dai.node.StereoDepth).build(
     size=(640, 400), fps=30)
 stereo.setLeftRightCheck(True); stereo.setSubpixel(True)
 q = stereo.depth.createOutputQueue(blocking=True)</code></pre>
-<div class="two">
-<figure class="shot"><img src="images/combo.png" alt="RGB and depth combo"><figcaption>RGB + depth + rectified left from the snapshot script</figcaption></figure>
-<figure class="shot"><img src="images/left.png" alt="Rectified left mono view"><figcaption>Rectified left (OV9282), 640×400</figcaption></figure>
-</div>
 <details class="code"><summary><span>oak_depth_live.py — live depth + RGB preview (DepthAI 3.13)</span><span class="dl">open file ↗</span></summary>
 <div class="codewrap"><a class="rawlink" href="code/oak_depth_live.py">code/oak_depth_live.py</a><pre><code>#!/usr/bin/env python3
 &quot;&quot;&quot;Live depth preview for the OAK-D WIFI (DepthAI 3.x).
@@ -427,7 +420,6 @@ HTTP/1.1 200 · multipart/x-mixed-replace; boundary=--jpgboundary</code></pre>
 <div class="box"><div class="lab">Throughput</div><div class="val">~400 KB/s</div><div class="sub">over 2.4 GHz</div></div>
 </div>
 <div class="two">
-<figure class="shot"><img src="images/wifi_stream.jpg" alt="Sample stream frame from a dim room"><figcaption>STREAM FRAME · DIM ROOM, LOW LIGHT</figcaption></figure>
 <figure class="shot"><img src="images/dashboard.png" alt="Live RGB + depth dashboard screenshot"><figcaption>LIVE DASHBOARD · RGB (ESP32) + DEPTH (MAC)</figcaption></figure>
 </div>
 <p class="sub">SPI is the bottleneck: keep <code>main.py</code> running. The multipart framing the ESP32 emits is <code>--jpgboundary</code> with <code>Content-type: image/jpeg</code> and <code>Content-length: 278463…279410</code>.</p>
@@ -756,7 +748,7 @@ bash ~/oak-depth/reflash_esp32.sh</code></pre>
 <li><b>index.html</b> — this full page (text + code + images)</li>
 <li><b>README.md / README.html</b> — project entry for the site atlas</li>
 <li><b>code/</b> — <a href="code/oak_depth_live.py">oak_depth_live.py</a>, <a href="code/oak_depth_snapshot.py">oak_depth_snapshot.py</a>, <a href="code/oak_feeder_depth_server.py">oak_feeder_depth_server.py</a>, <a href="code/oak_make_cards.py">oak_make_cards.py</a>, <a href="code/oak_doc_assets.py">oak_doc_assets.py</a>, <a href="code/reflash_esp32.sh">reflash_esp32.sh</a>, <a href="code/idf_run.sh">idf_run.sh</a>, <a href="code/setup_idf.sh">setup_idf.sh</a>, <a href="code/feeder_main.py">feeder_main.py</a></li>
-<li><b>images/</b> — <a href="images/hardware_photo.jpg">hardware_photo.jpg</a> (from a.DNG), <a href="images/dashboard.png">dashboard.png</a> (b.png), <a href="images/rgb.png">rgb.png</a>, <a href="images/depth_vis.png">depth_vis.png</a>, <a href="images/depth16.png">depth16.png</a>, <a href="images/left.png">left.png</a>, <a href="images/combo.png">combo.png</a>, <a href="images/wifi_stream.jpg">wifi_stream.jpg</a></li>
+<li><b>images/</b> — <a href="images/hardware_photo.jpg">hardware_photo.jpg</a> (from a.DNG), <a href="images/dashboard.png">dashboard.png</a> (b.png), <a href="images/depth_vis.png">depth_vis.png</a>, <a href="images/depth16.png">depth16.png</a>, <a href="images/depth_vis_raw.png">depth_vis_raw.png</a></li>
 <li><b>cards/</b> — x_post_01_cover.png … x_post_08_runbook.png (above)</li>
 <li><b>docs/</b> — <a href="docs/README.txt">README.txt</a> (full runbook text), <a href="docs/X_POST.md">X_POST.md</a> (post copy + alt text)</li>
 </ul>
