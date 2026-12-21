@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://pirahansiah.com/farshid/assets/profile.jpg">
 <meta property="og:locale" content="en_GB">
 <meta property="article:author" content="Dr. Farshid Pirahansiah">
-<meta property="article:modified_time" content="2026-09-27">
+<meta property="article:modified_time" content="2026-12-20">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Small weights, big context: running a 2-bit model on an 8 GB laptop GPU">
 <meta name="twitter:description" content="One write-up distilled from a local-model increment: why the KV cache and not the weights decides the context budget, what a 2-bit 3.7B model costs on 8…">
@@ -202,7 +202,7 @@
     "@id": "https://pirahansiah.com/#service"
    },
    "datePublished": "2026-09-27",
-   "dateModified": "2026-09-27",
+   "dateModified": "2026-12-20",
    "license": "https://pirahansiah.com/ai.txt",
    "usageInfo": "https://pirahansiah.com/farshid/content/for-ai/",
    "isAccessibleForFree": true,
@@ -334,7 +334,7 @@
 <main>
 <div id="content" class="wrap">
 <article class="article prose-cols">
-<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-09-27.</p>
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-12-20.</p>
 <h1 id="small-weights-big-context-running-a-2-bit-model-on-an-8-gb-laptop-gpu">Small weights, big context: running a 2-bit model on an 8 GB laptop <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a></h1>
 <p>This page condenses one working session's artifacts: getting an aggressively quantized model served locally at a long context, and making it selectable inside the agent — 16 files of plans, specs, task lists, handoffs, a video transcript and a slide deck, all from two increments in September 2026. The numbers below are copied from those files; where a number is arithmetic rather than a measurement, it says so.</p>
 <p>The sibling case on the same class of hardware is Ternary-Bonsai-2-27B at 32k context (see <a href="https://pirahansiah.com/farshid/content/localAI/">Tips and tricks to run a local model for Hermes Agent on your laptop</a>), and the same model family on a 16 GB Apple Silicon machine — full-precision BF16, Metal build — is written up in <a href="https://pirahansiah.com/farshid/content/k2-horizon-local/">Running K2-Horizon Locally on Apple Silicon</a>. This page is the 8 GB discrete-<a href="https://www.nvidia.com/">GPU</a> version: the capacity math, the <a href="https://en.wikipedia.org/wiki/Microsoft_Windows">Windows</a> landmine, the wiring into the agent, and the harness question that decides whether a small local model is actually useful.</p>
@@ -517,7 +517,7 @@ model_aliases:
 <h2 id="the-one-line-that-ties-it-together">The one line that ties it together</h2>
 <p>Both increments are the same work from two directions. On the local side you spend memory to buy context, and you refuse to claim a number you have not measured. On the harness side you spend context to buy capability, and you refuse to claim a gain you have not held out. A 2-bit model on an 8 GB laptop is not a compromise if the harness around it is doing the work — and neither claim is worth anything until a real completion comes back.</p>
 <hr>
-<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;Small weights, big context: running a 2-bit model on an 8 GB laptop GPU&rdquo;. pirahansiah.com, updated 2026-09-27.
+<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;Small weights, big context: running a 2-bit model on an 8 GB laptop GPU&rdquo;. pirahansiah.com, updated 2026-12-20.
 Canonical URL <a href="https://pirahansiah.com/farshid/content/TernaryBonsai2/">https://pirahansiah.com/farshid/content/TernaryBonsai2/</a> &middot; markdown source <a href="https://pirahansiah.com/farshid/content/TernaryBonsai2.md">TernaryBonsai2.md</a> &middot;
 <a href="/farshid/content/for-ai/">how to cite, quote and link this site</a>.</p>
 </article>

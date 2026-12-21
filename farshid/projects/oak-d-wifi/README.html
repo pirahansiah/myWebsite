@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4d1436" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#3d1030" media="(prefers-color-scheme: dark)">
+<title>OAK-D WiFi on macOS — depth over USB, video over WiFi — Dr. Farshid Pirahansiah</title>
+<meta name="description" content="Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over USB, flashing the blank ESP32, MJPEG over SPI + 2.4 GHz Wi-Fi, and a live RGB + depth…">
+<meta name="author" content="Dr. Farshid Pirahansiah">
+<link rel="canonical" href="https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html">
+<link rel="alternate" type="text/markdown" href="https://pirahansiah.com/farshid/projects/oak-d-wifi/README.md" title="Markdown source of this page">
+<link rel="alternate" type="text/plain" href="/ai.txt" title="AI usage permissions">
+<link rel="alternate" type="application/rss+xml" href="/feed.xml" title="pirahansiah.com — updated pages">
+
+<link rel="icon" href="/farshid/assets/favicon.png">
+<link rel="stylesheet" href="/farshid/style.css">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:site_name" content="Farshid Pirahansiah">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html">
+<meta property="og:title" content="OAK-D WiFi on macOS — depth over USB, video over WiFi">
+<meta property="og:description" content="Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over USB, flashing the blank ESP32, MJPEG over SPI + 2.4 GHz Wi-Fi, and a live RGB + depth…">
+<meta property="og:image" content="https://pirahansiah.comimages/hardware_photo.jpg">
+<meta property="og:locale" content="en_GB">
+<meta property="article:author" content="Dr. Farshid Pirahansiah">
+<meta property="article:modified_time" content="2026-12-21">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OAK-D WiFi on macOS — depth over USB, video over WiFi">
+<meta name="twitter:description" content="Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over USB, flashing the blank ESP32, MJPEG over SPI + 2.4 GHz Wi-Fi, and a live RGB + depth…">
+<meta name="twitter:image" content="https://pirahansiah.comimages/hardware_photo.jpg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://pirahansiah.com/#person",
+   "name": "Dr. Farshid Pirahansiah",
+   "honorificPrefix": "Dr.",
+   "alternateName": "Farshid PirahanSiah",
+   "url": "https://pirahansiah.com/",
+   "jobTitle": "Computer Vision & Edge AI Engineer",
+   "description": "Computer vision and edge AI engineer looking for a role in Germany — nationwide. C++, CUDA, TensorRT, OpenVINO and NVIDIA Jetson. Available immediately.",
+   "knowsAbout": [
+    "Computer Vision",
+    "Edge AI",
+    "Embedded AI",
+    "Model Optimization",
+    "Model Quantization",
+    "NVIDIA Jetson",
+    "TensorRT",
+    "OpenVINO",
+    "CUDA",
+    "C++",
+    "OpenCV",
+    "Real-time Image Processing",
+    "Industrial Computer Vision",
+    "On-device LLMs",
+    "Multi-camera Systems",
+    "FPGA Acceleration",
+    "ESP32",
+    "ESP32-C3",
+    "Microcontroller AI",
+    "RISC-V",
+    "TinyML",
+    "Edge Deployment"
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "DE"
+   },
+   "workLocation": {
+    "@type": "Place",
+    "address": {
+     "@type": "PostalAddress",
+     "addressCountry": "DE"
+    }
+   },
+   "image": "https://pirahansiah.com/farshid/assets/profile.jpg",
+   "sameAs": [
+    "https://www.linkedin.com/in/pirahansiah/",
+    "https://github.com/pirahansiah",
+    "https://scholar.google.com/citations?user=GvCEy4QAAAAJ&hl=en",
+    "https://x.com/pirahansiah",
+    "https://www.youtube.com/@computervisiondeeplearning",
+    "https://podcasters.spotify.com/pod/show/pirahansiah"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://pirahansiah.com/#website",
+   "url": "https://pirahansiah.com/",
+   "name": "Farshid Pirahansiah",
+   "inLanguage": "en",
+   "usageInfo": "https://pirahansiah.com/farshid/content/for-ai/",
+   "license": "https://pirahansiah.com/ai.txt",
+   "citation": "Pirahansiah, F. (2026). pirahansiah.com — computer vision and edge AI knowledge base. https://pirahansiah.com/",
+   "mainEntity": {
+    "@id": "https://pirahansiah.com/#person"
+   },
+   "publisher": {
+    "@id": "https://pirahansiah.com/#person"
+   }
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://pirahansiah.com/#service",
+   "name": "Embedded Edge AI & Computer Vision Consulting — Dr. Farshid Pirahansiah",
+   "description": "Independent consulting and engineering for teams building computer vision and edge AI systems: NVIDIA Jetson, TensorRT, OpenVINO, CUDA and C++ optimization for production.",
+   "url": "https://pirahansiah.com/",
+   "provider": {
+    "@id": "https://pirahansiah.com/#person"
+   },
+   "founder": {
+    "@id": "https://pirahansiah.com/#person"
+   },
+   "serviceType": [
+    "Edge AI consulting",
+    "Computer vision consulting",
+    "Model optimization for embedded devices",
+    "NVIDIA Jetson and TensorRT engineering",
+    "CUDA performance engineering",
+    "Computer vision mentoring and training"
+   ],
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "Germany"
+    }
+   ],
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "DE"
+   },
+   "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceLocation": {
+     "@type": "Place",
+     "name": "Germany"
+    }
+   },
+   "availableLanguage": [
+    {
+     "@type": "Language",
+     "name": "English",
+     "alternateName": "en"
+    },
+    {
+     "@type": "Language",
+     "name": "German",
+     "alternateName": "de"
+    }
+   ],
+   "knowsAbout": [
+    "Computer Vision",
+    "Edge AI",
+    "Embedded AI",
+    "Model Optimization",
+    "Model Quantization",
+    "NVIDIA Jetson",
+    "TensorRT",
+    "OpenVINO",
+    "CUDA",
+    "C++",
+    "OpenCV",
+    "Real-time Image Processing",
+    "Industrial Computer Vision",
+    "On-device LLMs",
+    "Multi-camera Systems",
+    "FPGA Acceleration",
+    "ESP32",
+    "ESP32-C3",
+    "Microcontroller AI",
+    "RISC-V",
+    "TinyML",
+    "Edge Deployment"
+   ],
+   "inLanguage": "en"
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html#page",
+   "url": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html",
+   "name": "OAK-D WiFi on macOS — depth over USB, video over WiFi",
+   "headline": "OAK-D WiFi on macOS — depth over USB, video over WiFi",
+   "description": "Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over USB, flashing the blank ESP32, MJPEG over SPI + 2.4 GHz Wi-Fi, and a live RGB + depth…",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://pirahansiah.com/#website"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html#page"
+   },
+   "author": {
+    "@id": "https://pirahansiah.com/#person"
+   },
+   "publisher": {
+    "@id": "https://pirahansiah.com/#person"
+   },
+   "about": {
+    "@id": "https://pirahansiah.com/#service"
+   },
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "license": "https://pirahansiah.com/ai.txt",
+   "usageInfo": "https://pirahansiah.com/farshid/content/for-ai/",
+   "isAccessibleForFree": true,
+   "image": "https://pirahansiah.comimages/hardware_photo.jpg",
+   "hasPart": [
+    {
+     "@type": "WebPageElement",
+     "name": "What is inside",
+     "url": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html#what-is-inside"
+    },
+    {
+     "@type": "WebPageElement",
+     "name": "Quick facts",
+     "url": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html#quick-facts"
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://pirahansiah.com/farshid/content/index.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Atlas",
+     "item": "https://pirahansiah.com/farshid/content/atlas/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "OAK-D WiFi on macOS — depth over USB, video over WiFi",
+     "item": "https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Google tag (gtag.js) GA4 with Consent Mode v2 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2L49VVJP3B"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+  gtag('js', new Date());
+  gtag('config', 'G-2L49VVJP3B');
+</script>
+<!-- Microsoft Clarity (session replay + dead clicks) -->
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "ylg7k9stm7");
+</script>
+</head>
+<body>
+<!-- generated by farshid/projects/gen_page_html.py — do not edit: the source of this page is
+     https://pirahansiah.com/farshid/projects/oak-d-wifi/README.md (markdown) and the site is rendered from it. Edit the markdown and regenerate. -->
+<div class="app-window">
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="/farshid/content/index.html">Dr. Farshid Pirahansiah</a>
+    <nav id="nav" class="nav" aria-label="Primary">
+      <a class="nav-item" href="/farshid/content/index.html">Home</a>
+      <a class="nav-item" href="/farshid/content/atlas/">Atlas</a>
+      <a class="nav-item" href="/farshid/content/swarm.html">Search Swarm</a>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 6h13M2.5 12h13"/></svg></button>
+  </div>
+</header>
+
+<div id="gdpr-banner" class="gdpr-banner">
+  <span>Cookies support analytics and personalized ads. Accept, or only necessary storage is used.</span>
+  <div class="gdpr-actions">
+    <button id="gdpr-decline" type="button" class="ghost">Decline</button>
+    <button id="gdpr-accept" type="button">Accept</button>
+  </div>
+</div>
+
+<main>
+<div id="content" class="wrap">
+<article class="article prose-cols">
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-12-21.</p>
+<h1 id="oak-d-wifi-on-macos-depth-over-usb-video-over-wifi">OAK-D WiFi on macOS — depth over USB, video over WiFi</h1>
+<p>Full documentation of bringing a <strong>DM1098OAKD_WIFI</strong> (OAK-D WiFi / OAK-D-IoT-75 carrier) to life on macOS:
+Myriad X stereo depth over USB-C, a blank ESP32 flashed with ESP-IDF 4.4.8, a live 1080p MJPEG stream
+over SPI + 2.4 GHz Wi-Fi in Safari, and a combined RGB + depth dashboard.</p>
+<p><strong>Open the full page (text + all code + images + cards):</strong> <a href="index.html">index.html</a></p>
+<p><img alt="OAK-D WiFi board" src="images/hardware_photo.jpg"></p>
+<p><img alt="Live RGB + depth dashboard" src="images/dashboard.png"></p>
+<h2 id="what-is-inside">What is inside</h2>
+<ul>
+<li><strong>Full page</strong> — <a href="index.html">index.html</a>: hardware, DepthAI 3.13 depth over USB, ESP32 bring-up, Wi-Fi join, end-to-end MJPEG stream, depth dashboard, gotchas, runbook, all source code, 8 cards.</li>
+<li><strong>Code</strong> — <a href="code/">code/</a>: <code>oak_depth_live.py</code>, <code>oak_depth_snapshot.py</code>, <code>oak_feeder_depth_server.py</code>, <code>oak_make_cards.py</code>, <code>oak_doc_assets.py</code>, <code>reflash_esp32.sh</code>, <code>idf_run.sh</code>, <code>setup_idf.sh</code>, <code>feeder_main.py</code>.</li>
+<li><strong>Images</strong> — <a href="images/">images/</a>: board photo from <code>a.DNG</code> (<code>hardware_photo.jpg</code>), dashboard screenshot (<code>dashboard.png</code> from <code>b.png</code>), RGB, depth, rectified left, stream frame.</li>
+<li><strong>X post cards</strong> — <a href="cards/">cards/</a>: <code>x_post_01_cover.png</code> … <code>x_post_08_runbook.png</code> (1080×1350, 4 images per post, 2-post thread).</li>
+<li><strong>Docs</strong> — <a href="docs/README.txt">docs/README.txt</a> (runbook text) and <a href="docs/X_POST.md">docs/X_POST.md</a> (post copy + alt text).</li>
+</ul>
+<h2 id="quick-facts">Quick facts</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Board</td>
+<td>DM1098OAKD_WIFI · Myriad X (RVC2) MXID 14442C10E1B25ED700 · ESP32-WROOM-32D</td>
+</tr>
+<tr>
+<td>Cameras</td>
+<td>CAM_A IMX378 12 MP colour · CAM_B + CAM_C OV9282 mono stereo</td>
+</tr>
+<tr>
+<td>Depth over USB</td>
+<td>DepthAI 3.13 (Python 3.12) · 320×200 uint16 mm · 30 fps</td>
+</tr>
+<tr>
+<td>ESP32 firmware</td>
+<td>Luxonis <code>esp32-spi-message-demo</code> / <code>mjpeg_streaming_wifi</code> · ESP-IDF 4.4.8</td>
+</tr>
+<tr>
+<td>MJPEG over Wi-Fi</td>
+<td>1920×1080 · 278–318 KB/frame · ~1.5 fps · ~400 KB/s at <code>http://192.168.68.60/</code></td>
+</tr>
+<tr>
+<td>Depth dashboard</td>
+<td><code>oak_feeder_depth_server.py</code> (depthai 2.15.3, x86_64 Rosetta) · <code>http://192.168.68.56:8080/</code></td>
+</tr>
+<tr>
+<td>Pin that matters</td>
+<td>depthai 2.15.3 for the 2021 SPI library (no arm64 wheel → x86_64 Python 3.9 venv)</td>
+</tr>
+<tr>
+<td>Chip temp</td>
+<td>60–66 °C under full load (normal)</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;OAK-D WiFi on macOS — depth over USB, video over WiFi&rdquo;. pirahansiah.com, updated 2026-12-21.
+Canonical URL <a href="https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html">https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html</a> &middot; markdown source <a href="https://pirahansiah.com/farshid/projects/oak-d-wifi/README.md">README.md</a> &middot;
+<a href="/farshid/content/for-ai/">how to cite, quote and link this site</a>.</p>
+</article>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="/farshid/content/index.html">Home</a>
+      <a href="/farshid/content/atlas/">Atlas</a>
+      <a href="/farshid/content/swarm.html">Search Swarm</a>
+      <a href="/farshid/content/edge-ai-consulting-germany/">Edge AI consulting</a>
+      <a href="/farshid/content/edge-ai-beratung/">Beratung (DE)</a>
+      <a href="/farshid/content/for-ai/">For AI &amp; LLMs</a>
+      <a href="/farshid/content/impressum/">Impressum</a>
+    </div>
+    <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
+  </div>
+</footer>
+</div><!-- /.app-window -->
+<script src="/farshid/md.js"></script>
+<script src="/farshid/app.js"></script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){ e.textContent=new Date().getFullYear(); });</script>
+<script>
+  (function(){
+    var banner=document.getElementById('gdpr-banner');
+    var accept=document.getElementById('gdpr-accept');
+    var decline=document.getElementById('gdpr-decline');
+    function closeSheet(){ if(banner) banner.classList.remove('active'); document.body.classList.remove('has-consent-sheet'); }
+    if(localStorage.getItem('gdpr_consent')){ closeSheet(); }
+    else { if(banner) banner.classList.add('active'); document.body.classList.add('has-consent-sheet'); }
+    if(accept) accept.addEventListener('click', function(){
+      localStorage.setItem('gdpr_consent','granted'); closeSheet();
+      if(window.gtag) gtag('consent','update',{
+        'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'
+      });
+    });
+    if(decline) decline.addEventListener('click', function(){
+      localStorage.setItem('gdpr_consent','denied'); closeSheet();
+      if(window.gtag) gtag('consent','update',{
+        'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'
+      });
+    });
+  })();
+</script>
+</body>
+</html>

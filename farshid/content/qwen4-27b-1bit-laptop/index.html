@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://pirahansiah.com/farshid/assets/profile.jpg">
 <meta property="og:locale" content="en_GB">
 <meta property="article:author" content="Dr. Farshid Pirahansiah">
-<meta property="article:modified_time" content="2026-11-09">
+<meta property="article:modified_time" content="2026-12-20">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Qwen4-27B at 1 bit and 64k context: the laptop rig">
 <meta name="twitter:description" content="Running a 27B dense model on an 8 GB RTX 5060 laptop: 1-bit weights, a 64k KV cache that has to live partly outside the card, the llama-server flags that…">
@@ -202,7 +202,7 @@
     "@id": "https://pirahansiah.com/#service"
    },
    "datePublished": "2026-11-09",
-   "dateModified": "2026-11-09",
+   "dateModified": "2026-12-20",
    "license": "https://pirahansiah.com/ai.txt",
    "usageInfo": "https://pirahansiah.com/farshid/content/for-ai/",
    "isAccessibleForFree": true,
@@ -331,7 +331,7 @@
 <main>
 <div id="content" class="wrap">
 <article class="article prose-cols">
-<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-11-09.</p>
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-12-20.</p>
 <h1 id="qwen4-27b-at-1-bit-and-64k-context-the-laptop-rig"><a href="https://en.wikipedia.org/wiki/Qwen">Qwen4-27B</a> at 1 bit and 64k context: the laptop rig</h1>
 <p>A 27B dense model used to mean a 16 GB card at 4 bits, or a 57 GB download at BF16. At ~1.56 bits per weight the same model is a 5.8 GB file, which is the first time it has fit inside the 8 GB of an RTX 5060 Laptop. That is the whole trick on this machine: the weights stop being the problem, and the context window becomes the only thing left to budget.</p>
 <p>This page is the configuration I run on the laptop — an AMD Ryzen AI 7 450 with 32 GB of RAM, a 1 TB SSD and an RTX 5060 8 GB — with <a href="https://hermes-agent.nousresearch.com/docs">Hermes Agent</a> pointed at it as a local model, 65536 tokens of context, and no cloud key in the loop.</p>
@@ -516,7 +516,7 @@ model_aliases:
 <h2 id="one-line">One line</h2>
 <p>A 1-bit 27B plus a q4_0 KV cache at 64k, split 46/64 layers across 8 GB of VRAM and 32 GB of RAM, gives Hermes Agent a fully local 27B-class model on a laptop — around 8–14 tokens per second, with the first turn of a session paying for the prefill and every later turn paying only for the answer.</p>
 <hr>
-<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;Qwen4-27B at 1 bit and 64k context: the laptop rig&rdquo;. pirahansiah.com, updated 2026-11-09.
+<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;Qwen4-27B at 1 bit and 64k context: the laptop rig&rdquo;. pirahansiah.com, updated 2026-12-20.
 Canonical URL <a href="https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop/">https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop/</a> &middot; markdown source <a href="https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop.md">qwen4-27b-1bit-laptop.md</a> &middot;
 <a href="/farshid/content/for-ai/">how to cite, quote and link this site</a>.</p>
 </article>

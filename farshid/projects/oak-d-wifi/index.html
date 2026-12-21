@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OAK-D WiFi on macOS — full setup log (depth over USB, MJPEG over WiFi)</title>
+<meta name="description" content="Full setup log of a DM1098OAKD_WIFI (OAK-D WiFi / OAK-D-IoT-75) on macOS: DepthAI depth over USB, flashing the blank ESP32 with ESP-IDF 4.4.8, MJPEG over SPI + 2.4 GHz WiFi, and a live RGB + depth dashboard. Code, commands, numbers and 8 X post cards.">
+<meta name="author" content="Dr. Farshid Pirahansiah">
+<style>
+:root{--bg:#0a0d12;--panel:#101721;--panel2:#0d141d;--bd:#1f2a3a;--tx:#e8eef7;--mut:#8fa0b5;--faint:#5c6a7e;--cy:#38bdf8;--gr:#34d399;--am:#fbbf24;--or:#fb923c;--rd:#f87171;--vi:#a78bfa}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px 80px}
+header.top{padding:34px 0 8px;border-bottom:1px solid var(--bd);margin-bottom:26px}
+.kick{font:700 13px Menlo,monospace;letter-spacing:.14em;color:var(--cy)}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.08;margin:12px 0 14px;letter-spacing:-.02em}
+.lede{color:var(--mut);font-size:19px;max-width:860px;margin:0 0 16px}
+.meta{font:13px Menlo,monospace;color:var(--faint);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.chip{font:700 13px Menlo,monospace;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--panel);color:var(--mut)}
+.chip b{color:var(--tx)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
+.hero figure{margin:0;background:var(--panel);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+.hero img{display:block;width:100%;height:100%;max-height:420px;object-fit:contain;background:#000}
+.hero figcaption{padding:9px 13px;font:12px Menlo,monospace;color:var(--faint);border-top:1px solid var(--bd)}
+nav.toc{background:var(--panel2);border:1px solid var(--bd);border-radius:14px;padding:14px 18px;margin:22px 0 34px}
+nav.toc ol{margin:0;padding-left:20px;columns:2;column-gap:34px}
+nav.toc li{margin:3px 0} nav.toc a{color:var(--mut);text-decoration:none} nav.toc a:hover{color:var(--cy)}
+section{margin:40px 0 0;scroll-margin-top:16px}
+h2{font-size:29px;letter-spacing:-.01em;margin:0 0 6px}
+h2 .n{font:700 14px Menlo,monospace;color:var(--cy);margin-right:10px;vertical-align:3px}
+h3{font-size:19px;margin:0 0 6px}
+p{margin:8px 0} p.sub{color:var(--mut)}
+.sec-kick{font:700 12px Menlo,monospace;letter-spacing:.12em;color:var(--faint);text-transform:uppercase;margin-bottom:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.box{background:var(--panel);border:1px solid var(--bd);border-radius:13px;padding:14px 16px}
+.box .lab{font:700 12px Menlo,monospace;color:var(--faint);letter-spacing:.08em;text-transform:uppercase}
+.box .val{font-size:23px;font-weight:700;margin:4px 0 2px} .box .sub{color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--bd);border-radius:13px;overflow:hidden;margin:14px 0}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--bd);vertical-align:top;font-size:15px}
+th{font:700 12px Menlo,monospace;color:var(--faint);letter-spacing:.08em;text-transform:uppercase}
+tr:last-child td{border-bottom:0} td:first-child{white-space:nowrap;color:var(--mut);font-family:Menlo,monospace;font-size:13px}
+pre{margin:0;overflow:auto;padding:14px 16px;background:#0b111a;border:1px solid var(--bd);border-radius:11px;font:13.5px/1.55 Menlo,monospace;color:#dbe7f3}
+pre.term{margin:12px 0}
+code{font-family:Menlo,monospace}
+figure.shot{margin:16px 0;background:var(--panel);border:1px solid var(--bd);border-radius:14px;overflow:hidden}
+figure.shot img{display:block;width:100%;height:auto}
+figure.shot figcaption{padding:9px 13px;font:12px Menlo,monospace;color:var(--faint);border-top:1px solid var(--bd)}
+.two img.shotimg,.three img{display:block;width:100%;border-radius:12px;border:1px solid var(--bd)}
+details.code{margin:12px 0;background:var(--panel);border:1px solid var(--bd);border-radius:13px;overflow:hidden}
+details.code summary{cursor:pointer;padding:13px 16px;font:700 14px Menlo,monospace;color:var(--tx);display:flex;justify-content:space-between;gap:12px;list-style:none}
+details.code summary::-webkit-details-marker{display:none}
+details.code summary .dl{color:var(--faint);font-weight:400}
+details.code[open] summary{border-bottom:1px solid var(--bd)}
+.codewrap{position:relative} .rawlink{position:absolute;top:8px;right:12px;font:12px Menlo,monospace;color:var(--cy);text-decoration:none;opacity:.85}
+details.code pre{border:0;border-radius:0;max-height:620px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0}
+.fbox{background:var(--panel);border:1px solid var(--bd);border-radius:11px;padding:9px 13px;font:700 14px Menlo,monospace}
+.fbox small{display:block;font-weight:400;color:var(--mut);font-size:12px}
+.arr{color:var(--faint);font-size:20px} .arr span{display:block;font:11px Menlo,monospace;color:var(--faint);text-align:center}
+.gotchas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.gotchas .g{background:var(--panel);border:1px solid var(--bd);border-left:3px solid var(--am);border-radius:11px;padding:12px 15px}
+.gotchas .g p{color:var(--mut);font-size:14.5px;margin:4px 0 0}
+.gotchas .g h3{font-size:17px}
+ul.clean{margin:10px 0;padding-left:22px;color:var(--mut)} ul.clean li{margin:5px 0} ul.clean b{color:var(--tx)}
+a{color:var(--cy)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.gal .card{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--bd);border-radius:12px;overflow:hidden}
+.gal .card img{display:block;width:100%;height:auto}
+.gal .card span{display:block;padding:8px 10px;font:12px Menlo,monospace;color:var(--mut)}
+footer{margin-top:56px;border-top:1px solid var(--bd);padding-top:16px;font:13px Menlo,monospace;color:var(--faint);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.hero,.two,.three,.four,.gotchas{grid-template-columns:1fr} .gal{grid-template-columns:1fr 1fr} nav.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="kick">HARDWARE LOG · 21 DEC 2026 · macOS</div>
+  <h1>OAK-D WiFi: depth over USB, video over WiFi.</h1>
+  <p class="lede">Bringing a <b>DM1098OAKD_WIFI</b> (OAK-D WiFi / OAK-D-IoT-75 carrier) to life on macOS — Myriad X stereo depth, a blank ESP32, a live MJPEG stream in Safari, and a combined RGB + depth dashboard. Full text, code, commands, numbers and the eight X post cards are on this page.</p>
+  <div class="meta">DM1098OAKD_WIFI · MXID 14442C10E1B25ED700 · Myriad X (RVC2) + ESP32-WROOM-32D</div>
+  <div class="chips"><span class="chip">MJPEG <b>1920×1080</b></span><span class="chip"><b>~1.5 fps</b> over SPI</span><span class="chip"><b>2.4 GHz</b> Wi-Fi</span><span class="chip">Depth <b>30 fps</b> over USB</span></div>
+  <div class="hero">
+    <figure><img src="images/hardware_photo.jpg" alt="Photo of the green OAK-D WiFi board on a desk with USB cables"><figcaption>THE BOARD · DM1098OAKD_WIFI · IMX378 + 2× OV9282 + ESP32-WROOM-32D (from a.DNG)</figcaption></figure>
+    <figure><img src="images/dashboard.png" alt="Live dashboard screenshot: RGB from ESP32 and colourised depth from the Mac"><figcaption>LIVE DASHBOARD · ESP32 RGB + MAC DEPTH (b.png, http://192.168.68.56:8080/)</figcaption></figure>
+  </div>
+</header>
+
+<nav class="toc"><ol>
+<li><a href="#hardware">What's on the board</a></li>
+<li><a href="#depth">Depth over USB (DepthAI 3.13)</a></li>
+<li><a href="#esp32">The Wi-Fi chip shipped blank</a></li>
+<li><a href="#wifi">2.4 GHz Wi-Fi join</a></li>
+<li><a href="#stream">End-to-end MJPEG over SPI</a></li>
+<li><a href="#dashboard">Depth over Wi-Fi dashboard</a></li>
+<li><a href="#gotchas">Things that cost time</a></li>
+<li><a href="#runbook">Runbook</a></li>
+<li><a href="#cards">X post cards (8 × 1080×1350)</a></li>
+<li><a href="#files">All files in this folder</a></li>
+</ol></nav>
+
+<section id="hardware">
+<div class="sec-kick">01 · Hardware</div>
+<h2>What's on the board</h2>
+<p class="sub">Product string DM1098OAKD_WIFI — the OAK-D WiFi carrier for the OAK-D-IoT-75. Two processors, two USB ports, three cameras.</p>
+<table>
+<tr><th>Part</th><th>Detail</th></tr>
+<tr><td>Board</td><td>DM1098OAKD_WIFI (OAK-D WiFi / OAK-D-IoT-75 carrier)</td></tr>
+<tr><td>VPU</td><td>Movidius Myriad X (RVC2) · USB-C 3.1 Gen1, SuperSpeed 5 Gbps · MXID 14442C10E1B25ED700</td></tr>
+<tr><td>Colour</td><td>CAM_A · Sony IMX378 12 MP, rolling shutter, autofocus</td></tr>
+<tr><td>Stereo</td><td>CAM_B + CAM_C · 2× OmniVision OV9282 mono, global shutter</td></tr>
+<tr><td>Wireless</td><td>ESP32-WROOM-32D · 2.4 GHz 802.11 b/g/n · SPI/QSPI to the Myriad X (MAC 98:cd:ac:9c:7d:f0)</td></tr>
+<tr><td>Debug</td><td>micro-USB → ESP32 UART bridge (/dev/cu.usbserial-150 on macOS), 115200 baud</td></tr>
+</table>
+<div class="flow"><div class="fbox">Cameras ×3<small>IMX378 + 2× OV9282</small></div><div class="arr">→<span>MIPI</span></div><div class="fbox">Myriad X<small>DepthAI pipeline</small></div><div class="arr">→<span>SPI</span></div><div class="fbox">ESP32-WROOM-32D<small>HTTP MJPEG server</small></div></div>
+<p class="sub">The ESP32 is a blank-slate Wi-Fi modem: it does not see DepthAI streams by itself — firmware on it pulls frames from the Myriad X over SPI and serves them as MJPEG. Myriad X does vision, depth and MJPEG encode; the ESP32 is only the 2.4 GHz Wi-Fi + HTTP bridge to the network.</p>
+<div class="hero">
+<figure><img src="images/rgb.png" alt="Colour camera RGB still"><figcaption>COLOUR · CAM_A IMX378 640×360</figcaption></figure>
+<figure><img src="images/depth_vis.png" alt="Colourised depth map, Turbo"><figcaption>DEPTH · 320×200 · 16-bit mm · Turbo</figcaption></figure>
+</div>
+</section>
+
+<section id="depth">
+<div class="sec-kick">02 · Depth over USB</div>
+<h2>Depth works out of the box</h2>
+<p class="sub">DepthAI 3.13 (Python 3.12 venv) opens the device and the new node API gives stereo depth directly — no ESP32 involved. Same pipeline feeds <b>oak_depth_live.py</b> (live preview: RGB, depth, rectified left) and <b>oak_depth_snapshot.py</b> (one-shot 16-bit PNGs in millimetres, colourised depth, rectified left).</p>
+<div class="four">
+<div class="box"><div class="lab">Rate</div><div class="val">30.0 fps</div><div class="sub">measured (stereo + RGB)</div></div>
+<div class="box"><div class="lab">Depth out</div><div class="val">320×200</div><div class="sub">requested 640×400 · uint16 mm, 0 = no match</div></div>
+<div class="box"><div class="lab">Snapshot</div><div class="val">25.2% valid</div><div class="sub">median 2075 mm on the captured scene</div></div>
+<div class="box"><div class="lab">Rectified</div><div class="val">640×400</div><div class="sub">left mono view</div></div>
+</div>
+<pre class="term"><code>pipeline = dai.Pipeline()
+stereo = pipeline.create(dai.node.StereoDepth).build(
+    autoCreateCameras=True,
+    presetMode=dai.node.StereoDepth.PresetMode.HIGH_DETAIL,
+    size=(640, 400), fps=30)
+stereo.setLeftRightCheck(True); stereo.setSubpixel(True)
+q = stereo.depth.createOutputQueue(blocking=True)</code></pre>
+<div class="two">
+<figure class="shot"><img src="images/combo.png" alt="RGB and depth combo"><figcaption>RGB + depth + rectified left from the snapshot script</figcaption></figure>
+<figure class="shot"><img src="images/left.png" alt="Rectified left mono view"><figcaption>Rectified left (OV9282), 640×400</figcaption></figure>
+</div>
+<details class="code"><summary><span>oak_depth_live.py — live depth + RGB preview (DepthAI 3.13)</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/oak_depth_live.py">code/oak_depth_live.py</a><pre><code>#!/usr/bin/env python3
+&quot;&quot;&quot;Live depth preview for the OAK-D WIFI (DepthAI 3.x).
+
+Keys in the window: q / Esc = quit, s = save snapshot, r = cycle colour range.
+&quot;&quot;&quot;
+import argparse, os, time
+import numpy as np
+import cv2
+import depthai as dai
+
+ap = argparse.ArgumentParser()
+ap.add_argument(&quot;--out&quot;, default=os.path.expanduser(&quot;~/oak-depth/snapshots&quot;))
+ap.add_argument(&quot;--preset&quot;, default=&quot;HIGH_DETAIL&quot;)
+ap.add_argument(&quot;--size&quot;, default=&quot;640x400&quot;)
+ap.add_argument(&quot;--rgb&quot;, action=&quot;store_true&quot;, help=&quot;also stream CAM_A colour (heavier on USB power)&quot;)
+ap.add_argument(&quot;--max-frames&quot;, type=int, default=0, help=&quot;auto-quit after N frames (0 = run until q)&quot;)
+ap.add_argument(&quot;--rotate&quot;, type=int, default=180, choices=[0, 90, 180, 270], help=&quot;rotate display 180 when the board sits upside-down on the desk&quot;)
+args = ap.parse_args()
+os.makedirs(args.out, exist_ok=True)
+W, H = (int(v) for v in args.size.lower().split(&quot;x&quot;))
+
+pipeline = dai.Pipeline()
+stereo = pipeline.create(dai.node.StereoDepth).build(
+    autoCreateCameras=True,
+    presetMode=getattr(dai.node.StereoDepth.PresetMode, args.preset),
+    size=(W, H),
+    fps=30,
+)
+stereo.setLeftRightCheck(True)
+stereo.setSubpixel(True)
+
+q_depth = stereo.depth.createOutputQueue(maxSize=4, blocking=True)
+q_left = stereo.rectifiedLeft.createOutputQueue(maxSize=4, blocking=True)
+q_rgb = None
+if args.rgb:
+    camA = pipeline.create(dai.node.Camera).build(dai.CameraBoardSocket.CAM_A)
+    rgbOut = camA.requestOutput((640, 360), dai.ImgFrame.Type.BGR888p)
+    q_rgb = rgbOut.createOutputQueue(maxSize=4, blocking=True)
+
+RANGES = [(300, 5000), (300, 2500), (300, 10000), (100, 2000)]
+rng_i = 0
+windows_ready = False
+ts = time.time()
+frames = 0
+total = 0
+fps = 0.0
+
+def rot(img):
+    if args.rotate == 180:
+        return cv2.rotate(img, cv2.ROTATE_180)
+    if args.rotate == 90:
+        return cv2.rotate(img, cv2.ROTATE_90_CLOCKWISE)
+    if args.rotate == 270:
+        return cv2.rotate(img, cv2.ROTATE_90_COUNTERCLOCKWISE)
+    return img
+
+
+pipeline.start()
+try:
+    while True:
+        depth_img = q_depth.get()
+        depth = rot(depth_img.getCvFrame())
+        left = rot(q_left.get().getCvFrame())
+        rgb = rot(q_rgb.get().getCvFrame()) if q_rgb is not None else None
+        frames += 1
+        total += 1
+        if time.time() - ts &gt;= 1.0:
+            fps, frames, ts = frames / (time.time() - ts), 0, time.time()
+
+        lo, hi = RANGES[rng_i]
+        norm = np.clip((depth.astype(np.float32) - lo) / (hi - lo), 0, 1)
+        vis = cv2.applyColorMap((norm * 255).astype(np.uint8), cv2.COLORMAP_TURBO)
+        vis[depth == 0] = (0, 0, 0)
+        h, w = depth.shape
+        cd = int(depth[h // 2, w // 2])
+        cv2.drawMarker(vis, (w // 2, h // 2), (255, 255, 255), cv2.MARKER_CROSS, 18, 1)
+        cv2.putText(vis, f&quot;center {cd} mm  {int(lo)}-{int(hi)} mm  {fps:.1f} fps&quot;, (10, 24),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1, cv2.LINE_AA)
+        if not windows_ready:
+            cv2.namedWindow(&quot;OAK depth (mm, Turbo)&quot;, cv2.WINDOW_AUTOSIZE)
+            cv2.namedWindow(&quot;OAK left rectified&quot;, cv2.WINDOW_AUTOSIZE)
+            if rgb is not None:
+                cv2.namedWindow(&quot;OAK RGB&quot;, cv2.WINDOW_AUTOSIZE)
+            cv2.moveWindow(&quot;OAK RGB&quot;, 40, 80)
+            cv2.moveWindow(&quot;OAK depth (mm, Turbo)&quot;, 720, 80)
+            cv2.moveWindow(&quot;OAK left rectified&quot;, 720, 500)
+            for _n in (&quot;OAK depth (mm, Turbo)&quot;, &quot;OAK left rectified&quot;, &quot;OAK RGB&quot;):
+                try:
+                    cv2.setWindowProperty(_n, cv2.WND_PROP_TOPMOST, 1)
+                except Exception:
+                    pass
+            windows_ready = True
+        cv2.imshow(&quot;OAK depth (mm, Turbo)&quot;, vis)
+        cv2.imshow(&quot;OAK left rectified&quot;, left)
+        if rgb is not None:
+            cv2.imshow(&quot;OAK RGB&quot;, rgb)
+
+        key = cv2.waitKey(1) &amp; 0xFF
+        if key in (ord(&quot;q&quot;), 27):
+            break
+        if key == ord(&quot;r&quot;):
+            rng_i = (rng_i + 1) % len(RANGES)
+        if key == ord(&quot;s&quot;):
+            now = time.strftime(&quot;%Y%m%d-%H%M%S&quot;)
+            cv2.imwrite(os.path.join(args.out, f&quot;depth_raw_{now}.png&quot;), depth)
+            cv2.imwrite(os.path.join(args.out, f&quot;depth_vis_{now}.png&quot;), vis)
+            print(&quot;snapshot saved&quot;, now)
+        if args.max_frames and total &gt;= args.max_frames:
+            break
+finally:
+    cv2.destroyAllWindows()
+    pipeline.stop()
+</code></pre></div></details>
+<details class="code"><summary><span>oak_depth_snapshot.py — one-shot 16-bit depth PNGs (DepthAI 3.13)</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/oak_depth_snapshot.py">code/oak_depth_snapshot.py</a><pre><code>#!/usr/bin/env python3
+&quot;&quot;&quot;Grab a depth snapshot (+ colour + rectified left view) from the OAK-D WIFI.&quot;&quot;&quot;
+import argparse, os, time
+import numpy as np
+import cv2
+import depthai as dai
+
+ap = argparse.ArgumentParser()
+ap.add_argument(&quot;--out&quot;, default=os.path.expanduser(&quot;~/oak-depth/snapshots&quot;))
+ap.add_argument(&quot;--preset&quot;, default=&quot;HIGH_DETAIL&quot;)
+ap.add_argument(&quot;--size&quot;, default=&quot;640x400&quot;)
+ap.add_argument(&quot;--frames&quot;, type=int, default=90, help=&quot;frames to stream for auto-exposure warm-up&quot;)
+ap.add_argument(&quot;--rgb&quot;, action=&quot;store_true&quot;, help=&quot;also stream CAM_A colour + align depth (heavier; can crash on weak USB power)&quot;)
+args = ap.parse_args()
+os.makedirs(args.out, exist_ok=True)
+W, H = (int(v) for v in args.size.lower().split(&quot;x&quot;))
+
+pipeline = dai.Pipeline()
+stereo = pipeline.create(dai.node.StereoDepth).build(
+    autoCreateCameras=True,
+    presetMode=getattr(dai.node.StereoDepth.PresetMode, args.preset),
+    size=(W, H),
+    fps=30,
+)
+stereo.setLeftRightCheck(True)
+stereo.setSubpixel(True)
+
+rgbOut = None
+if args.rgb:
+    camA = pipeline.create(dai.node.Camera).build(dai.CameraBoardSocket.CAM_A)
+    rgbOut = camA.requestOutput((1280, 720), dai.ImgFrame.Type.BGR888p)
+    stereo.setDepthAlign(dai.CameraBoardSocket.CAM_A)
+
+q_depth = stereo.depth.createOutputQueue(maxSize=4, blocking=True)
+q_left = stereo.rectifiedLeft.createOutputQueue(maxSize=4, blocking=True)
+q_rgb = rgbOut.createOutputQueue(maxSize=4, blocking=True) if rgbOut is not None else None
+
+pipeline.start()
+try:
+    depth = left = rgb = None
+    t0 = time.time()
+    for i in range(args.frames):
+        depth = q_depth.get().getCvFrame().copy()
+        left = q_left.get().getCvFrame().copy()
+        if q_rgb is not None:
+            rgb = q_rgb.get().getCvFrame().copy()
+    fps = args.frames / (time.time() - t0)
+    print(f&quot;streamed {args.frames} frames in {time.time()-t0:.1f}s (~{fps:.1f} fps)&quot;)
+    print(&quot;frame shapes: depth&quot;, depth.shape, &quot;left&quot;, left.shape, &quot;rgb&quot;, None if rgb is None else rgb.shape)
+
+    valid = depth[depth &gt; 0]
+    print(f&quot;depth: valid={valid.size}/{depth.size} ({100*valid.size/depth.size:.1f}%) dtype={depth.dtype}&quot;)
+    if valid.size:
+        print(f&quot;depth mm: min={valid.min()} p5={np.percentile(valid,5):.0f} median={np.median(valid):.0f} p95={np.percentile(valid,95):.0f} max={valid.max()}&quot;)
+    h, w = depth.shape
+    print(f&quot;center depth: {int(depth[h//2, w//2])} mm&quot;)
+
+    ts = time.strftime(&quot;%Y%m%d-%H%M%S&quot;)
+    raw_path = os.path.join(args.out, f&quot;depth_raw_{ts}.png&quot;)
+    cv2.imwrite(raw_path, depth)  # 16-bit millimetres
+
+    lo, hi = 300.0, 5000.0
+    norm = np.clip((depth.astype(np.float32) - lo) / (hi - lo), 0, 1)
+    vis = cv2.applyColorMap((norm * 255).astype(np.uint8), cv2.COLORMAP_TURBO)
+    vis[depth == 0] = (0, 0, 0)
+    cd = int(depth[h // 2, w // 2])
+    cv2.drawMarker(vis, (w // 2, h // 2), (255, 255, 255), cv2.MARKER_CROSS, 18, 1)
+    cv2.putText(vis, f&quot;center {cd} mm&quot;, (12, 28), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
+    cv2.putText(vis, f&quot;window {int(lo)}-{int(hi)} mm&quot;, (12, h - 12), cv2.FONT_HERSHEY_SIMPLEX, 0.5, (255, 255, 255), 1)
+    vis_path = os.path.join(args.out, f&quot;depth_vis_{ts}.png&quot;)
+    cv2.imwrite(vis_path, vis)
+
+    left_path = os.path.join(args.out, f&quot;left_rect_{ts}.png&quot;)
+    cv2.imwrite(left_path, left)
+    saved = [raw_path, vis_path, left_path]
+    if rgb is not None:
+        rgb_path = os.path.join(args.out, f&quot;rgb_{ts}.png&quot;)
+        cv2.imwrite(rgb_path, rgb)
+        saved.append(rgb_path)
+        hh = rgb.shape[0]
+        vis2 = cv2.resize(vis, (int(vis.shape[1] * hh / vis.shape[0]), hh))
+        combo_path = os.path.join(args.out, f&quot;rgb_depth_{ts}.png&quot;)
+        cv2.imwrite(combo_path, np.hstack([rgb, vis2]))
+        saved.append(combo_path)
+    for p in saved:
+        print(&quot;saved:&quot;, p)
+finally:
+    pipeline.stop()
+</code></pre></div></details>
+</section>
+
+<section id="esp32">
+<div class="sec-kick">03 · ESP32 bring-up</div>
+<h2>The Wi-Fi chip shipped blank</h2>
+<p class="sub">The micro-USB port is a UART bridge straight to the ESP32. First open showed a boot loop — no app in flash.</p>
+<pre class="term"><code>rst:0x10 (RTCWDT_RTC_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+flash read err, 1000
+ets_main.c 371</code></pre>
+<ul class="clean">
+<li><b>01 Toolchain</b> — ESP-IDF v4.4.8 + xtensa-esp32-elf. Brew cmake 4 breaks IDF 4.4 → pip cmake 3.31.6 + ninja.</li>
+<li><b>02 Project</b> — <code>git clone luxonis/esp32-spi-message-demo</code> (archived) with submodules: depthai-spi-api.</li>
+<li><b>03 Two-line patch</b> — <code>-std=gnu++14</code> added to the depthai-spi-api and main components; IDF 4.4 defaults to gnu++11 and nop headers need C++14.</li>
+<li><b>04 WiFi + flash</b> — SSID/password in <code>sdkconfig.defaults</code> → <code>idf.py -p /dev/cu.usbserial-150 flash</code>.</li>
+</ul>
+<pre class="term"><code>Wrote 976560 bytes (573844 compressed) at 0x00010000 in 15.3 s
+Hash of data verified.
+Hard resetting via RTS pin...</code></pre>
+<p class="sub">After flash: ESP32 boots on its own, joins Wi-Fi in ~8 s, prints its IP on the UART and starts the HTTP server. Flash is 4 MB but the image header says 2 MB — harmless warning from the ESP32 bootloader.</p>
+<details class="code"><summary><span>reflash_esp32.sh — one-command re-flash</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/reflash_esp32.sh">code/reflash_esp32.sh</a><pre><code>#!/bin/bash
+# Re-flash the ESP32 on the OAK-D WiFi (ESP-IDF 4.4.8, cmake 3 from ~/oak-depth/bin)
+set -e
+export HOME=&quot;${HOME:-/Users/farshid}&quot;
+exec env -i HOME=&quot;$HOME&quot; TERM=xterm PATH=&quot;$HOME/oak-depth/bin:/usr/bin:/bin:/usr/sbin:/sbin&quot; \
+  /bin/bash &quot;$HOME/oak-depth/idf_run.sh&quot; &quot;cd &#x27;$HOME/oak-depth/esp32-spi-message-demo/mjpeg_streaming_wifi&#x27; &amp;&amp; idf.py -p /dev/cu.usbserial-150 flash&quot;
+</code></pre></div></details>
+<details class="code"><summary><span>idf_run.sh — clean-env ESP-IDF wrapper (cmake 3.31.6 via ~/oak-depth/bin)</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/idf_run.sh">code/idf_run.sh</a><pre><code>#!/bin/bash
+# Run commands inside the ESP-IDF 4.4 environment (clean shell, no other venv).
+set -e
+export HOME=&quot;${HOME:-/Users/farshid}&quot;
+export IDF_PATH=&quot;$HOME/oak-depth/esp-idf&quot;
+. &quot;$IDF_PATH/export.sh&quot; &gt; &quot;$HOME/oak-depth/idf_export.log&quot; 2&gt;&amp;1
+exec bash -c &quot;$1&quot;
+</code></pre></div></details>
+<details class="code"><summary><span>setup_idf.sh — ESP-IDF v4.4.8 installer</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/setup_idf.sh">code/setup_idf.sh</a><pre><code>#!/bin/bash
+set -e
+export PATH=/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin
+cd &quot;$HOME/oak-depth&quot;
+if [ ! -d esp-idf ]; then
+  git clone -b v4.4.8 --depth 1 --shallow-submodules --recursive https://github.com/espressif/esp-idf.git esp-idf
+fi
+cd esp-idf
+./install.sh esp32
+echo &quot;IDF_INSTALL_DONE&quot;
+</code></pre></div></details>
+</section>
+
+<section id="wifi">
+<div class="sec-kick">04 · Wi-Fi join</div>
+<h2>2.4 GHz only, WPA2, DHCP</h2>
+<p class="sub">Flashed firmware joins your router as a client station (not an AP) and prints its IP on the UART.</p>
+<pre class="term"><code>I (8403) wifi:connected with notUse, aid = 2, channel 4, 40U
+I (8403) wifi:security: WPA2-PSK, phy: bgn, rssi: -48
+I (9913) esp_netif_handlers: sta ip: 192.168.68.60, mask: 255.255.252.0
+I (9923) example_connect: - IPv4 address: 192.168.68.60</code></pre>
+<div class="three">
+<div class="box"><div class="lab">SSID</div><div class="val" style="color:var(--gr)">notUse</div><div class="sub">2.4 GHz · WPA2-PSK · rssi −48</div></div>
+<div class="box"><div class="lab">IPv4</div><div class="val" style="color:var(--cy)">192.168.68.60</div><div class="sub">DHCP · gw 192.168.68.1</div></div>
+<div class="box"><div class="lab">UART</div><div class="val" style="color:var(--am)">115200</div><div class="sub">/dev/cu.usbserial-150 · IP logged on every reconnect</div></div>
+</div>
+<pre class="term"><code>$ curl -s http://192.168.68.60/ -o stream.mjpg
+HTTP/1.1 200 · multipart/x-mixed-replace; boundary=--jpgboundary</code></pre>
+<p class="sub"><b>Caveats:</b> the ESP32-WROOM-32D is 2.4 GHz only (a 5 GHz-only SSID won't associate), and the DHCP lease can change — re-read the IP from the serial log at 115200.</p>
+</section>
+
+<section id="stream">
+<div class="sec-kick">05 · End-to-end stream</div>
+<h2>Sensor → Myriad X → SPI → Wi-Fi → Safari</h2>
+<p class="sub">The host Python feeder runs the DepthAI pipeline over USB-C and pushes MJPEG frames to the ESP32 over SPI; the ESP32 serves them on port 80.</p>
+<div class="flow"><div class="fbox">IMX378 1080p<small>CAM_A</small></div><div class="arr">→</div><div class="fbox">VideoEncoder MJPEG<small>1920×1080</small></div><div class="arr">→</div><div class="fbox">SPIOut bus 0<small>Myriad X</small></div><div class="arr">→<span>SPI/QSPI</span></div><div class="fbox">ESP32-WROOM-32D<small>Wi-Fi station + HTTP</small></div><div class="arr">→<span>2.4 GHz</span></div><div class="fbox">Safari<small>http://192.168.68.60/</small></div></div>
+<div class="four">
+<div class="box"><div class="lab">JPEG per frame</div><div class="val">1920×1080</div><div class="sub">MJPEG</div></div>
+<div class="box"><div class="lab">Per frame</div><div class="val">278–318 KB</div><div class="sub">measured sizes</div></div>
+<div class="box"><div class="lab">Rate</div><div class="val">~1.5 fps</div><div class="sub">11–15 frames / 10 s</div></div>
+<div class="box"><div class="lab">Throughput</div><div class="val">~400 KB/s</div><div class="sub">over 2.4 GHz</div></div>
+</div>
+<div class="two">
+<figure class="shot"><img src="images/wifi_stream.jpg" alt="Sample stream frame from a dim room"><figcaption>STREAM FRAME · DIM ROOM, LOW LIGHT</figcaption></figure>
+<figure class="shot"><img src="images/dashboard.png" alt="Live RGB + depth dashboard screenshot"><figcaption>LIVE DASHBOARD · RGB (ESP32) + DEPTH (MAC)</figcaption></figure>
+</div>
+<p class="sub">SPI is the bottleneck: keep <code>main.py</code> running. The multipart framing the ESP32 emits is <code>--jpgboundary</code> with <code>Content-type: image/jpeg</code> and <code>Content-length: 278463…279410</code>.</p>
+<details class="code"><summary><span>feeder main.py — COLOR CAM → ENCODER → SPI OUT (depthai 2.15.3, run with arch -x86_64)</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/feeder_main.py">code/feeder_main.py</a><pre><code>import cv2
+import numpy as np
+import depthai as dai
+import time
+
+&#x27;&#x27;&#x27;
+Basic demo of gen2 pipeline builder functionality where output of jpeg encoded images are sent out SPI rather than the typical XLink out interface.
+
+Make sure you have something to handle the SPI protocol on the other end! See the included ESP32 example.
+&#x27;&#x27;&#x27;
+
+print(&quot;Creating SPI pipeline: &quot;)
+print(&quot;COLOR CAM -&gt; ENCODER -&gt; SPI OUT&quot;)
+pipeline = dai.Pipeline()
+
+cam_color         = pipeline.createColorCamera()
+spiout_preview    = pipeline.createSPIOut()
+videnc            = pipeline.createVideoEncoder()
+
+# set up color camera and link to NN node
+cam_color.setPreviewSize(300, 300);
+cam_color.setResolution(dai.ColorCameraProperties.SensorResolution.THE_1080_P);
+cam_color.setInterleaved(False);
+cam_color.setColorOrder(dai.ColorCameraProperties.ColorOrder.BGR);
+
+# VideoEncoder
+videnc.setDefaultProfilePreset(1920, 1080, 30, dai.VideoEncoderProperties.Profile.MJPEG);
+
+# Link plugins CAM -&gt; ENCODER -&gt; SPI OUT
+cam_color.video.link(videnc.input);
+spiout_preview.setStreamName(&quot;spipreview&quot;);
+spiout_preview.setBusId(0);
+videnc.bitstream.link(spiout_preview.input);
+
+spiout_preview.input.setBlocking(False)
+spiout_preview.input.setQueueSize(1)
+
+with dai.Device(pipeline) as device:
+    while not device.isClosed():
+        time.sleep(1)
+</code></pre></div></details>
+</section>
+
+<section id="dashboard">
+<div class="sec-kick">06 · Depth over Wi-Fi dashboard</div>
+<h2>Depth live in the browser too</h2>
+<p class="sub">One process (<b>oak_feeder_depth_server.py</b>, x86_64 depthai 2.15.3 under Rosetta) feeds RGB to the ESP32 over SPI and at the same time reads stereo depth (CAM_B/CAM_C → StereoDepth, HIGH_ACCURACY, LRC + subpixel) from the same pipeline and serves it colourised (Turbo, 300–5000 mm, 640×400) as MJPEG from the Mac on port 8080.</p>
+<figure class="shot"><img src="images/dashboard.png" alt="Safari dashboard: RGB from ESP32 and depth from the Mac"><figcaption>http://192.168.68.56:8080/ — left: RGB from ESP32 · right: depth (Turbo) from Mac · overlay: centre mm, valid %, fps, chip temperature</figcaption></figure>
+<table>
+<tr><th>Endpoint</th><th>What it returns</th></tr>
+<tr><td>:8080/</td><td>Dark dashboard page with both live panels (RGB from ESP32 + depth from Mac)</td></tr>
+<tr><td>:8080/depth</td><td>Colourised depth MJPEG (multipart/x-mixed-replace, --jpgboundary), 640×400, ~30 fps</td></tr>
+<tr><td>:8080/snapshot.jpg</td><td>Latest depth frame as JPEG</td></tr>
+<tr><td>:8080/stats</td><td>JSON: seq, ts, center (mm), fps, temp_c</td></tr>
+<tr><td>192.168.68.60/</td><td>RGB MJPEG directly from the ESP32 (1920×1080, ~1.5 fps)</td></tr>
+</table>
+<p class="sub"><b>Clean start order</b> (otherwise the ESP32 stream framing garbles): start the script → wait ~8 s → pulse ESP32 reset (RTS) → wait ~10 s → reload. Measured: depth ~30 fps, chip temperature 60–66 °C under full depth + SPI load (normal for Myriad X with passive cooling). Stop with <code>pkill -f oak_feeder_depth_server.py</code>.</p>
+<details class="code"><summary><span>oak_feeder_depth_server.py — RGB SPI feeder + depth MJPEG HTTP server</span><span class="dl">open file ↗</span></summary>
+<div class="codewrap"><a class="rawlink" href="code/oak_feeder_depth_server.py">code/oak_feeder_depth_server.py</a><pre><code>#!/usr/bin/env python3
+&quot;&quot;&quot;Combined OAK-D WiFi feeder + depth web stream.
+
+Pipeline (depthai 2.15.3 legacy API, must run under the x86_64 Rosetta venv):
+  IMX378 -&gt; VideoEncoder MJPEG -&gt; SPIOut      (served by the ESP32 at http://192.168.68.60/)
+  CAM_B/CAM_C (LEFT/RIGHT) -&gt; StereoDepth -&gt; XLinkOut      (colourised depth MJPEG served by this Mac on :8080)
+
+URLs on the Mac (LAN):  http://&lt;mac-ip&gt;:8080/  dashboard (RGB + depth)
+                        http://&lt;mac-ip&gt;:8080/depth  depth MJPEG
+                        http://&lt;mac-ip&gt;:8080/snapshot.jpg
+&quot;&quot;&quot;
+import argparse, io, json, os, threading, time
+from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+
+import cv2
+import numpy as np
+import depthai as dai
+
+AP = argparse.ArgumentParser()
+AP.add_argument(&quot;--port&quot;, type=int, default=8080)
+AP.add_argument(&quot;--rgb-url&quot;, default=&quot;http://192.168.68.60/&quot;)
+AP.add_argument(&quot;--rotate&quot;, type=int, default=0, choices=[0, 90, 180, 270])
+AP.add_argument(&quot;--lo&quot;, type=float, default=300.0)
+AP.add_argument(&quot;--hi&quot;, type=float, default=5000.0)
+AP.add_argument(&quot;--spi&quot;, action=&quot;store_true&quot;, default=True)
+AP.add_argument(&quot;--no-spi&quot;, dest=&quot;spi&quot;, action=&quot;store_false&quot;, help=&quot;depth server only (do not feed the ESP32)&quot;)
+AP.add_argument(&quot;--snapdir&quot;, default=os.path.expanduser(&quot;~/oak-depth/snapshots&quot;))
+ARGS = AP.parse_args()
+
+VENC_W, VENC_H = 1920, 1080
+DEPTH_W, DEPTH_H = 640, 400
+
+FRAME = {&quot;jpeg&quot;: None, &quot;seq&quot;: 0, &quot;ts&quot;: 0.0, &quot;center&quot;: 0, &quot;fps&quot;: 0.0, &quot;temp_c&quot;: None}
+LOCK = threading.Lock()
+
+
+def rot(img):
+    if ARGS.rotate == 90:
+        return cv2.rotate(img, cv2.ROTATE_90_CLOCKWISE)
+    if ARGS.rotate == 180:
+        return cv2.rotate(img, cv2.ROTATE_180)
+    if ARGS.rotate == 270:
+        return cv2.rotate(img, cv2.ROTATE_90_COUNTERCLOCKWISE)
+    return img
+
+
+def colorize(depth16):
+    d = depth16.astype(np.float32)
+    norm = np.clip((d - ARGS.lo) / (ARGS.hi - ARGS.lo), 0, 1)
+    vis = cv2.applyColorMap((norm * 255).astype(np.uint8), cv2.COLORMAP_TURBO)
+    vis[depth16 == 0] = (0, 0, 0)
+    h, w = vis.shape[:2]
+    c = int(depth16[h // 2, w // 2])
+    cv2.drawMarker(vis, (w // 2, h // 2), (255, 255, 255), cv2.MARKER_CROSS, 18, 1)
+    valid = int(np.count_nonzero(depth16))
+    cv2.putText(vis, f&quot;center {c} mm   valid {100.0 * valid / depth16.size:.0f}%&quot;, (10, 24),
+                cv2.FONT_HERSHEY_SIMPLEX, 0.55, (255, 255, 255), 1, cv2.LINE_AA)
+    return rot(vis), c
+
+
+def build_pipeline(with_spi=True):
+    p = dai.Pipeline()
+    if with_spi:
+        cam = p.createColorCamera()
+        cam.setPreviewSize(300, 300)
+        cam.setResolution(dai.ColorCameraProperties.SensorResolution.THE_1080_P)
+        cam.setInterleaved(False)
+        cam.setColorOrder(dai.ColorCameraProperties.ColorOrder.BGR)
+        enc = p.createVideoEncoder()
+        enc.setDefaultProfilePreset(VENC_W, VENC_H, 30, dai.VideoEncoderProperties.Profile.MJPEG)
+        spi = p.createSPIOut()
+        spi.setStreamName(&quot;spipreview&quot;)
+        spi.setBusId(0)
+        cam.video.link(enc.input)
+        enc.bitstream.link(spi.input)
+        spi.input.setBlocking(False)
+        spi.input.setQueueSize(1)
+
+    ml = p.createMonoCamera()
+    ml.setBoardSocket(dai.CameraBoardSocket.LEFT)
+    ml.setResolution(dai.MonoCameraProperties.SensorResolution.THE_400_P)
+    ml.setFps(30)
+    mr = p.createMonoCamera()
+    mr.setBoardSocket(dai.CameraBoardSocket.RIGHT)
+    mr.setResolution(dai.MonoCameraProperties.SensorResolution.THE_400_P)
+    mr.setFps(30)
+    st = p.createStereoDepth()
+    st.setDefaultProfilePreset(dai.node.StereoDepth.PresetMode.HIGH_ACCURACY)
+    st.setLeftRightCheck(True)
+    st.setSubpixel(True)
+    st.setOutputDepth(True)
+    ml.out.link(st.left)
+    mr.out.link(st.right)
+    xo = p.createXLinkOut()
+    xo.setStreamName(&quot;depth&quot;)
+    st.depth.link(xo.input)
+    return p
+
+
+PAGE = &quot;&quot;&quot;&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;OAK-D WiFi · RGB + Depth&lt;/title&gt;
+&lt;style&gt;
+ body{margin:0;background:#0a0d12;color:#e8eef7;font:14px -apple-system,Helvetica,Arial,sans-serif}
+ header{padding:14px 20px;border-bottom:1px solid #1f2a3a;display:flex;justify-content:space-between}
+ h1{font-size:18px;margin:0;font-weight:600} .m{color:#8fa0b5;font-family:Menlo,monospace;font-size:12px;padding-top:3px}
+ .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:14px}
+ .card{background:#101721;border:1px solid #1f2a3a;border-radius:10px;overflow:hidden}
+ .card h2{margin:0;padding:8px 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7fd4f5;font-family:Menlo,monospace;font-weight:600}
+ .card img{width:100%;display:block;background:#000}
+ .card small{display:block;padding:8px 12px;color:#8fa0b5;font-family:Menlo,monospace}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;h1&gt;OAK-D WiFi · RGB + Depth&lt;/h1&gt;&lt;div class=&quot;m&quot;&gt;ESP32 :80 MJPEG&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;Mac :8080 depth&lt;/div&gt;&lt;/header&gt;
+&lt;div class=&quot;grid&quot;&gt;
+ &lt;div class=&quot;card&quot;&gt;&lt;h2&gt;RGB · ESP32 Wi-Fi MJPEG 1920×1080&lt;/h2&gt;&lt;img src=&quot;__RGB__&quot; alt=&quot;OAK-D WiFi RGB MJPEG&quot;&gt;&lt;small&gt;served by the ESP32-WROOM-32D at __RGB__&lt;/small&gt;&lt;/div&gt;
+ &lt;div class=&quot;card&quot;&gt;&lt;h2&gt;Depth · colourised 640×400 (300–5000 mm, Turbo)&lt;/h2&gt;&lt;img src=&quot;/depth&quot; alt=&quot;OAK-D stereo depth MJPEG&quot;&gt;&lt;small&gt;stereo depth over USB, served by the Mac on :8080&lt;/small&gt;&lt;/div&gt;
+&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;&quot;&quot;&quot;
+
+
+class Handler(BaseHTTPRequestHandler):
+    protocol_version = &quot;HTTP/1.1&quot;
+
+    def log_message(self, *a):
+        pass
+
+    def do_GET(self):
+        path = self.path.split(&quot;?&quot;)[0]
+        if path in (&quot;/&quot;, &quot;/index.html&quot;):
+            body = PAGE.replace(&quot;__RGB__&quot;, ARGS.rgb_url).encode()
+            self.send_response(200)
+            self.send_header(&quot;Content-Type&quot;, &quot;text/html; charset=utf-8&quot;)
+            self.send_header(&quot;Content-Length&quot;, str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        if path == &quot;/snapshot.jpg&quot;:
+            with LOCK:
+                jpg = FRAME[&quot;jpeg&quot;]
+            if jpg is None:
+                self.send_response(503); self.send_header(&quot;Content-Length&quot;, &quot;0&quot;); self.end_headers(); return
+            self.send_response(200)
+            self.send_header(&quot;Content-Type&quot;, &quot;image/jpeg&quot;)
+            self.send_header(&quot;Content-Length&quot;, str(len(jpg)))
+            self.send_header(&quot;Cache-Control&quot;, &quot;no-store&quot;)
+            self.end_headers()
+            self.wfile.write(jpg)
+            return
+        if path == &quot;/depth&quot;:
+            self.send_response(200)
+            self.send_header(&quot;Content-Type&quot;, &quot;multipart/x-mixed-replace; boundary=--jpgboundary&quot;)
+            self.send_header(&quot;Cache-Control&quot;, &quot;no-store&quot;)
+            self.send_header(&quot;Connection&quot;, &quot;close&quot;)
+            self.end_headers()
+            last = -1
+            try:
+                while True:
+                    with LOCK:
+                        jpg, seq = FRAME[&quot;jpeg&quot;], FRAME[&quot;seq&quot;]
+                    if jpg is not None and seq != last:
+                        last = seq
+                        hdr = (f&quot;--jpgboundary\r\nContent-type: image/jpeg\r\nContent-length: {len(jpg)}\r\n\r\n&quot;).encode()
+                        self.wfile.write(hdr + jpg + b&quot;\r\n&quot;)
+                        self.wfile.flush()
+                    else:
+                        time.sleep(0.008)
+            except (BrokenPipeError, ConnectionResetError, OSError):
+                return
+        if path == &quot;/stats&quot;:
+            with LOCK:
+                body = json.dumps({k: v for k, v in FRAME.items() if k != &quot;jpeg&quot;}).encode()
+            self.send_response(200)
+            self.send_header(&quot;Content-Type&quot;, &quot;application/json&quot;)
+            self.send_header(&quot;Content-Length&quot;, str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        self.send_response(404); self.send_header(&quot;Content-Length&quot;, &quot;0&quot;); self.end_headers()
+
+
+def main():
+    srv = ThreadingHTTPServer((&quot;0.0.0.0&quot;, ARGS.port), Handler)
+    srv.daemon_threads = True
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    print(f&quot;HTTP dashboard on http://0.0.0.0:{ARGS.port}/  (depth at /depth)&quot;, flush=True)
+
+    pipeline = build_pipeline(ARGS.spi)
+    print(&quot;starting pipeline (SPI feeder=%s)&quot; % ARGS.spi, flush=True)
+    with dai.Device(pipeline) as dev:
+        q = dev.getOutputQueue(&quot;depth&quot;, maxSize=4, blocking=True)
+        t0, n = time.time(), 0
+        count = 0
+        while True:
+            frame = q.get()
+            h, w = frame.getHeight(), frame.getWidth()
+            arr = frame.getFrame()
+            if isinstance(arr, np.ndarray) and arr.ndim == 1:
+                arr = arr.reshape(h, w)
+            depth16 = np.array(arr, dtype=np.uint16)
+            vis, center = colorize(depth16)
+            ok, buf = cv2.imencode(&quot;.jpg&quot;, vis, [int(cv2.IMWRITE_JPEG_QUALITY), 82])
+            if not ok:
+                continue
+            n += 1
+            count += 1
+            if time.time() - t0 &gt;= 1.0:
+                FRAME[&quot;fps&quot;] = round(n / (time.time() - t0), 1)
+                t0, n = time.time(), 0
+            with LOCK:
+                FRAME.update(jpeg=buf.tobytes(), seq=count, ts=time.time(), center=center)
+            if count % 30 == 0:
+                try:
+                    FRAME[&quot;temp_c&quot;] = round(float(dev.getChipTemperature().average), 1)
+                except Exception:
+                    pass
+                print(f&quot;depth frames {count}  fps {FRAME[&#x27;fps&#x27;]}  center {center} mm  temp {FRAME[&#x27;temp_c&#x27;]} C&quot;, flush=True)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details>
+</section>
+
+<section id="gotchas">
+<div class="sec-kick">07 · Gotchas</div>
+<h2>Things that cost time</h2>
+<div class="gotchas"><div class="g"><h3>Version pin</h3><p>The 2021 ESP32 SPI library was built against depthai 2.15.3; 2.17 and 2.34 produced garbled framing (Content-length garbage, SOI 0 EOI 0). 2.15.3 has no arm64 wheel → x86_64 Python 3.9 venv under Rosetta.</p></div><div class="g"><h3>Frozen docs</h3><p>Luxonis archived esp32-spi-message-demo (community support only) and current docs no longer list the OAK-D WiFi — the old toolchain has to be pinned: ESP-IDF v4.4.8, pip cmake 3.31.6 (Brew cmake 4 breaks IDF 4.4), -std=gnu++14 patch in depthai-spi-api and main.</p></div><div class="g"><h3>Restart order</h3><p>Restarting the host feeder while the ESP32 keeps reading SPI misaligns the stream framing. Reset the ESP32 (pulse RTS) with the feeder already running, then wait ~10 s for WiFi.</p></div><div class="g"><h3>USB power</h3><p>1280×720 RGB plus depth alignment crashed the Myriad X once (X_LINK_DEVICE_NOT_FOUND, device rebooted). 640×360 RGB was stable; use a powered hub if it recurs.</p></div><div class="g"><h3>Orientation</h3><p>On the desk the colour camera first came out rotated 180°, rotated back in software for display. Mount it right way up, or rotate.</p></div><div class="g"><h3>Harmless warning</h3><p>The ESP32 bootloader logs “Detected size(4096k) larger than the size in the binary image header(2048k)” — the image fits in 2 MB and flashes fine.</p></div></div>
+<h3 style="margin-top:22px">The occasional tick from the board</h3>
+<p class="sub">There is no fan, buzzer or speaker on this board (BOM + board render show a passive heatsink only). The only moving part is the IMX378 autofocus voice-coil — it clicks when the lens moves at pipeline start or when AF re-hunts. Ceramic capacitors/coils in the DC-DC rails can also tick on load changes (pipeline start/stop, device crash/reboot). Chip temperature measured 59–66 °C under load — normal, not overheating. If it turns into a continuous whine or the device resets, move to a direct USB-C port or powered hub.</p>
+</section>
+
+<section id="runbook">
+<div class="sec-kick">08 · Runbook</div>
+<h2>Reproduce it</h2>
+<p class="sub">Everything lives under <code>~/oak-depth</code> on the Mac. Venvs: <code>~/.venvs/depthai</code> (3.13, Python 3.12) for USB depth; <code>~/.venvs/depthai215x86</code> (2.15.3.0, x86_64 Python 3.9 under Rosetta) for the SPI feeder/dashboard; <code>~/oak-depth/esp32-spi-message-demo</code> (ESP-IDF project, v4.4.8) for the ESP32 firmware.</p>
+<pre class="term"><code># 1 · depth preview (DepthAI 3.13 · Python 3.12)
+~/.venvs/depthai/bin/python ~/oak-depth/oak_depth_live.py --rgb
+
+# 2 · WiFi feeder (depthai 2.15.3 · x86_64 Python under Rosetta)
+cd ~/oak-depth/esp32-spi-message-demo/mjpeg_streaming_wifi
+arch -x86_64 ~/.venvs/depthai215x86/bin/python main.py
+
+# 3 · watch it in Safari (after ESP32 joins the 2.4 GHz AP)
+open http://192.168.68.60/
+
+# 4 · combined RGB + depth dashboard (feeder + depth MJPEG on the Mac :8080)
+arch -x86_64 ~/.venvs/depthai215x86/bin/python ~/oak-depth/oak_feeder_depth_server.py
+# clean ESP32 SPI framing: start script, wait ~8 s, pulse ESP32 reset (RTS), wait ~10 s
+open http://192.168.68.56:8080/
+
+# 5 · re-flash ESP32 (ESP-IDF 4.4.8 · cmake 3 in ~/oak-depth/bin)
+bash ~/oak-depth/reflash_esp32.sh</code></pre>
+<p class="sub">Depth preview and the Wi-Fi feeder share the USB-C device — run one at a time (the combined dashboard script is the exception: it does both in one pipeline).</p>
+</section>
+
+<section id="cards">
+<div class="sec-kick">09 · X / social cards</div>
+<h2>8 cards · 1080×1350 · click to open full size</h2>
+<p class="sub">Post 1 attaches 01–04; Post 2 (reply) attaches 05–08. Copy and alt text: <a href="docs/X_POST.md">docs/X_POST.md</a>.</p>
+<div class="gal"><a class="card" href="cards/x_post_01_cover.png"><img src="cards/x_post_01_cover.png" alt="01 · Cover" loading="lazy"><span>01 · Cover</span></a><a class="card" href="cards/x_post_02_hardware.png"><img src="cards/x_post_02_hardware.png" alt="02 · Hardware" loading="lazy"><span>02 · Hardware</span></a><a class="card" href="cards/x_post_03_depth.png"><img src="cards/x_post_03_depth.png" alt="03 · Depth over USB" loading="lazy"><span>03 · Depth over USB</span></a><a class="card" href="cards/x_post_04_esp32.png"><img src="cards/x_post_04_esp32.png" alt="04 · ESP32 bring-up" loading="lazy"><span>04 · ESP32 bring-up</span></a><a class="card" href="cards/x_post_05_wifi.png"><img src="cards/x_post_05_wifi.png" alt="05 · Wi-Fi join" loading="lazy"><span>05 · Wi-Fi join</span></a><a class="card" href="cards/x_post_06_end_to_end.png"><img src="cards/x_post_06_end_to_end.png" alt="06 · End-to-end stream" loading="lazy"><span>06 · End-to-end stream</span></a><a class="card" href="cards/x_post_07_gotchas.png"><img src="cards/x_post_07_gotchas.png" alt="07 · Gotchas" loading="lazy"><span>07 · Gotchas</span></a><a class="card" href="cards/x_post_08_runbook.png"><img src="cards/x_post_08_runbook.png" alt="08 · Runbook" loading="lazy"><span>08 · Runbook</span></a></div>
+</section>
+
+<section id="files">
+<div class="sec-kick">10 · Files</div>
+<h2>All files in this folder</h2>
+<ul class="clean">
+<li><b>index.html</b> — this full page (text + code + images)</li>
+<li><b>README.md / README.html</b> — project entry for the site atlas</li>
+<li><b>code/</b> — <a href="code/oak_depth_live.py">oak_depth_live.py</a>, <a href="code/oak_depth_snapshot.py">oak_depth_snapshot.py</a>, <a href="code/oak_feeder_depth_server.py">oak_feeder_depth_server.py</a>, <a href="code/oak_make_cards.py">oak_make_cards.py</a>, <a href="code/oak_doc_assets.py">oak_doc_assets.py</a>, <a href="code/reflash_esp32.sh">reflash_esp32.sh</a>, <a href="code/idf_run.sh">idf_run.sh</a>, <a href="code/setup_idf.sh">setup_idf.sh</a>, <a href="code/feeder_main.py">feeder_main.py</a></li>
+<li><b>images/</b> — <a href="images/hardware_photo.jpg">hardware_photo.jpg</a> (from a.DNG), <a href="images/dashboard.png">dashboard.png</a> (b.png), <a href="images/rgb.png">rgb.png</a>, <a href="images/depth_vis.png">depth_vis.png</a>, <a href="images/depth16.png">depth16.png</a>, <a href="images/left.png">left.png</a>, <a href="images/combo.png">combo.png</a>, <a href="images/wifi_stream.jpg">wifi_stream.jpg</a></li>
+<li><b>cards/</b> — x_post_01_cover.png … x_post_08_runbook.png (above)</li>
+<li><b>docs/</b> — <a href="docs/README.txt">README.txt</a> (full runbook text), <a href="docs/X_POST.md">X_POST.md</a> (post copy + alt text)</li>
+</ul>
+</section>
+
+<footer><span>DM1098OAKD_WIFI · Myriad X (RVC2) + ESP32-WROOM-32D · built 21 Dec 2026</span><span>Dr. Farshid Pirahansiah · pirahansiah.com</span></footer>
+</div>
+</body></html>

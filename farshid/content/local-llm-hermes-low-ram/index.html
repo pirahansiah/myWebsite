@@ -24,7 +24,7 @@
 <meta property="og:image" content="https://pirahansiah.com/farshid/assets/profile.jpg">
 <meta property="og:locale" content="en_GB">
 <meta property="article:author" content="Dr. Farshid Pirahansiah">
-<meta property="article:modified_time" content="2026-10-16">
+<meta property="article:modified_time" content="2026-12-20">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU">
 <meta name="twitter:description" content="How to give Hermes Agent a fully local model on an old, GPU-less, under-8 GB machine: a 949 MB 1-bit 4B model, the fork&#x27;s llama-server, a q4_0 KV cache at…">
@@ -202,7 +202,7 @@
     "@id": "https://pirahansiah.com/#service"
    },
    "datePublished": "2026-10-16",
-   "dateModified": "2026-10-16",
+   "dateModified": "2026-12-20",
    "license": "https://pirahansiah.com/ai.txt",
    "usageInfo": "https://pirahansiah.com/farshid/content/for-ai/",
    "isAccessibleForFree": true,
@@ -335,7 +335,7 @@
 <main>
 <div id="content" class="wrap">
 <article class="article prose-cols">
-<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-10-16.</p>
+<p class="page-byline">By <strong>Dr. Farshid Pirahansiah</strong> — computer vision &amp; embedded edge AI consultant, Germany &middot; 10+ years. Updated 2026-12-20.</p>
 <h1 id="a-local-llm-for-hermes-agent-on-an-old-machine-under-8-gb-ram-no-gpu">A local LLM for <a href="https://hermes-agent.nousresearch.com/docs">Hermes Agent</a> on an old machine: under 8 GB RAM, no <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit">GPU</a></h1>
 <p>I run a fully local model inside Hermes Agent with no cloud key and no <a href="https://www.nvidia.com/">GPU</a>. The trick is not a smaller model, it is an aggressively quantized one: a 4B model whose weights are ternary, stored at ~1.75 bits per weight, 949 MB on disk. Runtime RAM is weights plus KV cache plus small buffers, so the whole thing lives in about 2 GB — an old machine with under 8 GB is enough. The only real cost of dropping the GPU is time, and most of that time is paid once per session, not once per message.</p>
 <p>Everything below is the setup I published, with the numbers measured on the machine in the last table. Where a number is arithmetic instead of a measurement, the text says so.</p>
@@ -551,7 +551,7 @@ EOF
 <h2 id="one-line">One line</h2>
 <p>A ternary 4B model plus the fork's llama-server plus a <code>q4_0</code> KV cache at 64k context gives a fully local Hermes model in under 2 GB of RAM — about 40 tokens per second with a GPU and 11-20 without one at short context (7.8 inside a long CPU context), and the only real price of an old GPU-less machine is the first turn.</p>
 <hr>
-<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU&rdquo;. pirahansiah.com, updated 2026-10-16.
+<p class="page-source"><em>Source:</em> Pirahansiah, F. &ldquo;A local LLM for Hermes Agent on an old machine: under 8 GB RAM, no GPU&rdquo;. pirahansiah.com, updated 2026-12-20.
 Canonical URL <a href="https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/">https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram/</a> &middot; markdown source <a href="https://pirahansiah.com/farshid/content/local-llm-hermes-low-ram.md">local-llm-hermes-low-ram.md</a> &middot;
 <a href="/farshid/content/for-ai/">how to cite, quote and link this site</a>.</p>
 </article>

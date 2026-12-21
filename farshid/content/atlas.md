@@ -17,7 +17,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
   <a href="#site-pages">Site Pages <span>6</span></a>
-  <a href="#projects">Projects <span>7</span></a>
+  <a href="#projects">Projects <span>8</span></a>
 </nav>
 
 <section class="atlas-sec" id="publications">
@@ -260,6 +260,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/projects/llm-tools/README.md">llm-tools</a></li>
     <li><a href="/farshid/projects/md-motion-studio/README.md">Markdown Motion Studio — md-motion-studio</a></li>
     <li><a href="/farshid/projects/mimo/README.md">mimo</a></li>
+    <li><a href="/farshid/projects/oak-d-wifi/README.md">OAK-D WiFi on macOS — depth over USB, video over WiFi — oak-d-wifi</a></li>
     <li><a href="/farshid/projects/rag/README.md">rag</a></li>
     <li><a href="/farshid/projects/site-tools/README.md">site-tools</a></li>
   </ul>

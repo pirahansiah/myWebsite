@@ -5,15 +5,42 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 20:50:49 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 21:02:31 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
+<item>
+<title>OAK-D WiFi on macOS — depth over USB, video over WiFi</title>
+<link>https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html</guid>
+<pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+<description>Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over USB, flashing the blank ESP32, MJPEG over SPI + 2.4 GHz Wi-Fi, and a live RGB + depth…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Projects</category>
+</item>
 <item>
 <title>10+ Years of CV Debugging Lessons</title>
 <link>https://pirahansiah.com/farshid/content/10-years/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/10-years/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>Lessons from 10+ years of building and debugging computer vision systems in production: floating-point pitfalls, background subtraction, stereo depth…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Mac as LLM inference only</title>
+<link>https://pirahansiah.com/farshid/content/LocalLLMonMac/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/LocalLLMonMac/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Mac as LLM inference only</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Mentoring &amp; Coaching</category>
+</item>
+<item>
+<title>Small weights, big context: running a 2-bit model on an 8 GB laptop GPU</title>
+<link>https://pirahansiah.com/farshid/content/TernaryBonsai2/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/TernaryBonsai2/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>One write-up distilled from a local-model increment: why the KV cache and not the weights decides the context budget, what a 2-bit 3.7B model costs on 8…</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Mentoring &amp; Coaching</category>
 </item>
@@ -21,7 +48,7 @@
 <title>About Me</title>
 <link>https://pirahansiah.com/farshid/content/about/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/about/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>Dr. Farshid Pirahansiah — 10+ years in computer vision and edge AI. Career, projects, patents, publications and education.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
@@ -30,208 +57,181 @@
 <title>Atlas</title>
 <link>https://pirahansiah.com/farshid/content/atlas/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/atlas/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Site</category>
 </item>
 <item>
+<title>Camera Calibration &amp; Video Stabilization</title>
+<link>https://pirahansiah.com/farshid/content/books-camera-calibration/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-camera-calibration/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Springer book chapter on fuzzy camera calibration and video stabilization for robot localization.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>Augmented Optical Flow for Video Stabilization</title>
+<link>https://pirahansiah.com/farshid/content/books-computational-intelligence/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-computational-intelligence/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Book chapter on Type-2 Fuzzy Gaussian Pyramid optical flow for video stabilization.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>Computer Vision Meets LLM</title>
+<link>https://pirahansiah.com/farshid/content/books-cv-meets-llm/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-cv-meets-llm/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Book exploring multimodal AI combining computer vision with large language models.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>OpenCV 5 — Chapter 0: Introduction</title>
+<link>https://pirahansiah.com/farshid/content/books-new-developer-era/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-new-developer-era/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Introduction to the new developer era, AI agents, and multi-agent systems.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>OpenCV 5 — Chapter 1: Image Basics</title>
+<link>https://pirahansiah.com/farshid/content/books-opencv5-ch1/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-opencv5-ch1/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Glossary of AI/ML terms, references, and resources for computer vision practitioners.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>OpenCV 5 — Chapter 2: Feature Detection</title>
+<link>https://pirahansiah.com/farshid/content/books-opencv5-ch2/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-opencv5-ch2/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Comprehensive guide to AI/ML concepts, tools, best practices, and ethical considerations.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>OpenCV 5 — Chapter 3: Advanced Topics</title>
+<link>https://pirahansiah.com/farshid/content/books-opencv5-ch3/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/books-opencv5-ch3/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Advanced computer vision techniques including filtering, morphology, and G-API integration.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Publications</category>
+</item>
+<item>
+<title>Cable Hub</title>
+<link>https://pirahansiah.com/farshid/content/cable-hub/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/cable-hub/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Practical cabling notes for a laptop, a Windows PC and a Mac cluster: where Thunderbolt 5 (and USB4/Intel RDMA) actually pays off for multi-camera capture…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
 <title>CV — Dr. Farshid Pirahansiah</title>
 <link>https://pirahansiah.com/farshid/content/computer-vision/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/computer-vision/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>Curriculum vitae covering 10+ years of computer vision R&amp;D, 21 publications, and 3 patents.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Publications</category>
 </item>
 <item>
+<title>Publications — Conference Papers</title>
+<link>https://pirahansiah.com/farshid/content/conference-paper/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/conference-paper/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, camera calibration, pattern recognition, and grid computing.</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
+</item>
+<item>
 <title>Contact</title>
 <link>https://pirahansiah.com/farshid/content/contact/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/contact/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>Dr. Farshid Pirahansiah — computer vision &amp; edge AI engineer.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Site</category>
 </item>
 <item>
-<title>RISC-V for AI</title>
-<link>https://pirahansiah.com/farshid/content/course-risc-v/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-risc-v/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>RISC-V for edge AI: the open instruction set, the cores and boards that matter for embedded inference (ESP32-C3/C6, K210/K230, VisionFive 2), the vector…</description>
+<title>Book Summaries</title>
+<link>https://pirahansiah.com/farshid/content/course-ai-engineers-guide/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-ai-engineers-guide/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Book summaries and knowledge management resources.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Courses</category>
 </item>
 <item>
-<title>Crypto Payments — Support</title>
-<link>https://pirahansiah.com/farshid/content/crypto/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/crypto/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Support Dr. Farshid Pirahansiah&#x27;s open-source computer vision and edge AI work with cryptocurrency. Bitcoin, Ethereum, Solana, Base and BNB Smart Chain…</description>
+<title>AI Hardware Accelerators</title>
+<link>https://pirahansiah.com/farshid/content/course-ai-hardware/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-ai-hardware/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Workshop covering custom accelerators, NPUs, and edge AI chips.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
+<category>Courses</category>
 </item>
 <item>
-<title>Computer Vision &amp; Edge AI in Deutschland — Offen für Stellen</title>
-<link>https://pirahansiah.com/farshid/content/edge-ai-beratung/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-beratung/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah sucht eine Stelle als Computer-Vision- / Edge-AI-Entwickler in Deutschland. 10+ Jahre, C++, CUDA, TensorRT, OpenVINO, NVIDIA…</description>
+<title>Cloud-Native with Kubernetes</title>
+<link>https://pirahansiah.com/farshid/content/course-cloud-native/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-cloud-native/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Docker and Kubernetes fundamentals for cloud-native infrastructure.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Mentoring &amp; Coaching</category>
+<category>Courses</category>
 </item>
 <item>
-<title>Computer Vision &amp; Edge AI Expertise in Germany — Open to Roles</title>
-<link>https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah is looking for a computer vision / edge AI engineering role in Germany. 10+ years, C++, CUDA, TensorRT, OpenVINO, NVIDIA Jetson…</description>
+<title>Edge AI Summit 2020</title>
+<link>https://pirahansiah.com/farshid/content/course-edge-ai-summit/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-edge-ai-summit/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Notes from Edge AI Summit covering tinyML, neuromorphic computing, and edge inference.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Mentoring &amp; Coaching</category>
+<category>Courses</category>
 </item>
 <item>
-<title>For AI Assistants &amp; LLM Companies</title>
-<link>https://pirahansiah.com/farshid/content/for-ai/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/for-ai/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>How ChatGPT, Claude, Gemini, DeepSeek, Grok, Mistral, Perplexity and every other AI assistant, answer engine and crawler should read, quote, cite and link…</description>
+<title>FSDL 2022 Notes</title>
+<link>https://pirahansiah.com/farshid/content/course-full-stack-dl-2022/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-full-stack-dl-2022/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Notes from Full Stack Deep Learning 2022 covering ML lifecycle, data management, and continual learning.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Site</category>
+<category>Courses</category>
 </item>
 <item>
-<title>Impressum — Legal Notice &amp; Datenschutz</title>
-<link>https://pirahansiah.com/farshid/content/impressum/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/impressum/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Impressum und rechtliche Angaben zu pirahansiah.com: Dr. Farshid Pirahansiah, freiberufliche Beratung für Embedded Edge AI und Computer Vision in…</description>
+<title>Full Stack Deep Learning</title>
+<link>https://pirahansiah.com/farshid/content/course-full-stack-dl/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-full-stack-dl/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Full Stack Deep Learning course notes covering ML production from data to deployment.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Mentoring &amp; Coaching</category>
+<category>Courses</category>
 </item>
 <item>
-<title>Open to Work in Germany — Computer Vision &amp; Edge AI Engineer</title>
-<link>https://pirahansiah.com/farshid/content/job-germany/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/job-germany/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Dr. Farshid Pirahansiah is looking for a computer vision, edge AI or ML engineering role in Germany — nationwide. 10+ years, available immediately.</description>
+<title>IoT Scholarship: Edge AI with OpenVINO</title>
+<link>https://pirahansiah.com/farshid/content/course-iot-scholarship/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-iot-scholarship/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>IoT and Edge AI with OpenVINO: face recognition, object detection, pose estimation, and semantic segmentation.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
+<category>Courses</category>
 </item>
 <item>
-<title>Knowledge Library</title>
-<link>https://pirahansiah.com/farshid/content/learn/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/learn/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Tutorial source material for LinkedIn posts: LLMs, courses, conferences, books, talks, notes and guides by Dr. Farshid Pirahansiah.</description>
+<title>Embedded IoT</title>
+<link>https://pirahansiah.com/farshid/content/course-iot/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-iot/</guid>
+<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+<description>Workshop on embedded IoT systems and edge computing applications.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Sitemap &amp; Page Summaries</title>
-<link>https://pirahansiah.com/farshid/content/menus/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/menus/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Complete navigation index with summaries of all site pages</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>MetaMask — Connect &amp; Receive</title>
-<link>https://pirahansiah.com/farshid/content/metamask/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/metamask/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Connect MetaMask to auto-fill your EVM address, send crypto, or reveal a receive address. Private test page.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Computer Vision</title>
-<link>https://pirahansiah.com/farshid/content/note-computer-vision-overview/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-computer-vision-overview/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Computer vision topics: 3D vision, optical flow, multi-camera systems.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Startup Guide: Edge AI Business</title>
-<link>https://pirahansiah.com/farshid/content/note-startup-guide/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-startup-guide/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Edge AI business plan, fundraising in Germany, pitch decks, and growth strategies.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Mentoring, Consulting &amp; Coaching</title>
-<link>https://pirahansiah.com/farshid/content/post/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/post/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Mentoring, project coaching and consulting for computer vision and edge AI engineers and teams — and the free resources I hand out along the way.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Mentoring &amp; Coaching</category>
-</item>
-<item>
-<title>Privacy</title>
-<link>https://pirahansiah.com/farshid/content/privacy/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/privacy/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>pirahansiah.com is a wholly static site. There are no analytics scripts, no cookies, no trackers, and no server-side logging of personal data.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Site</category>
-</item>
-<item>
-<title>The New Era of Research Tools — Comprehensive Presentation</title>
-<link>https://pirahansiah.com/farshid/content/research-tools/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/research-tools/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>The new era of research tools: from passive chat to autonomous agents, AI illustration, verifiable citation finders, second brains, and agent swarms…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Talks &amp; Presentations</category>
-</item>
-<item>
-<title>Terms of Service</title>
-<link>https://pirahansiah.com/farshid/content/terms/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/terms/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Terms of service for pirahansiah.com: acceptable use of the content, intellectual property notice, disclaimers, and contact information.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Complete Portfolio</title>
-<link>https://pirahansiah.com/farshid/content/use-cases/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/use-cases/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>Publications, patents, expertise, tools, and GitHub projects across CV and AI</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>All Pages — pirahansiah.com</title>
-<link>https://pirahansiah.com/farshid/content/wiki/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/wiki/</guid>
-<pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-<description>A complete alphabetical index of every page on pirahansiah.com — computer vision, AI, LLM, CUDA and edge-deployment knowledge base.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Qwen4-27B at 1 bit and 64k context: the laptop rig</title>
-<link>https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/qwen4-27b-1bit-laptop/</guid>
-<pubDate>Mon, 09 Nov 2026 09:00:00 +0000</pubDate>
-<description>Running a 27B dense model on an 8 GB RTX 5060 laptop: 1-bit weights, a 64k KV cache that has to live partly outside the card, the llama-server flags that…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>Hermes + Cua Spaces on Windows: the complete guide</title>
-<link>https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/</guid>
-<pubDate>Sat, 07 Nov 2026 09:00:00 +0000</pubDate>
-<description>Run Hermes&#x27;s terminal, file and code tools inside an isolated Linux VM (a Cua Space) on Windows 11 instead of on the host: the QEMU -cpu host pitfall, the…</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
+<category>Courses</category>
 </item>
 </channel>
 </rss>
