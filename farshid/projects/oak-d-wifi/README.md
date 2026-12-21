@@ -24,6 +24,7 @@ over SPI + 2.4 GHz Wi-Fi in Safari, and a combined RGB + depth dashboard.
 - **Images** — [images/](images/): board photo from `a.DNG` (`hardware_photo.jpg`), dashboard screenshot (`dashboard.png` from `b.png`), `depth_vis.png`, `depth16.png`, `depth_vis_raw.png`.
 - **X post cards** — [cards/](cards/): `x_post_01_cover.png` … `x_post_08_runbook.png` (1080×1350, 4 images per post, 2-post thread).
 - **Docs** — [docs/README.txt](docs/README.txt) (runbook text) and [docs/X_POST.md](docs/X_POST.md) (post copy + alt text).
+- **3D print** — [cad/](cad/): printable enclosure (`oak_box_tray.stl`, `oak_box_lid.stl`), robot adapter plate for the Lexibook POWERMAN MASTER (`robot_mount_plate.stl`), previews, parametric `build_oak_box.py` and [cad/README.txt](cad/README.txt).
 
 ## Quick facts
 

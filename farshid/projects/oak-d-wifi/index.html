@@ -95,6 +95,7 @@ footer{margin-top:56px;border-top:1px solid var(--bd);padding-top:16px;font:13px
 <li><a href="#wifi">2.4 GHz Wi-Fi join</a></li>
 <li><a href="#stream">End-to-end MJPEG over SPI</a></li>
 <li><a href="#dashboard">Depth over Wi-Fi dashboard</a></li>
+<li><a href="#enclosure">3D printable box + robot mount</a></li>
 <li><a href="#gotchas">Things that cost time</a></li>
 <li><a href="#runbook">Runbook</a></li>
 <li><a href="#cards">X post cards (8 × 1080×1350)</a></li>
@@ -702,8 +703,39 @@ if __name__ == &quot;__main__&quot;:
 </code></pre></div></details>
 </section>
 
+<section id="enclosure">
+<div class="sec-kick">07 · 3D printed enclosure + robot mount</div>
+<h2>Full 3D-printable box for the OAK-D WiFi</h2>
+<p class="sub">A complete enclosure built around the real <b>98 × 35 mm</b> DM1098OAKD_WIFI board (Luxonis dimension drawing): board pads and registers, lens apertures at 13.8 / 51.3 / 88.8 mm with raised bezels, right-end vent slots, left-end USB-C + micro-USB cable window, rear lid with four corner screws, and a 90 × 70 mm robot adapter plate for the <b>Lexibook POWERMAN MASTER</b> (double-sided tape / velcro / zip ties — no holes in the toy).</p>
+<div class="hero">
+<figure><img src="cad/preview_assembly.png" alt="Assembled OAK-D WiFi enclosure with robot mount plate"><figcaption>ASSEMBLED · 105.2 × 42.2 × 23.8 mm box + 90 × 70 mm robot plate</figcaption></figure>
+<figure><img src="cad/preview_tray_inside.png" alt="Tray open side: PCB support pads, registers, corner posts, USB window, vents"><figcaption>TRAY OPEN · PCB pads, registers, corner posts, USB window, 6 vent slots</figcaption></figure>
+</div>
+<div class="four">
+<div class="box"><div class="lab">Enclosure</div><div class="val">105.2×42.2×23.8</div><div class="sub">mm outer · wall 2.4 · cavity 100.4×37.4×19.0</div></div>
+<div class="box"><div class="lab">Lens apertures</div><div class="val">Ø12 / Ø17 / Ø12</div><div class="sub">outer OV9282 · centre IMX378 · raised bezels Ø17/Ø23/Ø17</div></div>
+<div class="box"><div class="lab">Lid</div><div class="val">4 × M3</div><div class="sub">corner screws into posts · print inside-face down, no supports</div></div>
+<div class="box"><div class="lab">Robot plate</div><div class="val">90×70×4</div><div class="sub">4× M3 counterbored · 4 zip-tie slots · flat tape face</div></div>
+</div>
+<div class="gal">
+<a class="card" href="cad/preview_assembly_back.png"><img src="cad/preview_assembly_back.png" alt="Robot side: lid bosses, tripod boss, plate" loading="lazy"><span>Robot side · lid bosses + 1/4-20 tripod boss + adaptor plate</span></a>
+<a class="card" href="cad/preview_tray_front.png"><img src="cad/preview_tray_front.png" alt="Tray front: lens apertures and bezels" loading="lazy"><span>Tray front · 3 lens apertures + bezels, left USB window</span></a>
+<a class="card" href="cad/preview_lid.png"><img src="cad/preview_lid.png" alt="Lid printed orientation" loading="lazy"><span>Lid · 4 corner screws, 4 M3 bosses, tripod boss, 2 zip slots</span></a>
+<a class="card" href="cad/preview_plate.png"><img src="cad/preview_plate.png" alt="Robot adapter plate" loading="lazy"><span>Robot adapter plate · 90×70×4 mm, counterbored M3 + strap slots</span></a>
+</div>
+<h3 style="margin-top:18px">Print files (STL, mm, already on z = 0)</h3>
+<ul class="clean">
+<li><b><a href="cad/oak_box_tray.stl">oak_box_tray.stl</a></b> — front shell, print lens-side down, supports off (~26 cm³)</li>
+<li><b><a href="cad/oak_box_lid.stl">oak_box_lid.stl</a></b> — flat lid, print inside-face down, supports off (~12 cm³)</li>
+<li><b><a href="cad/robot_mount_plate.stl">robot_mount_plate.stl</a></b> — robot adapter plate (~23 cm³)</li>
+<li><b><a href="cad/oak_box_assembly.stl">oak_box_assembly.stl</a></b> — assembled preview (not for printing)</li>
+<li><b><a href="cad/build_oak_box.py">build_oak_box.py</a></b> — parametric generator (trimesh + manifold3d) · <a href="cad/README.txt">cad/README.txt</a> — full print + assembly notes</li>
+</ul>
+<p class="sub"><b>Hardware:</b> 4 × M3×8 screws (lid → tray corner posts), 4 × M3×10 screws (robot plate → lid bosses), 2 mm EVA foam strip behind the PCB; lid boss centre doubles as a 1/4-20 tripod self-tap hole (Ø5.7 mm). <b>Print:</b> PLA or PETG, 0.4 mm nozzle, 0.2 mm layers, 3 walls, 20–25% gyroid, no supports; ~75 g total. <b>Assembly:</b> stick 2 mm foam on the lid, place the board lens-side down on the tray pads (lens barrels enter the bezel bores, USB plugs exit the left window), close lid with 4 × M3×8; screw the robot plate to the lid bosses with 4 × M3×10 and tape/velcro/zip-tie the plate to the robot chest, shoulder or head. The plate is a universal flat pad — measure the exact robot surface if you want a fitted clamp variant instead (source is parametric).</p>
+</section>
+
 <section id="gotchas">
-<div class="sec-kick">07 · Gotchas</div>
+<div class="sec-kick">08 · Gotchas</div>
 <h2>Things that cost time</h2>
 <div class="gotchas"><div class="g"><h3>Version pin</h3><p>The 2021 ESP32 SPI library was built against depthai 2.15.3; 2.17 and 2.34 produced garbled framing (Content-length garbage, SOI 0 EOI 0). 2.15.3 has no arm64 wheel → x86_64 Python 3.9 venv under Rosetta.</p></div><div class="g"><h3>Frozen docs</h3><p>Luxonis archived esp32-spi-message-demo (community support only) and current docs no longer list the OAK-D WiFi — the old toolchain has to be pinned: ESP-IDF v4.4.8, pip cmake 3.31.6 (Brew cmake 4 breaks IDF 4.4), -std=gnu++14 patch in depthai-spi-api and main.</p></div><div class="g"><h3>Restart order</h3><p>Restarting the host feeder while the ESP32 keeps reading SPI misaligns the stream framing. Reset the ESP32 (pulse RTS) with the feeder already running, then wait ~10 s for WiFi.</p></div><div class="g"><h3>USB power</h3><p>1280×720 RGB plus depth alignment crashed the Myriad X once (X_LINK_DEVICE_NOT_FOUND, device rebooted). 640×360 RGB was stable; use a powered hub if it recurs.</p></div><div class="g"><h3>Orientation</h3><p>On the desk the colour camera first came out rotated 180°, rotated back in software for display. Mount it right way up, or rotate.</p></div><div class="g"><h3>Harmless warning</h3><p>The ESP32 bootloader logs “Detected size(4096k) larger than the size in the binary image header(2048k)” — the image fits in 2 MB and flashes fine.</p></div></div>
 <h3 style="margin-top:22px">The occasional tick from the board</h3>
@@ -711,7 +743,7 @@ if __name__ == &quot;__main__&quot;:
 </section>
 
 <section id="runbook">
-<div class="sec-kick">08 · Runbook</div>
+<div class="sec-kick">09 · Runbook</div>
 <h2>Reproduce it</h2>
 <p class="sub">Everything lives under <code>~/oak-depth</code> on the Mac. Venvs: <code>~/.venvs/depthai</code> (3.13, Python 3.12) for USB depth; <code>~/.venvs/depthai215x86</code> (2.15.3.0, x86_64 Python 3.9 under Rosetta) for the SPI feeder/dashboard; <code>~/oak-depth/esp32-spi-message-demo</code> (ESP-IDF project, v4.4.8) for the ESP32 firmware.</p>
 <pre class="term"><code># 1 · depth preview (DepthAI 3.13 · Python 3.12)
@@ -735,14 +767,14 @@ bash ~/oak-depth/reflash_esp32.sh</code></pre>
 </section>
 
 <section id="cards">
-<div class="sec-kick">09 · X / social cards</div>
+<div class="sec-kick">10 · X / social cards</div>
 <h2>8 cards · 1080×1350 · click to open full size</h2>
 <p class="sub">Post 1 attaches 01–04; Post 2 (reply) attaches 05–08. Copy and alt text: <a href="docs/X_POST.md">docs/X_POST.md</a>.</p>
 <div class="gal"><a class="card" href="cards/x_post_01_cover.png"><img src="cards/x_post_01_cover.png" alt="01 · Cover" loading="lazy"><span>01 · Cover</span></a><a class="card" href="cards/x_post_02_hardware.png"><img src="cards/x_post_02_hardware.png" alt="02 · Hardware" loading="lazy"><span>02 · Hardware</span></a><a class="card" href="cards/x_post_03_depth.png"><img src="cards/x_post_03_depth.png" alt="03 · Depth over USB" loading="lazy"><span>03 · Depth over USB</span></a><a class="card" href="cards/x_post_04_esp32.png"><img src="cards/x_post_04_esp32.png" alt="04 · ESP32 bring-up" loading="lazy"><span>04 · ESP32 bring-up</span></a><a class="card" href="cards/x_post_05_wifi.png"><img src="cards/x_post_05_wifi.png" alt="05 · Wi-Fi join" loading="lazy"><span>05 · Wi-Fi join</span></a><a class="card" href="cards/x_post_06_end_to_end.png"><img src="cards/x_post_06_end_to_end.png" alt="06 · End-to-end stream" loading="lazy"><span>06 · End-to-end stream</span></a><a class="card" href="cards/x_post_07_gotchas.png"><img src="cards/x_post_07_gotchas.png" alt="07 · Gotchas" loading="lazy"><span>07 · Gotchas</span></a><a class="card" href="cards/x_post_08_runbook.png"><img src="cards/x_post_08_runbook.png" alt="08 · Runbook" loading="lazy"><span>08 · Runbook</span></a></div>
 </section>
 
 <section id="files">
-<div class="sec-kick">10 · Files</div>
+<div class="sec-kick">11 · Files</div>
 <h2>All files in this folder</h2>
 <ul class="clean">
 <li><b>index.html</b> — this full page (text + code + images)</li>
@@ -750,6 +782,7 @@ bash ~/oak-depth/reflash_esp32.sh</code></pre>
 <li><b>code/</b> — <a href="code/oak_depth_live.py">oak_depth_live.py</a>, <a href="code/oak_depth_snapshot.py">oak_depth_snapshot.py</a>, <a href="code/oak_feeder_depth_server.py">oak_feeder_depth_server.py</a>, <a href="code/oak_make_cards.py">oak_make_cards.py</a>, <a href="code/oak_doc_assets.py">oak_doc_assets.py</a>, <a href="code/reflash_esp32.sh">reflash_esp32.sh</a>, <a href="code/idf_run.sh">idf_run.sh</a>, <a href="code/setup_idf.sh">setup_idf.sh</a>, <a href="code/feeder_main.py">feeder_main.py</a></li>
 <li><b>images/</b> — <a href="images/hardware_photo.jpg">hardware_photo.jpg</a> (from a.DNG), <a href="images/dashboard.png">dashboard.png</a> (b.png), <a href="images/depth_vis.png">depth_vis.png</a>, <a href="images/depth16.png">depth16.png</a>, <a href="images/depth_vis_raw.png">depth_vis_raw.png</a></li>
 <li><b>cards/</b> — x_post_01_cover.png … x_post_08_runbook.png (above)</li>
+<li><b>cad/</b> — oak_box_tray.stl, oak_box_lid.stl, robot_mount_plate.stl, oak_box_assembly.stl, previews, build_oak_box.py, README.txt</li>
 <li><b>docs/</b> — <a href="docs/README.txt">README.txt</a> (full runbook text), <a href="docs/X_POST.md">X_POST.md</a> (post copy + alt text)</li>
 </ul>
 </section>
