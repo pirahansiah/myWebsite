@@ -1,52 +1,51 @@
-OAK-D WiFi camera box v2 — SINGLE COLOUR ORANGE, no names, no robot plate
-=====================================================================
+OAK-D WiFi camera box v3 — SINGLE COLOUR ORANGE, magnetic lid, 2 cm cable chamber
+=============================================================================
 Files
-  OAK_D_WiFi_box_ORANGE_single.3mf   Bambu Studio A1 mini project, ONE filament: PETG orange #FF6A13
-  oak_box_tray.stl                  bottom tray, print flat (front/camera face on bed), zmin 0
-  oak_box_lid.stl                   lid, print with outside face on bed, zmin 0 (friction lip up)
-  build_orange_box.py               parametric generator (all constants at top)
-  preview_*.png                     quick geometry renders
+  OAK_D_WiFi_box_ORANGE_single.3mf   A1 mini project, ONE filament PETG orange #FF6A13
+  oak_box_tray.stl                   tray, print front/camera face down (zmin 0)
+  oak_box_lid.stl                    lid, print outside face down (zmin 0; lip + magnet pockets up)
+  build_orange_box_v3.py             parametric generator (all constants at top)
+  preview_*.png                      quick geometry renders
 
-Board (Luxonis DM1098OAKD_WIFI / DM1098OAKW R0M0E0)
-  PCB 98 x 35 mm, 1.6 mm thick; camera row 8.5 mm from the lens long edge (26.5 mm from the other).
-  Camera centres measured from the USB-C end: 13.8 mm (OV9282, bore dia 12), 51.3 mm (IMX378,
-  bore dia 17), 88.8 mm (OV9282, bore dia 12).
-  Correct handling (heatsink up / open box):
-    - white J11 shutter connector on the LEFT short edge
-    - USB-C, micro-USB and 5 V DC barrel jack ALL on the RIGHT short edge.
-      Across the 35 mm width from the lens-side edge: USB-C ~9.8 mm, micro-USB ~19.8 mm,
-      DC barrel ~25.5 mm. micro-USB is on the camera side of the PCB; USB-C and barrel on the
-      heatsink side. This is why all cable openings are now in the RIGHT end wall, not the left
-      end or a long wall.
+Board (DM1098OAKD_WIFI / DM1098OAKW R0M0E0), confirmed with d.DNG ruler photo:
+  PCB 98 x 35 x 1.6 mm; cameras 13.8 / 51.3 / 88.8 mm from the USB-C end (37.5 mm pitch),
+  8.5 mm from the lens-side long edge (26.5 mm from the other). In the mounted orientation
+  (heatsink up, open box): white J11 on the LEFT short end; USB-C, micro-USB and 5 V DC barrel
+  ALL on the RIGHT short end (across 35 mm width: USB-C ~9.8, micro-USB ~19.8, barrel ~25.5 mm);
+  micro-USB on the camera side, USB-C/barrel on the heatsink side.
+  Camera apertures (tray front wall): (12.2, 11.5) dia 12, (49.7, 11.5) dia 17, (87.2, 11.5) dia 12.
 
-Enclosure (mm)
-  Outer 104.0 x 41.0 x 23.3 (R4 corners)   wall 2.0   front 2.0   lid 2.0
-  Inner 100.0 x 37.0 x 19.3                board clearance 1.0 mm all sides
-  Board camera-side face at z = 10.8 from outer front: 8.8 mm front clearance (camera modules),
-  8.9 mm rear clearance (heatsink + ESP32). Board back at z = 12.4; lid inner face z = 21.3.
-  Camera apertures (in tray front wall, no raised bezels):
-    (12.2, 11.5) dia 12 ; (49.7, 11.5) dia 17 ; (87.2, 11.5) dia 12
-    [world X from the J11/left end; USB-C is at the right end]
-  PCB support pads: 8 pads dia 4.0 x 8.8 high at y = 24.0 and 32.5, x = 8/37.3/66.7/96
-    (two rows on the free half of the board, clear of every lens bore).
-  Connector bay in RIGHT end wall: y = 6.0..35.0, z = 4.0..19.0 (one wide opening clears all
-    three plugs/overmolds; the board edge sits 1 mm behind the inner wall).
-  Side cooling slots: 2 x 5 mm through both long walls at x = 30/39/48/57, z = 13.5..18.5.
-  Lid: plain 2.0 mm plate + 3 mm friction lip (1.0 mm thick, 0.12 mm clearance), printed outside
-    face on bed; 4 x 2 x 12 mm vent slots over the heatsink at x = 34/42/50/58, y = 14.5..26.5.
-  No screw posts, no hardware, no camera bezels, no names, no robot plate.
+v3 changes
+  - MAGNETIC LID replaces screws (you supplied small disc magnets). Default pockets are for
+    6 x 2 mm magnets: pocket dia 6.2 mm, depth 2.1 mm, 4 pairs = 8 magnets total, in four
+    external tabs on the long walls at (14, 1), (14, 40), (110, 1), (110, 40).
+    Tray tabs: solid from z=16 up to rim 21.3; magnet drops in from rim top, flush at 21.3.
+    Lid ears: flange 3.0 mm thick; magnet drops into pocket on inner face (print top), leaving
+    0.9 mm outer skin; magnet faces meet at the tray rim plane z=21.3 for direct attraction.
+    Lid lip is notched around the 4 tabs (0.2 mm clearance) and still locates the lid.
+    If your magnets are not 6 x 2 mm, change MAG_D / MAG_T at the top of build_orange_box_v3.py.
+  - CABLE SPACE: +20 mm (2 cm) chamber at the connector/right end between PCB connector edge
+    (x=101) and inner right wall (x=122), plus a 30 x 15.5 mm exit bay in the right end wall
+    (y 5..35, z 4..19.5). Total outer length now 124 mm; width 41 mm (47.4 mm across the 4 magnet
+    tabs); tray height 21.3 mm; lid 3.0 mm; assembled height 24.3 mm.
+    Change CABLE_SPACE at top for more/fewer cm.
+  - Unchanged from v2: 2 mm walls, 1 mm board side clearance, 8.8 mm camera-side and 8.9 mm
+    heatsink-side clearance (PCB front plane z=10.8, back z=12.4, lid inner face z=21.3),
+    8 support pads under the board footprint, flat camera face (no bezels), 4 side vents per
+    long wall over the heatsink, 4 lid vents. No names, no robot plate, no black filament.
 
-Print
-  Bambu A1 mini 0.4, Textured PEI, 0.20 mm Standard, 3 walls, 20% gyroid, no supports, no brim,
-  no skirt, no prime tower. Single PETG orange filament. Layout in 3MF: tray centre (90, 67.5),
-  lid centre (90, 112.5) on the 180 x 180 plate.
-  Assembly: print both flat; clean the 3 lens apertures and connector bay; place the board
-  lens-side down on the 8 pads (lenses into the 3 floor holes; cable connectors at the open right
-  end); press the lid's friction lip into the tray (optional small drop of glue or thin tape on
-  the lip). A 8 mm EVA foam pad can be pressed behind the PCB if you want it held down.
+Print / assembly
+  A1 mini 0.4, Textured PEI, 0.20 mm Standard, 3 walls, 20% gyroid, no supports, no brim/skirt,
+  no prime tower; single orange PETG. 3MF layout: tray centre (90, 60), lid centre (90, 120) on
+  the 180 x 180 plate. Print both flat; press magnets into the 8 pockets (check polarity: tray
+  magnet top faces lid magnet opposite pole; glue with a drop of CA); place PCB lens-side down on
+  the pads with the 3 lenses in the floor apertures and connectors facing the 2 cm chamber; press
+  the lid on. Optional 8 mm EVA foam strip on the lid side presses the PCB onto the pads.
+  Cable chamber fits the 3 plugs/overmolds and bends inside the 20 mm space before exiting the bay.
 
-Checks done
-  Tray/lid watertight, zmin = 0. Front ray-casts through all 3 camera bores pass; solid wall
-  between apertures; right connector bay ray-tested open at USB-C/micro/barrel heights; left end
-  solid. Bambu CLI slice: return_code 0, warning_message empty, 1 filament, ~29.9 g used,
-  filament_change_times 0, no Prime tower feature.
+Verified
+  Tray and lid watertight, zmin 0. All 3 apertures open; solid wall between them; right connector
+  bay open at USB-C/micro/barrel heights; left end solid; 4 tray + 4 lid magnet pockets blind
+  (no through-holes; tray floor 2.1 mm below rim top; lid 0.9 mm outer skin).
+  Bambu CLI slice: return_code 0, warning_message empty, one filament, 37.3 g orange PETG,
+  filament_change_times 0, no prime tower.
