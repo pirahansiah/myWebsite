@@ -59,10 +59,12 @@ LEFT_Y0, LEFT_Y1 = 32.0, 54.0                # left: white J11 shutter-sync conn
 LEFT_Z0, LEFT_Z1 = 5.0, 37.0
 
 # ---------------- magnets: 6 places = 3 per long wall ----------------
-MAG_D = 6.0
-MAG_T = 2.0
-MAG_POCKET_D = MAG_D + 0.2                   # 6.2
-MAG_POCKET_DEPTH = MAG_T + 0.1               # 2.1
+MAG_D = 4.0                                  # Farshid's magnets: 4 x 1.5 mm round neodymium
+MAG_T = 1.5
+MAG_POCKET_D = MAG_D + 0.2                   # 4.2
+MAG_POCKET_DEPTH = MAG_T + 0.1               # 1.6
+MAG_BOSS_R = 3.2                             # tray inner support boss around each magnet (1.1 mm ring)
+MAG_BACKING = 1.6                            # solid material behind tray magnet pocket
 MAG_X = [18.0, OUT_L / 2, OUT_L - 18.0]      # 18, 82, 146
 MAG_Z = 33.0                                 # world z centre of magnets in tray wall (above vents)
 SKIRT_GAP = 0.15
@@ -135,6 +137,15 @@ for py in (ENV_Y0 + 5.0, ENV_Y0 + BOARD_ENV_W - 5.0):
         pads.append(cyl(px, py, PAD_R, FRONT_T - 0.2, ENV_Z0, 32))
 tray = union([tray] + pads)
 
+# closed-back magnet supporters on the inside of the tray long walls (big-box magnets glue in
+# from the outside into a blind dia 4.2 x 1.6 pocket backed by 1.6 mm of this boss material)
+mag_bosses = []
+for x in MAG_X:
+    mag_bosses.append(cyl_y(x, 0.0, WALL + (MAG_BACKING - (WALL - MAG_POCKET_DEPTH)), MAG_Z, MAG_BOSS_R, 40))
+    mag_bosses.append(cyl_y(x, OUT_W - (WALL + (MAG_BACKING - (WALL - MAG_POCKET_DEPTH))), OUT_W,
+                            MAG_Z, MAG_BOSS_R, 40))
+tray = union([tray] + mag_bosses)
+
 cut = []
 for (cx, cy), cr in cams_sorted:
     cut.append(cyl(cx, cy, cr, -1.0, FRONT_T + 1.0, 64))
@@ -144,10 +155,10 @@ cut.append(bx(-1.0, LEFT_Y0, LEFT_Z0, WALL + 1.0, LEFT_Y1, LEFT_Z1))
 for vx in (58.0, 72.0, 86.0, 100.0):
     cut.append(bx(vx - 1.0, -1.0, 13.5, vx + 1.0, WALL + 1.0, 18.5))
     cut.append(bx(vx - 1.0, OUT_W - WALL - 1.0, 13.5, vx + 1.0, OUT_W + 1.0, 18.5))
-# 6 magnet holes straight through the two long walls (3 per side)
+# 6 blind magnet pockets in the tray long walls, opening on the OUTSIDE faces (glue 4 x 1.5 mm magnets)
 for x in MAG_X:
-    cut.append(cyl_y(x, -1.0, WALL + 1.0, MAG_Z, MAG_POCKET_D / 2))
-    cut.append(cyl_y(x, OUT_W - WALL - 1.0, OUT_W + 1.0, MAG_Z, MAG_POCKET_D / 2))
+    cut.append(cyl_y(x, -1.0, MAG_POCKET_DEPTH, MAG_Z, MAG_POCKET_D / 2, 40))
+    cut.append(cyl_y(x, OUT_W - MAG_POCKET_DEPTH, OUT_W + 1.0, MAG_Z, MAG_POCKET_D / 2, 40))
 tray = diff(tray, cut)
 tray_print = on_bed(tray)
 tray_print.export(os.path.join(HERE, "oak_box_tray.stl"))
@@ -211,28 +222,32 @@ assert not [p for p in loc if -0.001 <= p[0] <= WALL], ("left J11 bay blocked",)
 loc, _, _ = tray.ray.intersects_location([[-5.0, 12.0, 20.0]], [[1.0, 0, 0]], multiple_hits=True)
 assert any(-0.001 <= p[0] <= WALL for p in loc)
 checks["left_J11_bay_open"] = True
-# 6 tray magnet through-holes open at their centres; wall solid 4 mm away
+# 6 tray magnet blind pockets opening outside, backed by at least MAG_BACKING solid boss
 for x in MAG_X:
-    for y_wall in (WALL / 2, OUT_W - WALL / 2):
-        loc, _, _ = tray.ray.intersects_location([[x, -5.0, MAG_Z]], [[0, 1.0, 0]], multiple_hits=True)
-        hits = [p for p in loc if -0.01 <= p[1] <= OUT_W + 0.01 and abs(p[0] - x) < 0.5]
-        if y_wall < 20:
-            assert not [p for p in hits if 0 <= p[1] <= WALL], ("tray magnet hole blocked", x, y_wall)
-        else:
-            assert not [p for p in hits if OUT_W - WALL <= p[1] <= OUT_W], ("tray magnet hole blocked", x, y_wall)
-    loc, _, _ = tray.ray.intersects_location([[x - 4.2, -5.0, MAG_Z]], [[0, 1.0, 0]], multiple_hits=True)
-    assert any(0 <= p[1] <= WALL for p in loc), ("tray wall missing near magnet", x)
-checks["tray_6_magnet_holes_open"] = True
+    # top wall y=0 outer face
+    loc, _, _ = tray.ray.intersects_location([[x, -5.0, MAG_Z]], [[0, 1.0, 0]], multiple_hits=True)
+    ys = sorted([p[1] for p in loc if abs(p[0] - x) < 0.4 and abs(p[2] - MAG_Z) < 0.4])
+    assert ys and abs(ys[0] - MAG_POCKET_DEPTH) < 0.35, ("tray top magnet pocket depth", x, ys[:4])
+    assert len(ys) >= 2 and ys[-1] - ys[0] > MAG_BACKING - 0.3, ("tray top magnet backing", x, ys[:4])
+    # bottom wall y=OUT_W outer face
+    loc, _, _ = tray.ray.intersects_location([[x, OUT_W + 5.0, MAG_Z]], [[0, -1.0, 0]], multiple_hits=True)
+    ys = sorted([p[1] for p in loc if abs(p[0] - x) < 0.4 and abs(p[2] - MAG_Z) < 0.4], reverse=True)
+    assert ys and abs((OUT_W - ys[0]) - MAG_POCKET_DEPTH) < 0.35, ("tray bottom magnet pocket depth", x, ys[:4])
+    assert len(ys) >= 2 and ys[0] - ys[-1] > MAG_BACKING - 0.3, ("tray bottom magnet backing", x, ys[:4])
+    # wall/boss solid around pocket (1.1 mm ring): ray offset 2.8 mm from centre must hit boss
+    loc, _, _ = tray.ray.intersects_location([[x + 2.8, -5.0, MAG_Z]], [[0, 1.0, 0]], multiple_hits=True)
+    assert any(0 <= p[1] <= WALL + 1.3 for p in loc), ("tray magnet boss ring", x)
+checks["tray_6_magnet_pockets_blind_with_boss"] = True
 # 6 lid magnet pockets blind (solid outer skin)
 for x in MAG_X:
     loc, _, _ = lid.ray.intersects_location([[x, 5.0, LID_MAG_Z]], [[0, -1.0, 0]], multiple_hits=True)
     hits_y = sorted([p[1] for p in loc if abs(p[0] - x) < 0.5 and abs(p[2] - LID_MAG_Z) < 0.5])
-    # top inner face at -0.15; outer skin at -2.95; ray from +5 should first hit inner surface? at x,z inside hole
-    # it enters hole (no solid until outer skin ~ -2.25..-2.95) -> first hit ~ -2.25
-    assert hits_y and hits_y[0] < -SKIRT_GAP - MAG_POCKET_DEPTH + 0.3, ("lid top magnet through", x, hits_y)
+    assert hits_y and hits_y[0] < -SKIRT_GAP - MAG_POCKET_DEPTH + 0.35, ("lid top magnet through", x, hits_y)
+    assert hits_y[0] > -SKIRT_OUT - 0.4, ("lid top magnet outer skin thin", x, hits_y, SKIRT_OUT)
     loc, _, _ = lid.ray.intersects_location([[x, OUT_W - 5.0, LID_MAG_Z]], [[0, 1.0, 0]], multiple_hits=True)
     hits_y = sorted([p[1] for p in loc if abs(p[0] - x) < 0.5 and abs(p[2] - LID_MAG_Z) < 0.5])
-    assert hits_y and hits_y[0] > OUT_W + SKIRT_GAP + MAG_POCKET_DEPTH - 0.3, ("lid bottom magnet through", x, hits_y)
+    assert hits_y and hits_y[0] > OUT_W + SKIRT_GAP + MAG_POCKET_DEPTH - 0.35, ("lid bottom magnet through", x, hits_y)
+    assert hits_y[0] < OUT_W + SKIRT_OUT + 0.4, ("lid bottom magnet outer skin thin", x, hits_y, SKIRT_OUT)
 checks["lid_6_magnet_pockets_blind"] = True
 
 print("board full envelope:", BOARD_ENV_L, "x", BOARD_ENV_W, "x", BOARD_ENV_H, "| extra each side", EXTRA)
@@ -240,7 +255,9 @@ print("outer box:", OUT_L, "x", OUT_W, "x", OUT_D, "mm tray; lid footprint", OUT
       round(OUT_W + 2 * SKIRT_OUT, 1), "x", LID_T, "(plus skirt to z", SKIRT_H, "print)")
 print("cable chambers BOTH ends:", CABLE_SPACE, "mm each (+", EXTRA, "mm side margin); board envelope x=", ENV_X0, "..", ENV_X0 + BOARD_ENV_L, "y=", ENV_Y0, "..", ENV_Y0 + BOARD_ENV_W, "z=", ENV_Z0, "..", ENV_Z0 + BOARD_ENV_H)
 print("magnet places:", len(MAG_X) * 2, "(3 per long wall x2 walls); x =", MAG_X, "z =", MAG_Z,
-      "; pockets dia", MAG_POCKET_D, "depth", MAG_POCKET_DEPTH, "for", MAG_D, "x", MAG_T, "magnets")
+      "; pockets dia", MAG_POCKET_D, "depth", MAG_POCKET_DEPTH, "for", MAG_D, "x", MAG_T, "mm magnets")
+print("tray magnet bosses: radius", MAG_BOSS_R, ", backing behind pocket", MAG_BACKING, "mm;",
+      "lid pocket outer skin", round(SKIRT_T - MAG_POCKET_DEPTH, 2), "mm")
 print("lid skirt: gap", SKIRT_GAP, "thickness", SKIRT_T, "height", SKIRT_H, "print; outer width",
       round(OUT_W + 2 * SKIRT_OUT, 1))
 print("camera holes:", [(round(x, 1), round(y, 1), r) for (x, y), r in cams_sorted])
@@ -278,11 +295,11 @@ def render(parts, path, elev, azim, title):
 
 ORG = (1.0, 0.45, 0.05)
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_front.png"), -30, -60,
-       "Tray v6 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
+       "Tray v7 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_inside.png"), 35, 120,
-       "Tray v6 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
+       "Tray v7 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
 render([(lpow, ORG)], os.path.join(HERE, "preview_lid.png"), 35, -120,
-       "Lid v6 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
+       "Lid v7 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
 render([(tpow, ORG), (lpow, ORG)], os.path.join(HERE, "preview_plate_layout.png"), 40, -70,
-       "v6 orange parts (print files)")
+       "v7 orange parts (print files)")
 print("previews written")

@@ -1,4 +1,4 @@
-OAK-D WiFi camera box v6 — SINGLE COLOUR ORANGE, 6 magnet places, no supports
+OAK-D WiFi camera box v7 — SINGLE COLOUR ORANGE, 6 magnet places for 4 x 1.5 mm magnets, no supports
 ========================================================================
 Sized to Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm (110 x 50 x 30 mm).
 
@@ -41,3 +41,18 @@ Print (no supports needed)
   circular/rectangular spans inside the 6.2 mm holes, vents and slots are short bridges; slicer
   uses no support material. Slice check: return_code 0, warning empty, one filament, 101.0 g
   orange PETG, 0 filament changes, no Prime tower.
+
+
+v7 magnet update (22 Dec 2026) — actual magnets: 4 mm dia x 1.5 mm thick neodymium
+  MAG_D = 4.0, MAG_T = 1.5; pockets dia 4.2 mm, depth 1.6 mm.
+  6 places unchanged: 3 per long wall x 2 walls = 6 pairs (12 magnets), x = 18 / 82 / 146, z = 33.
+  Tray "big box": blind pockets opening on the OUTSIDE face of each long wall, each surrounded
+    by an inner support boss radius 3.2 mm that protrudes 1.2 mm into the cavity and leaves
+    1.6 mm solid backing behind the magnet pocket. The magnet is glued from outside (dab of
+    CA/epoxy on the back), sits flush/slightly recessed, and cannot fall through into the box.
+    Bosses clear the 110 x 50 board envelope (y=7..57) by 3.8 mm and sit above the side vents.
+  Lid: skirt rails have 6 blind dia 4.2 x 1.6 pockets opening on the inner face; outer skin
+    behind each magnet is 1.2 mm. Magnet faces meet across the 0.15 mm skirt gap at the rim.
+  No separate magnet holder/supporter needed; supports still OFF (slice: no Support feature,
+    warning empty, one filament, 101.8 g orange PETG, 0 colour changes). Small 1.2 mm bosses are
+    short vertical bumps from the wall; no support material.
