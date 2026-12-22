@@ -22,15 +22,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # ---------------- board / enclosure parameters (mm) ----------------
 # Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm.
 BOARD_ENV_L, BOARD_ENV_W, BOARD_ENV_H = 110.0, 50.0, 30.0
-WALL = 2.0
+WALL = 1.6
 EXTRA = 5.0                                  # extra space on EVERY side of that 110 x 50 x 30 envelope
 CABLE_SPACE = 20.0                           # extra cable connection space at EACH end (2 cm)
 BASE_L = BOARD_ENV_L + 2 * EXTRA + 2 * WALL  # 124.0 before cable chambers
 OUT_L = BASE_L + 2 * CABLE_SPACE             # 164.0
 OUT_W = BOARD_ENV_W + 2 * EXTRA + 2 * WALL   # 64.0
-FRONT_T = 2.0
+FRONT_T = 1.6
 Z_LID = FRONT_T + BOARD_ENV_H + 2 * EXTRA    # 42.0 tray rim / lid inner face
-LID_T = 3.0
+LID_T = 1.6
 OUT_D = Z_LID + LID_T                        # 45.0
 INNER_L = OUT_L - 2 * WALL                   # 160
 INNER_W = OUT_W - 2 * WALL                   # 60
@@ -70,9 +70,9 @@ MAG_BACKING = 1.6                            # solid material behind tray magnet
 MAG_X = [18.0, OUT_L / 2, OUT_L - 18.0]      # 18, 82, 146
 MAG_Z = 33.0                                 # world z centre of magnets in tray wall (above vents)
 SKIRT_GAP = 0.15
-SKIRT_T = 2.8
+SKIRT_T = 2.4
 SKIRT_OUT = SKIRT_GAP + SKIRT_T              # 2.95 outside tray outer wall
-SKIRT_H = 18.0                               # lid print height; skirt reaches world z=27 (above vents)
+SKIRT_H = 15.5                               # lid print height; skirt reaches world z=27 (above vents)
 LID_MAG_Z = OUT_D - MAG_Z                    # 12.0 print-z of lid magnet pockets
 LID_MAG_Y_TOP = -SKIRT_GAP - MAG_POCKET_DEPTH / 2
 LID_MAG_Y_BOT = OUT_W + SKIRT_GAP + MAG_POCKET_DEPTH / 2
@@ -297,11 +297,11 @@ def render(parts, path, elev, azim, title):
 
 ORG = (1.0, 0.45, 0.05)
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_front.png"), -30, -60,
-       "Tray v9 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
+       "Tray v10 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_inside.png"), 35, 120,
-       "Tray v9 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
+       "Tray v10 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
 render([(lpow, ORG)], os.path.join(HERE, "preview_lid.png"), 35, -120,
-       "Lid v9 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
+       "Lid v10 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
 render([(tpow, ORG), (lpow, ORG)], os.path.join(HERE, "preview_plate_layout.png"), 40, -70,
-       "v9 orange parts (print files)")
+       "v10 orange parts (print files)")
 print("previews written")

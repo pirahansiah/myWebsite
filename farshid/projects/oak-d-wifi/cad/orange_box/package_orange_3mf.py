@@ -12,11 +12,14 @@ BED = (90.0, 90.0)
 OUT = os.path.join(HERE, "OAK_D_WiFi_box_ORANGE_single.3mf")
 CFG = os.path.join(HERE, "build", "orange_cli_dump.config")
 PARTS = [
-    ("tray", os.path.join(HERE, "oak_box_tray.stl"), "OAK-D WiFi box tray v9 camera holes 40mm both sides, side dia 20 covers 35..40 (orange PETG)", (90.0, 52.0)),
-    ("lid", os.path.join(HERE, "oak_box_lid.stl"), "OAK-D WiFi box lid v9 6-magnet skirt (orange PETG)", (90.0, 125.0)),
+    ("tray", os.path.join(HERE, "oak_box_tray.stl"), "OAK-D WiFi box tray v10 light 2wall 15pct infill (orange PETG)", (90.0, 52.8)),
+    ("lid", os.path.join(HERE, "oak_box_lid.stl"), "OAK-D WiFi box lid v10 light (orange PETG)", (90.0, 124.6)),
 ]
 
 cfg = m.fix_project_settings(json.load(open(CFG)), [ORANGE])
+# lighter box: 2 walls, 15% gyroid (Farshid does not need a very strong box)
+cfg["wall_loops"] = "2"
+cfg["sparse_infill_density"] = "15%"
 # single filament: no tower, no skirt/brim, 3 walls, 20% gyroid, textured PEI
 assert m.fix_project_settings is not None
 meshes = {}

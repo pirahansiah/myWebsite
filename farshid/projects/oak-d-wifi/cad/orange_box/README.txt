@@ -1,4 +1,4 @@
-OAK-D WiFi camera box v9 — SINGLE COLOUR ORANGE, 6x 4x1.5 magnets, camera holes nominal 40/40 with oversized side holes, no supports
+OAK-D WiFi camera box v10 — LIGHT single-colour orange, 6x 4x1.5 magnets, cameras 40/40 holes dia20 sides, no supports
 ========================================================================
 Sized to Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm (110 x 50 x 30 mm).
 
@@ -75,3 +75,18 @@ v9 camera holes (22 Dec 2026): nominal 40 mm BOTH sides, oversized side holes co
   Everything else unchanged: 164 x 64 x 42 tray, 164 x 69.9 lid, 45 assembled; 6 magnet places
   for 4 x 1.5 mm magnets (x 18/82/146, z 33) with tray bosses and lid skirt pockets; supports OFF;
   single orange PETG, slice PASS 101.0 g, no warnings, no prime tower.
+
+
+v10 lighter box (22 Dec 2026) — 101 g -> 80.2 g orange PETG
+  - Wall thickness 2.0 -> 1.6 mm (all walls and tray floor/front); lid plate 3.0 -> 1.6 mm;
+    lid skirt rails 2.8 -> 2.4 mm thick, 18 -> 15.5 mm print height.
+  - Print settings: 2 wall loops (was 3), 15% gyroid infill (was 20%).
+  - Inner cavity unchanged 160 x 60 x 40 mm: 110 x 50 x 30 board still has 5 mm extra every side
+    + 20 mm cable chamber each end. Outer tray 163.2 x 63.2 x 41.6; lid 163.2 x 68.3 x 1.6 plate
+    + skirt; assembled 163.2 x 68.3 x 43.2 mm.
+  - Magnet pockets unchanged 6 pairs for 4 x 1.5 mm magnets; tray bosses still give 1.6 mm solid
+    backing behind each pocket; lid skirt pocket outer skin now 0.8 mm.
+  - Camera holes unchanged: (41.8, 22.6) dia20, (81.8, 22.6) dia17, (121.8, 22.6) dia20
+    (nominal 40 mm both sides; side dia20 covers 35..40 mm).
+  - Slice: PASS, return 0, warning empty, 1 filament, 80.2 g orange PETG, 0 filament changes,
+    no supports, no prime tower.
