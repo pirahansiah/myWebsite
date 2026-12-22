@@ -14,3 +14,12 @@ Name text (added 22 Dec 2026)
     extruder 2 (orange) on the black tray + lid; extruder 1 (black) on the orange plate.
   Slice check: 2 filaments, 35 swaps, 49.8 g black + 21.7 g orange, 3 h 31 min total, no prime tower.
   Text-only STLs in cad/bambu/text/; diagnostic views name_text_*.png.
+
+Prime tower removal in Bambu Studio GUI (fixed 22 Dec 2026)
+- The 3MF now lists the changed process keys in project_settings.config -> different_settings_to_system[0]
+  (enable_prime_tower;wall_loops;sparse_infill_density;sparse_infill_pattern;brim_type;brim_width;
+  prime_tower_width;prime_tower_brim_width). Without that list Studio reloads the stock preset where
+  enable_prime_tower=1 and shows a purge cube at wipe_tower_x/y even though the JSON says 0.
+- With the list, opening the project shows NO cube/marker on the plate; disabled state is respected.
+  Studio may show one green informational tip ('Prime tower improves... recommended'); that is not a
+  warning and does not add anything to the plate.
