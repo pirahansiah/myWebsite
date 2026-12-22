@@ -22,9 +22,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BOARD_L, BOARD_W, BOARD_T = 98.0, 35.0, 1.6
 WALL = 2.0
 CLEAR = 1.0
-CABLE_SPACE = 20.0                          # extra chamber at connector end (2 cm)
+CABLE_SPACE = 20.0                          # extra chamber at EACH end (2 cm both sides)
 BASE_L = BOARD_L + 2 * CLEAR + 2 * WALL      # 104.0
-OUT_L = BASE_L + CABLE_SPACE                 # 124.0
+OUT_L = BASE_L + 2 * CABLE_SPACE             # 144.0
 OUT_W = BOARD_W + 2 * CLEAR + 2 * WALL       # 41.0
 Z_LID = 21.3                                 # tray rim / lid inner mating plane
 LID_T = 3.0                                  # lid flange thickness (holds 2 mm magnets)
@@ -37,7 +37,7 @@ REAR_GAP = Z_LID - (Z_BOARD + BOARD_T)       # 8.9
 R_CORNER = 4.0
 R_INNER = R_CORNER - WALL                    # 2.0
 
-X0 = WALL + CLEAR                            # 3.0 board left edge
+X0 = WALL + CABLE_SPACE + CLEAR              # 23.0 board left edge (centered between chambers)
 Y0 = WALL + CLEAR
 LENS_FROM_EDGE = 8.5                         # camera row from lens-side long edge
 
@@ -47,9 +47,12 @@ CAM_POS = [(X0 + BOARD_L - x, Y0 + LENS_FROM_EDGE) for x in CAM_X_USB]
 CAM_R = list(CAM_BORE_R_BY_USB)
 cams_sorted = sorted(zip(CAM_POS, CAM_R))
 
-# All three cable connectors are on the RIGHT short end; big exit bay in the end of the 2 cm chamber.
+# RIGHT short end: USB-C / micro-USB / DC barrel exit bay in the right 2 cm chamber.
 CONN_Y0, CONN_Y1 = 5.0, 35.0                 # 30 mm wide
 CONN_Z0, CONN_Z1 = 4.0, 19.5                 # clear of the rim/lid
+# LEFT short end: J11 shutter-sync connector/cable bay in the left 2 cm chamber.
+LEFT_Y0, LEFT_Y1 = 18.0, 38.0                # J11 sits ~28.5 mm from the lens edge
+LEFT_Z0, LEFT_Z1 = 4.0, 19.5
 
 # ---------------- magnets (default for 6 x 2 mm disc magnets) ----------------
 MAG_D = 6.0                                  # magnet diameter
@@ -129,6 +132,8 @@ for (cx, cy), cr in cams_sorted:
     cut.append(cyl(cx, cy, cr + 1.2, FRONT_T - 0.4, FRONT_T + 0.6, 64))
 # connector bay in the RIGHT end wall of the 2 cm cable chamber
 cut.append(bx(OUT_L - WALL - 1.0, CONN_Y0, CONN_Z0, OUT_L + 1.0, CONN_Y1, CONN_Z1))
+# J11 cable bay in the LEFT end wall of the left 2 cm chamber
+cut.append(bx(-1.0, LEFT_Y0, LEFT_Z0, WALL + 1.0, LEFT_Y1, LEFT_Z1))
 # side vents over the heatsink end
 for vx in (30.0, 39.0, 48.0, 57.0):
     cut.append(bx(vx - 1.0, -1.0, 13.5, vx + 1.0, WALL + 1.0, 18.5))
@@ -188,9 +193,13 @@ for y, z in ((12.8, 8.5), (22.8, 8.5), (28.5, 15.0)):
     wall_hits = [p for p in loc if OUT_L - WALL <= p[0] <= OUT_L]
     assert not wall_hits, ("connector bay blocked", y, z, wall_hits)
 checks["connector_bay_open"] = True
-loc, _, _ = tray.ray.intersects_location([[-5.0, 20.5, 10.0]], [[1.0, 0, 0]], multiple_hits=True)
-assert any(p[0] < WALL for p in loc)
-checks["left_end_solid"] = True
+# left J11 bay open at its window; solid elsewhere on left end
+loc, _, _ = tray.ray.intersects_location([[-5.0, 28.5, 10.0]], [[1.0, 0, 0]], multiple_hits=True)
+left_hits = [p for p in loc if -0.001 <= p[0] <= WALL]
+assert not left_hits, ("left J11 bay blocked", left_hits)
+loc, _, _ = tray.ray.intersects_location([[-5.0, 8.0, 10.0]], [[1.0, 0, 0]], multiple_hits=True)
+assert any(-0.001 <= p[0] <= WALL for p in loc)
+checks["left_J11_bay_open"] = True
 # magnet pockets: open at tray rim top and lid inner face, not through the outside
 for x, y in MAG_CENTERS:
     loc, _, _ = tray.ray.intersects_location([[x, y, Z_LID + 5]], [[0, 0, -1.0]], multiple_hits=True)
@@ -204,9 +213,9 @@ checks["magnet_pockets_4x2"] = True
 print("board envelope:", BOARD_L, "x", BOARD_W, "x", BOARD_T)
 print("outer box:", OUT_L, "x", OUT_W, "x", OUT_D, "mm; tray height", Z_LID, "lid", LID_T,
       "(incl. 4 magnet ears; bbox width", round(tpow.bounds[1][1] - tpow.bounds[0][1], 1), ")")
-print("cable chamber:", CABLE_SPACE, "mm; board right edge x=", X0 + BOARD_L,
-      "chamber inner wall x=", OUT_L - WALL, "connector bay y", CONN_Y0, "..", CONN_Y1,
-      "z", CONN_Z0, "..", CONN_Z1)
+print("cable chambers BOTH ends:", CABLE_SPACE, "mm each; board x=", X0, "..", X0 + BOARD_L,
+      "; right bay y", CONN_Y0, "..", CONN_Y1, "z", CONN_Z0, "..", CONN_Z1,
+      "; left J11 bay y", LEFT_Y0, "..", LEFT_Y1, "z", LEFT_Z0, "..", LEFT_Z1)
 print("magnets:", len(MAG_CENTERS), "pairs, pocket dia", MAG_POCKET_D, "depth", MAG_POCKET_DEPTH,
       "for", MAG_D, "x", MAG_T, "mm discs; centers", MAG_CENTERS)
 print("camera holes sorted (x,y,r):", [(round(x, 1), round(y, 1), r) for (x, y), r in cams_sorted])
@@ -244,11 +253,11 @@ def render(parts, path, elev, azim, title):
 
 ORG = (1.0, 0.45, 0.05)
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_front.png"), -30, -60,
-       "Tray v3 — 124 mm long: 2 cm cable chamber, magnet tabs, flat camera face")
+       "Tray v4 — 144 mm long: 2 cm cable chambers BOTH ends, magnet tabs, flat camera face")
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_inside.png"), 35, 120,
-       "Tray v3 — open back: pads, 4 magnet pockets in tabs, 30 mm connector bay, vents")
+       "Tray v4 — open back: pads, 4 magnet tabs, right 30 mm connector bay + left J11 bay, vents")
 render([(lpow, ORG)], os.path.join(HERE, "preview_lid.png"), 35, -120,
-       "Lid v3 — print side: 4 magnet tabs/pockets, notched lip, vent slots")
+       "Lid v4 — print side: 4 magnet tabs/pockets, notched lip, vent slots")
 render([(tpow, ORG), (lpow, ORG)], os.path.join(HERE, "preview_plate_layout.png"), 40, -70,
-       "v3 orange parts (print files)")
+       "v4 orange parts (print files)")
 print("previews written")
