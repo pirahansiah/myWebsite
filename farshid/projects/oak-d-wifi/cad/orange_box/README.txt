@@ -1,4 +1,4 @@
-OAK-D WiFi camera box v10 — LIGHT single-colour orange, 6x 4x1.5 magnets, cameras 40/40 holes dia20 sides, no supports
+OAK-D WiFi camera box v12 — LIGHT single-colour orange for 105 x 41 x 35 mm board
 ========================================================================
 Sized to Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm (110 x 50 x 30 mm).
 
@@ -90,3 +90,22 @@ v10 lighter box (22 Dec 2026) — 101 g -> 80.2 g orange PETG
     (nominal 40 mm both sides; side dia20 covers 35..40 mm).
   - Slice: PASS, return 0, warning empty, 1 filament, 80.2 g orange PETG, 0 filament changes,
     no supports, no prime tower.
+
+
+v12 size correction (22 Dec 2026) — measured board envelope 10.5 x 4.1 x 3.5 cm (105 x 41 x 35 mm)
+  - Board envelope 105 x 41 x 35 instead of 110 x 50 x 30.
+  - Extra space on every side: 3 mm (was 5 mm); cable chamber 20 mm at EACH end unchanged.
+  - Inner cavity: 151 x 47 x 41 mm  (3+20 + 105 + 3+20 = 151 length; 3+41+3 = 47 width;
+    3+35+3 = 41 depth). Board envelope at x=24.6..129.6, y=4.6..45.6, z=4.6..39.6.
+  - Outer: tray 154.2 x 50.2 x 42.6; lid 154.2 x 56.5 x 1.6 plate + 15.5 skirt rails;
+    assembled 154.2 x 56.5 x 44.2 mm.  Lighter: 67.6 g orange PETG.
+  - 1.6 mm walls/floor/lid plate; 2 wall loops; 15% gyroid; supports OFF.
+  - Camera apertures for 98 x 35 PCB centred inside 105 x 41 envelope:
+    (37.3, 16.1) dia 20, (77.3, 16.1) dia 17, (117.3, 16.1) dia 20
+    (nominal 40/40 spacing; side dia 20 still covers real 35..40 mm lens positions).
+  - 6 magnet places unchanged (x = 18 / 77.1 / 136.2, z = 33), bigger 6 x 2 mm magnets:
+    pockets dia 6.2 x 2.1, tray bosses r 4.2 with 1.6 mm backing, lid skirt 3.0 mm (0.9 skin).
+  - Cable bays: right y 8..43 z 5..38; left J11 y 24..46 z 5..38.
+  - Side vents and lid vents x = 50 / 68 / 86 / 104.
+  - Slice PASS: return 0, warning empty, one orange filament, 67.6 g, 0 changes, no supports,
+    no prime tower. 3MF plate: tray centre (90, 58.8), lid centre (90, 118.1).
