@@ -34,11 +34,11 @@ INNER_W = BOARD_W + 2 * CLEAR
 OUT_L = INNER_L + 2 * WALL          # 105.2
 OUT_W = INNER_W + 2 * WALL          # 42.2
 FRONT_T = 2.4
-INNER_D = 19.0
+INNER_D = 20.0
 LID_T = 2.4
 OUT_D = FRONT_T + INNER_D + LID_T  # 23.8
 Z_LID = FRONT_T + INNER_D           # 21.4 inner face of lid
-Z_BOARD = 13.0                      # board lens-side face (10.6 mm behind inner front)
+Z_BOARD = 11.5                      # board lens-side face (9.1 mm lens clearance; 9.3 mm rear clearance for heatsink)
 PAD_R = 2.2
 BEZEL_H = 2.2
 R_CORNER = 4.0
@@ -137,6 +137,10 @@ cut.append(bx(-1.0, Y0 + 6.5, Z_BOARD - 5.5, WALL + 1.0, Y0 + 30.5, Z_BOARD + 4.
 # cooling slots in the right end wall
 for vy in np.linspace(10.0, 32.0, 6):
     cut.append(bx(OUT_L - WALL - 1.0, vy - 1.1, 5.0, OUT_L + 1.0, vy + 1.1, 17.0))
+# extra vents through both long side walls over the heatsink/SoC end (x 60..90)
+for vx in (62.0, 70.0, 78.0, 86.0):
+    cut.append(bx(vx - 1.1, -1.0, 13.2, vx + 1.1, WALL + 1.0, 18.6))
+    cut.append(bx(vx - 1.1, OUT_W - WALL - 1.0, 13.2, vx + 1.1, OUT_W + 1.0, 18.6))
 # M3 pilot holes in the 4 corner posts (from the lid side)
 for px, py in POST_XY:
     cut.append(cyl(px, py, 1.3, Z_LID - POST_H + 0.4, Z_LID + 1.0, 28))

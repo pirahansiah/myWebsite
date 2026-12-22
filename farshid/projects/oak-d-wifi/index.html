@@ -706,13 +706,13 @@ if __name__ == &quot;__main__&quot;:
 <section id="enclosure">
 <div class="sec-kick">07 · 3D printed enclosure + robot mount</div>
 <h2>Full 3D-printable box for the OAK-D WiFi</h2>
-<p class="sub">A complete enclosure built around the real <b>98 × 35 mm</b> DM1098OAKD_WIFI board (Luxonis dimension drawing): board pads and registers, lens apertures at 13.8 / 51.3 / 88.8 mm with raised bezels, right-end vent slots, left-end USB-C + micro-USB cable window, rear lid with four corner screws, and a 90 × 70 mm robot adapter plate for the <b>Lexibook POWERMAN MASTER</b> (double-sided tape / velcro / zip ties — no holes in the toy).</p>
+<p class="sub">A complete enclosure built around the real <b>98 × 35 mm</b> DM1098OAKD_WIFI board (Luxonis dimension drawing): board pads and registers, lens apertures at 13.8 / 51.3 / 88.8 mm with raised bezels, end + long-side vent slots over the SoC/heatsink, left-end USB-C/barrel-jack/micro-USB cable window, rear lid with four corner screws, and a 90 × 70 mm robot adapter plate for the <b>Lexibook POWERMAN MASTER</b> (double-sided tape / velcro / zip ties — no holes in the toy).</p>
 <div class="hero">
-<figure><img src="cad/preview_assembly.png" alt="Assembled OAK-D WiFi enclosure with robot mount plate"><figcaption>ASSEMBLED · 105.2 × 42.2 × 23.8 mm box + 90 × 70 mm robot plate</figcaption></figure>
-<figure><img src="cad/preview_tray_inside.png" alt="Tray open side: PCB support pads, registers, corner posts, USB window, vents"><figcaption>TRAY OPEN · PCB pads, registers, corner posts, USB window, 6 vent slots</figcaption></figure>
+<figure><img src="cad/preview_assembly.png" alt="Assembled OAK-D WiFi enclosure with robot mount plate"><figcaption>ASSEMBLED · 105.2 × 42.2 × 24.8 mm box + 90 × 70 mm robot plate</figcaption></figure>
+<figure><img src="cad/preview_tray_inside.png" alt="Tray open side: PCB support pads, registers, corner posts, USB window, vents"><figcaption>TRAY OPEN · PCB pads, registers, corner posts, USB window, end + side vents</figcaption></figure>
 </div>
 <div class="four">
-<div class="box"><div class="lab">Enclosure</div><div class="val">105.2×42.2×23.8</div><div class="sub">mm outer · wall 2.4 · cavity 100.4×37.4×19.0</div></div>
+<div class="box"><div class="lab">Enclosure</div><div class="val">105.2×42.2×24.8</div><div class="sub">mm outer · wall 2.4 · cavity 100.4×37.4×20.0 · 9.1 mm lens / 9.3 mm rear clearance</div></div>
 <div class="box"><div class="lab">Lens apertures</div><div class="val">Ø12 / Ø17 / Ø12</div><div class="sub">outer OV9282 · centre IMX378 · raised bezels Ø17/Ø23/Ø17</div></div>
 <div class="box"><div class="lab">Lid</div><div class="val">4 × M3</div><div class="sub">corner screws into posts · print inside-face down, no supports</div></div>
 <div class="box"><div class="lab">Robot plate</div><div class="val">90×70×4</div><div class="sub">4× M3 counterbored · 4 zip-tie slots · flat tape face</div></div>
@@ -731,7 +731,7 @@ if __name__ == &quot;__main__&quot;:
 <li><b><a href="cad/oak_box_assembly.stl">oak_box_assembly.stl</a></b> — assembled preview (not for printing)</li>
 <li><b><a href="cad/build_oak_box.py">build_oak_box.py</a></b> — parametric generator (trimesh + manifold3d) · <a href="cad/README.txt">cad/README.txt</a> — full print + assembly notes</li>
 </ul>
-<p class="sub"><b>Hardware:</b> 4 × M3×8 screws (lid → tray corner posts), 4 × M3×10 screws (robot plate → lid bosses), 2 mm EVA foam strip behind the PCB; lid boss centre doubles as a 1/4-20 tripod self-tap hole (Ø5.7 mm). <b>Print:</b> PLA or PETG, 0.4 mm nozzle, 0.2 mm layers, 3 walls, 20–25% gyroid, no supports; ~75 g total. <b>Assembly:</b> stick 2 mm foam on the lid, place the board lens-side down on the tray pads (lens barrels enter the bezel bores, USB plugs exit the left window), close lid with 4 × M3×8; screw the robot plate to the lid bosses with 4 × M3×10 and tape/velcro/zip-tie the plate to the robot chest, shoulder or head. The plate is a universal flat pad — measure the exact robot surface if you want a fitted clamp variant instead (source is parametric).</p>
+<p class="sub"><b>Hardware:</b> 4 × M3×8 screws (lid → tray corner posts), 4 × M3×10 screws (robot plate → lid bosses), 8 mm EVA foam strip behind the PCB; lid boss centre doubles as a 1/4-20 tripod self-tap hole (Ø5.7 mm). <b>Print:</b> PLA or PETG, 0.4 mm nozzle, 0.2 mm layers, 3 walls, 20–25% gyroid, no supports; ~75 g total. <b>Assembly:</b> stick 8 mm compressible foam on the lid, place the board lens-side down on the tray pads (lens barrels enter the bezel bores, USB plugs exit the left window), close lid with 4 × M3×8; screw the robot plate to the lid bosses with 4 × M3×10 and tape/velcro/zip-tie the plate to the robot chest, shoulder or head. The plate is a universal flat pad — measure the exact robot surface if you want a fitted clamp variant instead (source is parametric). Ruler photos (IMG_9220–9223) confirmed the official 98×35 mm PCB, the 26.5 mm lens-row offset, ~6–7 mm lens openings and the heatsink on the reverse face; the raw ruler length (~105 mm) is phone wide-angle stretch, so the official 98 mm was kept. Depth split was rebalanced to 9.1 mm front + 9.3 mm rear for the autofocus lens and finned heatsink, with extra vent slots in both long side walls.</p>
 </section>
 
 <section id="gotchas">
