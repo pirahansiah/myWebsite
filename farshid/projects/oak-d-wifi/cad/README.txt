@@ -3,7 +3,7 @@ OAK-D WiFi (DM1098OAKD_WIFI / OAK-D-IoT-75 board) — 3D printable enclosure + r
 
 Files (all dimensions in mm, print-oriented STL already sitting on z = 0):
   oak_box_tray.stl        front shell: 3 lens apertures + raised bezels, PCB support pads,
-                          board registers, 4 corner posts, USB window (left), 6+8 vent slots
+                          board registers, 4 corner posts, 2 left-end cable ports (USB-C + micro-USB), barrel power opening in the top long wall, 6+8 vent slots
   oak_box_lid.stl         flat rear lid, print inside-face down: 4 corner screw holes with
                           counterbores, 4x M3 mount bosses, centre 1/4-20 tripod boss, 2 zip-tie slots
   robot_mount_plate.stl   90 x 70 x 4 mm adapter plate: 4 M3 holes with counterbores,
@@ -41,29 +41,30 @@ Print settings (Bambu Studio / any FDM)
 
 Assembly
   1. Print tray, lid, robot plate.
-  2. Optional: press-fit the 4 tray-post pilot holes with an M3 screw to pre-cut threads.
+  2. Optional: run an M2.5 screw into the 4 tray-post pilot holes once to pre-cut threads.
   3. Put an 8 mm foam strip ~90 x 30 mm on the PCB area of the lid, remove camera lens
      protective films, slide the OAK-D WiFi board lens-side down onto the tray pads: lens barrels enter the
-     three bezel apertures, connectors face the big left-end window.
-  4. Seat the lid on the tray (inside face down onto the posts), 4 x M3x8 screws at the corners.
+     three bezel apertures; USB-C + micro-USB face the two left-end openings and the DC barrel jack lines up with the side-wall opening.
+  4. Seat the lid on the tray (inside face down onto the posts), 4 x M2.5x8 screws at the corners.
      Check the streams (http://192.168.68.60/ RGB, http://<mac-ip>:8080/ depth) before final tighten.
   5. Robot plate: 4 x M3x10 screws from the plate's robot side into the lid M3 bosses around the tripod boss.
      Stick the flat side to the robot (chest / shoulder / head as fits Lexibook POWERMAN MASTER) with
      double-sided tape or velcro, or pass 5 mm zip ties through the four plate slots around the body.
-  6. Aim the camera; USB-C/micro-USB cables exit through the left-end window and can be strain-tied.
+  6. Aim the camera; USB-C + micro-USB exit the two left-end ports, the DC power barrel plug exits the
+     long side wall opposite the lenses (x ~48 mm from the left end). Strain-tie the cables.
      Cooling: right-end + both side-wall vent slots; keep them unblocked when mounting.
 
 Notes for the Lexibook POWERMAN MASTER
   - The adapter plate is a universal flat pad (90 x 70 mm): no holes or modification on the toy required.
   - For a custom snap/clamp fitted to the robot's exact head or chest width, measure that surface
     (width, curvature) and regenerate: edit build_oak_box.py parameters or ask for a clamp variant.
-  - If using the USB-C cable while mounted, allow slack: plug exits on the left end of the box.
+  - Cables: USB-C and micro-USB exit the left short end; DC power exits the top long wall opposite the lenses.
 
 
 Ruler-photo check (22 Dec 2026, IMG_9220..9223)
 - Ruler photos confirm the official board drawing used here: PCB 98 x 35 mm, 4 lens-row at 26.5 mm
   from the non-lens long edge (8.5 mm from the lens edge), camera centres 13.8 / 51.3 / 88.8 mm from
-  one short edge, USB-C + barrel jack + micro-USB at one short end, white J11 connector at the other.
+  USB-C + micro-USB on the left short end; DC barrel jack on the long edge opposite the lens row; white J11 connector on the other short end.
 - Raw ruler reading in photo IMG_9223 is ~105 x 35 mm: the width matches 35 mm exactly, the length is
   inflated ~7% by phone wide-angle distortion toward the frame edges (official drawing says 98 mm).
 - Photo IMG_9220 confirms two stereo lenses ~70 px and the larger autofocus centre lens ~85 px
@@ -80,3 +81,14 @@ Bambu Studio project (fixed 22 Dec 2026)
   Fixes: corner posts moved outside the board and extended to the front wall -> no floating cantilever
   warning; board clearance 3.4 mm; brim off and wipe-tower coords valid -> no 'G-code path beyond
   plate boundaries' error.
+
+Cable ports (fixed 22 Dec 2026)
+- Three separate openings so all 3 plugs can be inserted together:
+  1. Left end wall, USB-C slot: y 26.3..35.8 mm, z 5.0..17.5 mm (in tray print coordinates
+     subtract 2.2 mm for assembled z).
+  2. Left end wall, micro-USB slot: y 16.0..23.0 mm, z 6.0..17.0 mm; 3.3 mm pillar between slots.
+  3. Top long wall y=0, DC barrel jack: x 41.8..53.8 mm (centred 47.8 mm from left outer edge),
+     z 3.0..14.0 mm; cut through the inner register to the PCB edge so the barrel reaches the jack.
+- Barrel opening is on the wall opposite the camera lens row, matching the real board: in photo
+  a.DNG USB-C is ~10 mm and micro-USB ~21 mm from the lens edge on the left short edge; the barrel
+  jack sits ~31 mm from the lens edge near the opposite long edge, ~42 mm from the board left end.

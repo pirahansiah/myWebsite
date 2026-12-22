@@ -119,8 +119,13 @@ cut = []
 for (cx, cy), cr in zip(CAM_POS, CAM_BORE):
     cut.append(cyl(cx, cy, cr, -BEZEL_H - 1, FRONT_T + 1, 64))
     cut.append(cyl(cx, cy, cr + 1.2, FRONT_T - 0.4, FRONT_T + 0.6, 64))
-# USB-C + micro-USB cable window (left end wall, board left edge; corner posts stay clear)
-cut.append(bx(-1.0, Y0 + 6.5, Z_BOARD - 5.5, WALL + 1.0, Y0 + 30.5, Z_BOARD + 4.5))
+# cable ports: 3 separate openings so USB-C, micro-USB and DC power plugs can all be inserted
+# USB-C on left short end (board left edge, ~10 mm from lens edge -> local y ~25 mm)
+cut.append(bx(-1.0, Y0 + 20.5, 5.0, WALL + 1.0, Y0 + 30.0, 17.5))
+# micro-USB on same left short end (~21 mm from lens edge -> local y ~14 mm)
+cut.append(bx(-1.0, Y0 + 10.2, 6.0, WALL + 1.0, Y0 + 17.2, 17.0))
+# DC barrel power jack on the long wall opposite the lenses (y=0), x ~42 mm from board left
+cut.append(bx(X0 + 36.0, -1.0, 3.0, X0 + 48.0, Y0 + 0.3, 14.0))   # through wall + register to the PCB edge
 # cooling slots in the right end wall
 for vy in np.linspace(10.0, 32.0, 6):
     cut.append(bx(OUT_L - WALL - 1.0, vy - 1.1, 5.0, OUT_L + 1.0, vy + 1.1, 17.0))
