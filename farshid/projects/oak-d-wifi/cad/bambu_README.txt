@@ -34,3 +34,7 @@ Name placement corrected for printability (22 Dec 2026)
   0.75 mm into the outer long wall y=0 (pocket z 22.0..24.65 mm in print coords, above the side
   vents which end at 20.8 mm and below the rim at 27.0) and the orange text part fills it exactly
   (zero overlap, union watertight). It prints in the same layers as the wall — no overhang.
+
+Black box name final: first-layer inlay on the outer front face (z=0..0.4, orange fills exact
+pocket cut into the tray STL); flat front face with bezels removed (BEZEL_H=0) so the box prints
+directly on the plate, then the rest of the box prints above the orange name layers.

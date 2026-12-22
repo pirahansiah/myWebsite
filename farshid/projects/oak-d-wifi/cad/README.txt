@@ -97,3 +97,16 @@ Name inlay placement (22 Dec 2026)
 - Tray name is a flush 0.75 mm inlay in the outer long wall y=0 (pocket cut into tray STL at
   print z 22.0..24.65, text part fills it exactly). Lid name on outer flat face; plate name on its
   top-face border strip y=-33.0..-30.76. All three print on existing layers, no floating text.
+
+Name placement final (22 Dec 2026) + flat front face
+- Removed the 2.2 mm raised lens bezel rings (BEZEL_H=0): they lifted the whole front face 2.2 mm
+  above the bed (huge unprintable bridge). Front face is now flat and sits directly on the plate;
+  apertures still clear the 3 lenses. Tray print height is 24.8 mm (124 layers).
+- Tray name: FIRST-LAYER INLAY on the outer front face (z=0..0.4 mm, 2 layers, 0.4 mm deep pocket
+  cut into the STL + orange text part filling it exactly). It prints on the build plate first and
+  the black box builds around/above it; read from outside, x=34.9..74.7, y=8.0..10.65 mm, above
+  the camera row. Zero overlap, union watertight, not mirrored.
+- Robot plate name: black on top face strip y=-33.0..-30.76, z=3.85..4.6 (unchanged, approved).
+- Lid name: orange on outer flat face z=2.25..3.0 (unchanged, approved).
+- Slice after change: PASS, 124 layers, 2 PETG, 20 swaps, 46.3 g black + 19.4 g orange, 2 h 58 min,
+  no prime tower.

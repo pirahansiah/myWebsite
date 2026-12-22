@@ -40,7 +40,7 @@ OUT_D = FRONT_T + INNER_D + LID_T  # 23.8
 Z_LID = FRONT_T + INNER_D           # 21.4 inner face of lid
 Z_BOARD = 11.5                      # board lens-side face (9.1 mm lens clearance; 9.3 mm rear clearance for heatsink)
 PAD_R = 2.2
-BEZEL_H = 2.2
+BEZEL_H = 0.0   # flat front face: no raised rings, the tray prints flat on the bed (first-layer name inlay)
 R_CORNER = 4.0
 
 X0 = WALL + CLEAR
@@ -91,16 +91,15 @@ NAME = "Dr. Farshid PirahanSiah"
 NAME_FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
 NAME_CAP = 2.6
 NAME_X = OUT_L / 2
-NAME_Z0 = 19.8   # original pre-on_bed z; printed z = +2.2 -> 22.0..24.6, clear of the vents (top 20.8)
-NAME_DEPTH = 0.75
+NAME_Y0 = 8.0       # front-face name strip above the camera row (camera row starts y~23.8)
+NAME_DEPTH = 0.4    # 2 layers at 0.2 mm; first layers print on the plate
 
 
 def _signed_area(p):
     return 0.5 * np.sum(p[:, 0] * np.roll(p[:, 1], -1) - np.roll(p[:, 0], -1) * p[:, 1])
 
 
-def make_name_inlay_pocket():
-    """Text-shaped cutter in the outer long wall y=0: same solid that the orange inlay part fills."""
+def _name_outline_rings():
     from matplotlib.textpath import TextPath
     from matplotlib.font_manager import FontProperties
     from shapely.geometry import Polygon
@@ -115,9 +114,14 @@ def make_name_inlay_pocket():
         hs = [h for h in holes if po.contains(Polygon(h).representative_point())]
         polys.append(Polygon(o, hs))
     u = unary_union(polys)
-    geoms = [u] if u.geom_type == "Polygon" else list(u.geoms)
+    return [u] if u.geom_type == "Polygon" else list(u.geoms)
+
+
+def make_name_front_pocket():
+    """Text-shaped cutter in the outer front face z=0..0.4 (first-layer inlay filled by the orange text)."""
     sc = NAME_CAP / 7.28
-    mm = trimesh.util.concatenate([trimesh.creation.extrude_polygon(g, height=NAME_DEPTH) for g in geoms])
+    geoms = _name_outline_rings()
+    mm = trimesh.util.concatenate([trimesh.creation.extrude_polygon(g, height=NAME_DEPTH + 0.02) for g in geoms])
     v = np.asarray(mm.vertices, dtype=float).copy()
     v[:, 0] *= sc
     v[:, 1] *= sc
@@ -125,12 +129,14 @@ def make_name_inlay_pocket():
     b = mm.bounds
     mm.apply_translation([-(b[0][0] + b[1][0]) / 2.0, -b[0][1], 0.0])
     v = np.asarray(mm.vertices, dtype=float).copy()
-    # local x -> x, local y -> z (up), local z 0..0.75 -> wall depth y 0..0.75 (extend 0.02 outside for clean cut)
-    m2 = trimesh.Trimesh(vertices=np.column_stack([NAME_X + v[:, 0], 0.0 - 0.02 + v[:, 2] * (NAME_DEPTH + 0.02) / NAME_DEPTH, NAME_Z0 + v[:, 1]]), faces=mm.faces.copy(), process=False)
+    # mirror X so the name reads correctly when viewed from outside the front face (-z)
+    m2 = trimesh.Trimesh(vertices=np.column_stack([NAME_X - v[:, 0], NAME_Y0 + v[:, 1], -0.02 + v[:, 2]]),
+                         faces=mm.faces.copy(), process=False)
     if m2.volume < 0:
         m2.invert()
     assert m2.is_watertight and m2.volume > 0
     return m2
+
 
 # ---------------- tray ----------------
 outer = rrect_prism(0, 0, OUT_L, OUT_W, 0, OUT_D, R_CORNER)
@@ -181,7 +187,7 @@ for vx in (62.0, 70.0, 78.0, 86.0):
     cut.append(bx(vx - 1.1, -1.0, 13.2, vx + 1.1, WALL + 1.0, 18.6))
     cut.append(bx(vx - 1.1, OUT_W - WALL - 1.0, 13.2, vx + 1.1, OUT_W + 1.0, 18.6))
 # name pocket on outer long wall y=0 (flush orange inlay, no overhang)
-cut.append(make_name_inlay_pocket())
+cut.append(make_name_front_pocket())
 # M3 pilot holes in the 4 corner posts (from the lid side)
 for px, py in POST_XY:
     cut.append(cyl(px, py, 1.1, Z_LID - 5.0, Z_LID + 1.0, 28))   # M2.5 self-tap pilot
