@@ -12,8 +12,8 @@ BED = (90.0, 90.0)
 OUT = os.path.join(HERE, "OAK_D_WiFi_box_ORANGE_single.3mf")
 CFG = os.path.join(HERE, "build", "orange_cli_dump.config")
 PARTS = [
-    ("tray", os.path.join(HERE, "oak_box_tray.stl"), "OAK-D WiFi box tray v6 fits 110x50x30 board +5mm all sides +2cm cable ends (orange PETG)", (90.0, 52.0)),
-    ("lid", os.path.join(HERE, "oak_box_lid.stl"), "OAK-D WiFi box lid v6 6-magnet skirt (orange PETG)", (90.0, 125.0)),
+    ("tray", os.path.join(HERE, "oak_box_tray.stl"), "OAK-D WiFi box tray v8 asymmetric camera spacing 35/40 mm (orange PETG)", (90.0, 52.0)),
+    ("lid", os.path.join(HERE, "oak_box_lid.stl"), "OAK-D WiFi box lid v8 6-magnet skirt (orange PETG)", (90.0, 125.0)),
 ]
 
 cfg = m.fix_project_settings(json.load(open(CFG)), [ORANGE])

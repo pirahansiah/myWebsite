@@ -46,7 +46,7 @@ PCB_L, PCB_W = 98.0, 35.0
 PCB_X0 = ENV_X0 + (BOARD_ENV_L - PCB_L) / 2   # 33.0
 PCB_Y0 = ENV_Y0 + (BOARD_ENV_W - PCB_W) / 2   # 14.5
 LENS_FROM_EDGE = 8.5
-CAM_X_USB = [13.8, 51.3, 88.8]               # from USB-C end (right)
+CAM_X_USB = [13.8, 48.8, 88.8]               # from USB-C end (right): RIGHT-cam -> centre 35 mm, centre -> LEFT-cam 40 mm
 CAM_BORE_R_BY_USB = [6.0, 8.5, 6.0]          # OV9282, IMX378, OV9282
 CAM_POS = [(PCB_X0 + PCB_L - x, PCB_Y0 + LENS_FROM_EDGE) for x in CAM_X_USB]
 CAM_R = list(CAM_BORE_R_BY_USB)
@@ -295,11 +295,11 @@ def render(parts, path, elev, azim, title):
 
 ORG = (1.0, 0.45, 0.05)
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_front.png"), -30, -60,
-       "Tray v7 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
+       "Tray v8 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_inside.png"), 35, 120,
-       "Tray v7 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
+       "Tray v8 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
 render([(lpow, ORG)], os.path.join(HERE, "preview_lid.png"), 35, -120,
-       "Lid v7 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
+       "Lid v8 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
 render([(tpow, ORG), (lpow, ORG)], os.path.join(HERE, "preview_plate_layout.png"), 40, -70,
-       "v7 orange parts (print files)")
+       "v8 orange parts (print files)")
 print("previews written")
