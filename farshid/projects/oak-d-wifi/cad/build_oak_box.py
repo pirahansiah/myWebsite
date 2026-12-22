@@ -85,6 +85,53 @@ def on_bed(m):
     m.apply_translation([0, 0, -m.bounds[0][2]])
     return m
 
+
+# ---------------- wall-name inlay (flush, printed with the wall layers) ----------------
+NAME = "Dr. Farshid PirahanSiah"
+NAME_FONT = "/System/Library/Fonts/Supplemental/Arial Bold.ttf"
+NAME_CAP = 2.6
+NAME_X = OUT_L / 2
+NAME_Z0 = 19.8   # original pre-on_bed z; printed z = +2.2 -> 22.0..24.6, clear of the vents (top 20.8)
+NAME_DEPTH = 0.75
+
+
+def _signed_area(p):
+    return 0.5 * np.sum(p[:, 0] * np.roll(p[:, 1], -1) - np.roll(p[:, 0], -1) * p[:, 1])
+
+
+def make_name_inlay_pocket():
+    """Text-shaped cutter in the outer long wall y=0: same solid that the orange inlay part fills."""
+    from matplotlib.textpath import TextPath
+    from matplotlib.font_manager import FontProperties
+    from shapely.geometry import Polygon
+    from shapely.ops import unary_union
+    tp = TextPath((0, 0), NAME, size=10, prop=FontProperties(fname=NAME_FONT))
+    rings = [np.asarray(r) for r in tp.to_polygons() if len(r) >= 3]
+    outers = [r for r in rings if _signed_area(r) < 0]
+    holes = [r for r in rings if _signed_area(r) > 0]
+    polys = []
+    for o in outers:
+        po = Polygon(o)
+        hs = [h for h in holes if po.contains(Polygon(h).representative_point())]
+        polys.append(Polygon(o, hs))
+    u = unary_union(polys)
+    geoms = [u] if u.geom_type == "Polygon" else list(u.geoms)
+    sc = NAME_CAP / 7.28
+    mm = trimesh.util.concatenate([trimesh.creation.extrude_polygon(g, height=NAME_DEPTH) for g in geoms])
+    v = np.asarray(mm.vertices, dtype=float).copy()
+    v[:, 0] *= sc
+    v[:, 1] *= sc
+    mm.vertices = v
+    b = mm.bounds
+    mm.apply_translation([-(b[0][0] + b[1][0]) / 2.0, -b[0][1], 0.0])
+    v = np.asarray(mm.vertices, dtype=float).copy()
+    # local x -> x, local y -> z (up), local z 0..0.75 -> wall depth y 0..0.75 (extend 0.02 outside for clean cut)
+    m2 = trimesh.Trimesh(vertices=np.column_stack([NAME_X + v[:, 0], 0.0 - 0.02 + v[:, 2] * (NAME_DEPTH + 0.02) / NAME_DEPTH, NAME_Z0 + v[:, 1]]), faces=mm.faces.copy(), process=False)
+    if m2.volume < 0:
+        m2.invert()
+    assert m2.is_watertight and m2.volume > 0
+    return m2
+
 # ---------------- tray ----------------
 outer = rrect_prism(0, 0, OUT_L, OUT_W, 0, OUT_D, R_CORNER)
 outer = union([outer] + [cyl(cx, cy, br, -BEZEL_H, 0.5, 64) for (cx, cy), br in zip(CAM_POS, CAM_BEZEL_R)])
@@ -133,6 +180,8 @@ for vy in np.linspace(10.0, 32.0, 6):
 for vx in (62.0, 70.0, 78.0, 86.0):
     cut.append(bx(vx - 1.1, -1.0, 13.2, vx + 1.1, WALL + 1.0, 18.6))
     cut.append(bx(vx - 1.1, OUT_W - WALL - 1.0, 13.2, vx + 1.1, OUT_W + 1.0, 18.6))
+# name pocket on outer long wall y=0 (flush orange inlay, no overhang)
+cut.append(make_name_inlay_pocket())
 # M3 pilot holes in the 4 corner posts (from the lid side)
 for px, py in POST_XY:
     cut.append(cyl(px, py, 1.1, Z_LID - 5.0, Z_LID + 1.0, 28))   # M2.5 self-tap pilot

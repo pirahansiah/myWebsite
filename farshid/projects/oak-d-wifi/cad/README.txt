@@ -92,3 +92,8 @@ Cable ports (fixed 22 Dec 2026)
 - Barrel opening is on the wall opposite the camera lens row, matching the real board: in photo
   a.DNG USB-C is ~10 mm and micro-USB ~21 mm from the lens edge on the left short edge; the barrel
   jack sits ~31 mm from the lens edge near the opposite long edge, ~42 mm from the board left end.
+
+Name inlay placement (22 Dec 2026)
+- Tray name is a flush 0.75 mm inlay in the outer long wall y=0 (pocket cut into tray STL at
+  print z 22.0..24.65, text part fills it exactly). Lid name on outer flat face; plate name on its
+  top-face border strip y=-33.0..-30.76. All three print on existing layers, no floating text.

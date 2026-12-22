@@ -23,3 +23,14 @@ Prime tower removal in Bambu Studio GUI (fixed 22 Dec 2026)
 - With the list, opening the project shows NO cube/marker on the plate; disabled state is respected.
   Studio may show one green informational tip ('Prime tower improves... recommended'); that is not a
   warning and does not add anything to the plate.
+
+Name placement corrected for printability (22 Dec 2026)
+- Plate (orange): black name moved OFF the vertical edge onto the TOP FACE border strip:
+  y=-33.0..-30.76 mm (exposed strip outside the box footprint and clear of the zip slot at y=-25),
+  x=-16.8..16.8 mm, z=3.85..4.60 mm -> flat on the plate top layers, then the box sits above it.
+- Lid (black): orange name on the outer flat face (print z=2.25..3.00) near y=4.8..7.45; flat on
+  the lid face layers. Clear of bosses, slots and counterbores.
+- Tray (black): orange name is now a FLUSH INLAY, not a protruding relief: same text solid is cut
+  0.75 mm into the outer long wall y=0 (pocket z 22.0..24.65 mm in print coords, above the side
+  vents which end at 20.8 mm and below the rim at 27.0) and the orange text part fills it exactly
+  (zero overlap, union watertight). It prints in the same layers as the wall — no overhang.
