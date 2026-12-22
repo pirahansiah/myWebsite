@@ -46,10 +46,12 @@ PCB_L, PCB_W = 98.0, 35.0
 PCB_X0 = ENV_X0 + (BOARD_ENV_L - PCB_L) / 2   # 33.0
 PCB_Y0 = ENV_Y0 + (BOARD_ENV_W - PCB_W) / 2   # 14.5
 LENS_FROM_EDGE = 8.5
-CAM_X_USB = [13.8, 48.8, 88.8]               # from USB-C end (right): RIGHT-cam -> centre 35 mm, centre -> LEFT-cam 40 mm
-CAM_BORE_R_BY_USB = [6.0, 8.5, 6.0]          # OV9282, IMX378, OV9282
-CAM_POS = [(PCB_X0 + PCB_L - x, PCB_Y0 + LENS_FROM_EDGE) for x in CAM_X_USB]
-CAM_R = list(CAM_BORE_R_BY_USB)
+# Camera apertures: nominal 40 mm centre->side spacing BOTH sides, with OVERSIZED side holes
+# (dia 20 mm) so a real stereo lens anywhere 35..40 mm from the centre stays fully visible.
+CAM_CENTER_X = PCB_X0 + PCB_L - 48.8         # 82.2 (centre lens)
+CAM_ROW_Y = PCB_Y0 + LENS_FROM_EDGE          # 23.0
+CAM_POS = [(CAM_CENTER_X - 40.0, CAM_ROW_Y), (CAM_CENTER_X, CAM_ROW_Y), (CAM_CENTER_X + 40.0, CAM_ROW_Y)]
+CAM_R = [10.0, 8.5, 10.0]                    # side holes dia 20 mm cover 35..40 mm positions; centre dia 17 mm
 cams_sorted = sorted(zip(CAM_POS, CAM_R))
 
 # Connector bays in both end walls (tall/wide to clear unknown plug height in 30 mm board depth)
@@ -295,11 +297,11 @@ def render(parts, path, elev, azim, title):
 
 ORG = (1.0, 0.45, 0.05)
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_front.png"), -30, -60,
-       "Tray v8 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
+       "Tray v9 — 164 x 64 x 42 mm: fits 110 x 50 x 30 board + 5 mm all sides + 2 cm cable chambers both ends")
 render([(tpow, ORG)], os.path.join(HERE, "preview_tray_inside.png"), 35, 120,
-       "Tray v8 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
+       "Tray v9 — open back: 4 pads, 6 magnet holes, big left/right cable bays, flat camera face")
 render([(lpow, ORG)], os.path.join(HERE, "preview_lid.png"), 35, -120,
-       "Lid v8 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
+       "Lid v9 — top plate, outer skirt rails with 6 blind magnet pockets, inner lip")
 render([(tpow, ORG), (lpow, ORG)], os.path.join(HERE, "preview_plate_layout.png"), 40, -70,
-       "v8 orange parts (print files)")
+       "v9 orange parts (print files)")
 print("previews written")

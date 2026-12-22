@@ -1,4 +1,4 @@
-OAK-D WiFi camera box v8 — SINGLE COLOUR ORANGE, 6 places for 4 x 1.5 mm magnets, asymmetric cameras 35/40 mm, no supports
+OAK-D WiFi camera box v9 — SINGLE COLOUR ORANGE, 6x 4x1.5 magnets, camera holes nominal 40/40 with oversized side holes, no supports
 ========================================================================
 Sized to Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm (110 x 50 x 30 mm).
 
@@ -65,3 +65,13 @@ v8 camera spacing correction (22 Dec 2026, from d.DNG):
   World spacing: left stereo 42.2 -> centre 82.2 = 40.0 mm; centre 82.2 -> right stereo 117.2 = 35.0 mm.
   Everything else unchanged (164 x 64 x 42 tray, 164 x 69.9 lid, 45 assembled, 6 magnets 4 x 1.5 mm,
   supports OFF, one orange filament 101.8 g, warning empty, no prime tower).
+
+
+v9 camera holes (22 Dec 2026): nominal 40 mm BOTH sides, oversized side holes covering 35..40 mm
+  Centre aperture stays (82.2, 23.0) dia 17.
+  Side apertures now at 40 mm from centre: (42.2, 23.0) and (122.2, 23.0), each dia 20 mm (r 10)
+  instead of dia 12. This keeps the stereo lens fully inside the opening whether its real centre
+  is 35 mm, 40 mm (or anything between) from the centre camera, on either side.
+  Everything else unchanged: 164 x 64 x 42 tray, 164 x 69.9 lid, 45 assembled; 6 magnet places
+  for 4 x 1.5 mm magnets (x 18/82/146, z 33) with tray bosses and lid skirt pockets; supports OFF;
+  single orange PETG, slice PASS 101.0 g, no warnings, no prime tower.
