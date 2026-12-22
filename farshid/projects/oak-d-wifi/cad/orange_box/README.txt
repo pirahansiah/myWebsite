@@ -1,45 +1,43 @@
-OAK-D WiFi camera box v4 — SINGLE COLOUR ORANGE, magnetic lid, 2 cm cable chambers BOTH ends
-==========================================================================================
+OAK-D WiFi camera box v6 — SINGLE COLOUR ORANGE, 6 magnet places, no supports
+========================================================================
+Sized to Farshid's measured full board assembly inside the box: 11 x 5 x 3 cm (110 x 50 x 30 mm).
+
 Files
   OAK_D_WiFi_box_ORANGE_single.3mf   A1 mini project, ONE filament PETG orange #FF6A13
-  oak_box_tray.stl                   tray, print front/camera face down (zmin 0)
-  oak_box_lid.stl                    lid, print outside face down (zmin 0; lip + magnet pockets up)
-  build_orange_box_v4.py             parametric generator (all constants at top)
-  preview_*.png                      quick geometry renders
+  oak_box_tray.stl                   tray, print camera face down (zmin 0)
+  oak_box_lid.stl                    lid, print top/outside face down (zmin 0; skirt + lip rise)
+  build_orange_box_v6.py             parametric generator
+  preview_*.png                      renders
 
-Board (DM1098OAKD_WIFI / DM1098OAKW R0M0E0), camera spacing confirmed from d.DNG ruler photo:
-  PCB 98 x 35 x 1.6 mm; cameras 13.8 / 51.3 / 88.8 mm from USB-C end (37.5 mm pitch),
-  8.5 mm from lens-side long edge. Mounted orientation (heatsink up/open box): white J11 on the
-  LEFT short end; USB-C, micro-USB and 5 V DC barrel ALL on the RIGHT short end.
-  Camera apertures (tray front wall): (32.2, 11.5) dia 12, (69.7, 11.5) dia 17, (107.2, 11.5) dia 12.
+Size (v6, checked against 110 x 50 x 30 board envelope)
+  Inner cavity: 160 x 60 x 40 mm  (5 mm extra on EVERY side around 110 x 50 x 30)
+    board envelope sits at x=27..137, y=7..57, z=7..37 inside cavity x=2..162, y=2..62, z=2..42.
+    Envelope-to-inner-wall margins: 25 mm each end (5 mm side margin + 20 mm cable chamber),
+    5 mm each long side, 5 mm front and 5 mm rear.
+  Tray outer: 164 x 64 x 42 mm (2 mm walls). Lid: 164 x 69.9 x 3 mm plate + skirt rails
+  (skirt outside tray long walls, print height 18 mm). Assembled outer: 164 x 69.9 x 45 mm.
+  Cable bays (both ends):
+    right wall: y 14..50, z 5..37 (covers USB-C ~24, micro-USB ~34, barrel ~40 at new PCB position)
+    left wall:  y 32..54, z 5..37 (white J11 shutter-sync cable)
+  Camera apertures (front/tray floor): (42.2, 23.0) dia 12, (79.7, 23.0) dia 17, (117.2, 23.0) dia 12
+    (PCB 98 x 35 centred in the 110 x 50 envelope; camera centres 13.8 / 51.3 / 88.8 from USB end,
+     lens row 8.5 mm from lens-side edge).
+  4 support pads (dia 4, height 5 mm) at the envelope corners x=32/132, y=12/52, top z=7.
+  Side vents: 4 slots per long wall at x=58/72/86/100, z=13.5..18.5 (below lid skirt).
+  Lid vents: 4 slots at x=58/72/86/100, y=26..38.
 
-v4 changes
-  - CABLE SPACE BOTH SIDES: 20 mm (2 cm) empty chamber at EACH end of the board.
-    Board now centred: x = 23..121, y = 3..38 inside cavity 2..142 x 2..39.
-    Right end wall: 30 x 15.5 mm USB-C/micro-USB/barrel exit bay (y 5..35, z 4..19.5).
-    Left end wall: 20 x 15.5 mm J11 shutter-sync cable bay (y 18..38, z 4..19.5), also gives
-    cable-bend room on the left side.
-    Total outer length 144 mm (was 124); width 41 mm (47.4 across magnet tabs); tray 21.3 mm +
-    lid 3.0 mm = 24.3 mm assembled. Change CABLE_SPACE at top for more/fewer cm per side.
-  - MAGNETIC LID: 4 pairs = 8 small disc magnets, default pockets 6 x 2 mm (pocket dia 6.2 mm,
-    depth 2.1 mm) in external tabs on the long walls at (14,1), (14,40), (130,1), (130,40).
-    Tray pockets open at rim top; lid pockets open at inner face under 3 mm ears with 0.9 mm
-    outer skin; magnet faces meet at rim plane z=21.3. Friction lip notched around 4 tabs.
-    If your magnets differ, change MAG_D / MAG_T at top of build_orange_box_v4.py.
-  - Same 2 mm walls, 1 mm board side clearance, 8.8 mm camera-side / 8.9 mm heatsink-side depth
-    (board front z=10.8, back z=12.4, lid inner face z=21.3), 8 support pads within the board
-    footprint, flat camera face (no bezels), 4 side vents per long wall, 4 lid vents, no names,
-    no robot plate, no black filament.
+6 magnets (unchanged rule) — 3 per long wall x 2 = 6 places, 6 pairs = 12 magnets
+  Default for 6 x 2 mm discs: dia 6.2 mm pockets, depth 2.1 mm; MAG_X = 18 / 82 / 146, MAG_Z = 33.
+  Tray: horizontal dia 6.2 through-holes in the 2 mm long walls; magnets glue flush.
+  Lid: 2.8 mm vertical skirt rails outside the tray long walls with 3 blind dia 6.2 x 2.1 pockets
+  per rail on the inner face (0.7 mm outer skin); magnet faces meet across the 0.15 mm skirt gap.
+  Change MAG_D / MAG_T at top if your magnets are not 6 x 2 mm.
 
-Print / assembly
-  A1 mini 0.4, Textured PEI, 0.20 mm Standard, 3 walls, 20% gyroid, no supports, no brim/skirt,
-  no prime tower; single orange PETG. 3MF layout: tray centre (90, 58), lid centre (90, 122) on
-  the 180 x 180 plate. Print both flat; glue 8 magnets (check polarity: facing magnets opposite
-  poles); place PCB lens-side down on the pads, lenses in floor apertures, connectors facing the
-  end chambers; press lid on. Optional 8 mm EVA foam strip behind the PCB.
-
-Verified
-  Tray/lid watertight, zmin 0. All 3 apertures open; wall solid between apertures; right connector
-  bay open; left J11 bay open and rest of left end solid; 4 tray + 4 lid magnet pockets blind;
-  watertight at 144 x 47.4 mm bbox. Bambu CLI slice: return_code 0, warning_message empty, one
-  filament, 42.1 g orange PETG, filament_change_times 0, no prime tower.
+Print (no supports needed)
+  A1 mini 0.4, Textured PEI, 0.20 mm Standard, 3 walls, 20% gyroid, supports OFF, no brim/skirt,
+  no prime tower, single orange PETG. 3MF layout: tray centre (90, 52), lid centre (90, 125) on
+  the 180 x 180 plate (164 mm length, 64 + 69.9 mm widths with gap; fits A1 mini).
+  The old magnet tabs are gone; walls, skirt rails and lip are vertical from the bed. Small
+  circular/rectangular spans inside the 6.2 mm holes, vents and slots are short bridges; slicer
+  uses no support material. Slice check: return_code 0, warning empty, one filament, 101.0 g
+  orange PETG, 0 filament changes, no Prime tower.
