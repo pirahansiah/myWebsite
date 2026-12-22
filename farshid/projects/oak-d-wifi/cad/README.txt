@@ -12,10 +12,11 @@ Files (all dimensions in mm, print-oriented STL already sitting on z = 0):
   preview_*.png           rendered previews (assembly, tray front/inside, lid, plate)
   build_oak_box.py        parametric generator (trimesh + manifold3d + shapely), edit values and re-run
 
-Outer box: 105.2 x 42.2 x 24.8 mm (front bezels add 2.2 mm). Inner cavity: 100.4 x 37.4 x 20.0 mm.
-Board clearance: 1.2 mm each side; lens clearance 9.1 mm behind inner front wall; rear clearance
+Outer box: 109.6 x 46.6 x 24.8 mm (front bezels add 2.2 mm). Inner cavity: 104.8 x 41.8 x 20.0 mm.
+Board clearance: 3.4 mm each side; lens clearance 9.1 mm behind inner front wall; rear clearance
 9.3 mm behind the PCB (fits the autofocus module on the front and the finned heatsink on the back);
-board front plane at z = 11.5 from outer front. Corner screw posts sit behind the board.
+board front plane at z = 11.5 from outer front. Four full-height M2.5 corner screw posts stand
+outside the PCB footprint and start on the front wall (printable, no floating cantilever).
 Vents: 6 slots in the connector-opposite end wall + 4 slots in each long side wall over the SoC/heatsink end.
 
 Board geometry used (Luxonis DM1098OAKW dimension drawing):
@@ -24,7 +25,7 @@ Board geometry used (Luxonis DM1098OAKW dimension drawing):
   Apertures: outer 2 x Ø12 mm, centre Ø17 mm (bores); bezels Ø17 / Ø23 / Ø17 mm.
 
 Hardware needed
-  4 x M3 x 8 mm screws   (lid -> tray corner posts, self-tap into Ø2.6 mm pilot holes)
+  4 x M2.5 x 8 mm screws (lid -> tray full-height corner posts, self-tap into Ø2.2 mm pilot holes)
   4 x M3 x 10 mm screws  (robot plate -> lid M3 bosses, M3 self-tap pilot Ø2.6)
   8 mm EVA foam strip ~90 x 30 mm (behind PCB, presses board onto pads; compressible)
   Optional: 1/4-20 tripod screw (self-taps into Ø5.7 mm boss hole in the lid centre)
@@ -69,3 +70,13 @@ Ruler-photo check (22 Dec 2026, IMG_9220..9223)
   (about 6.1 and 7.4 mm optical openings) -> bores Ø12 and Ø17 with 2.2 mm clearance are right.
 - Photo IMG_9222 confirms lens row hugs one long edge and the heatsink sits on the opposite face ->
   depth split changed to 9.1 mm front / 9.3 mm rear (was 10.6 / 6.8).
+
+Bambu Studio project (fixed 22 Dec 2026)
+  bambu/OAK_D_WiFi_box_2color_PETG_A1mini.3mf
+  A1 mini 0.4, Textured PEI, 0.20 mm Standard, 3 walls, 20% gyroid; prime tower disabled, brim off,
+  wipe-tower coordinates kept inside the bed.
+  Filament 1 PETG black #16171A: tray + lid. Filament 2 PETG orange #FF6A13: robot plate.
+  Plate layout (180x180): tray (90, 27.7), lid (90, 78.3), plate (90, 140.6) - 4.4 mm margins.
+  Fixes: corner posts moved outside the board and extended to the front wall -> no floating cantilever
+  warning; board clearance 3.4 mm; brim off and wipe-tower coords valid -> no 'G-code path beyond
+  plate boundaries' error.

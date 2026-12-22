@@ -8,7 +8,7 @@ Print-ready STL files (mm, already sitting on z=0, print as oriented):
   oak_box_assembly.stl    all parts assembled (preview only)
   preview_*.png           rendered previews
 
-Hardware: 4 x M3x8 screws (lid to tray), 4 x M3x10 screws (robot plate to lid bosses; lid bosses also accept 1/4-20 tripod),
+Hardware: 4 x M2.5x8 screws (lid to full-height tray corner posts), 4 x M3x10 screws (robot plate to lid bosses; lid bosses also accept 1/4-20 tripod),
           thin foam strip behind the PCB.
 Build: ~/.venvs/cad/bin/python build_oak_box.py
 """
@@ -28,7 +28,7 @@ CAM_BORE = [6.0, 8.5, 6.0]          # aperture radii
 CAM_BEZEL_R = [8.5, 11.5, 8.5]      # outer bezel radii
 
 WALL = 2.4
-CLEAR = 1.2
+CLEAR = 3.4                         # wider side clearance -> full-height corner screw posts outside the PCB footprint
 INNER_L = BOARD_L + 2 * CLEAR
 INNER_W = BOARD_W + 2 * CLEAR
 OUT_L = INNER_L + 2 * WALL          # 105.2
@@ -46,10 +46,9 @@ R_CORNER = 4.0
 X0 = WALL + CLEAR
 Y0 = WALL + CLEAR
 CAM_POS = [(X0 + x, Y0 + CAM_Y_FROM_TOP) for x in CAM_X]
-POST = 2.5                          # corner post radius for lid screws
-POST_H = 6.4                        # corner posts from z = Z_LID-POST_H .. Z_LID
-POST_XY = [(WALL + POST, WALL + POST), (OUT_L - WALL - POST, WALL + POST),
-           (WALL + POST, OUT_W - WALL - POST), (OUT_L - WALL - POST, OUT_W - WALL - POST)]
+POST = 1.9                          # corner post radius (M2.5 lid screws), full height from the front wall
+POST_XY = [(WALL + POST - 0.5, WALL + POST - 0.5), (OUT_L - WALL - POST + 0.5, WALL + POST - 0.5),
+           (WALL + POST - 0.5, OUT_W - WALL - POST + 0.5), (OUT_L - WALL - POST + 0.5, OUT_W - WALL - POST + 0.5)]
 POST_TOP_Z = Z_LID
 
 # ---------------- helpers ----------------
@@ -101,31 +100,19 @@ for px, py in pads:
         assert d > br + PAD_R + 0.5, ("pad too close to lens", (px, py), (cx, cy), round(d, 2))
 pad_meshes = [cyl(px, py, PAD_R, FRONT_T - 0.2, Z_BOARD, 32) for px, py in pads]
 
-# lateral registers (short ribs on inner walls)
+# lateral registers (short ribs on inner walls reaching the wider PCB clearance)
 regs = []
 for rx0, rx1 in ((30.0, 50.0), (57.0, 77.0)):
-    regs.append(bx(rx0, WALL - 0.1, FRONT_T - 0.1, rx1, WALL + 1.0, Z_BOARD - 0.2))
+    regs.append(bx(rx0, WALL - 0.1, FRONT_T - 0.1, rx1, WALL + CLEAR - 0.05, Z_BOARD - 0.2))
 for rx0, rx1 in ((20.0, 40.0), (66.0, 86.0)):
-    regs.append(bx(rx0, OUT_W - WALL - 1.0, FRONT_T - 0.1, rx1, OUT_W - WALL + 0.1, Z_BOARD - 0.2))
-for ry0, ry1 in ((4.5, 9.5), (31.0, 36.0)):
-    regs.append(bx(OUT_L - WALL - 1.0, ry0, FRONT_T - 0.1, OUT_L - WALL + 0.1, ry1, Z_BOARD - 0.2))
+    regs.append(bx(rx0, OUT_W - WALL - CLEAR + 0.05, FRONT_T - 0.1, rx1, OUT_W - WALL + 0.1, Z_BOARD - 0.2))
+for ry0, ry1 in ((POST_XY[0][1] + 3.0, POST_XY[0][1] + 8.0), (POST_XY[2][1] - 8.0, POST_XY[2][1] - 3.0)):
+    regs.append(bx(OUT_L - WALL - CLEAR + 0.05, ry0, FRONT_T - 0.1, OUT_L - WALL + 0.1, ry1, Z_BOARD - 0.2))
 
-# 4 corner posts (for lid screws) in the space behind the PCB
-posts = [cyl(px, py, POST, Z_LID - POST_H, POST_TOP_Z, 40) for px, py in POST_XY]
+# 4 full-height corner posts (start on the front wall -> printable, no floating cantilever)
+posts = [cyl(px, py, POST, FRONT_T - 0.2, POST_TOP_Z, 40) for px, py in POST_XY]
 
-# ribs tying each post to both walls for stiffness
-post_ribs = []
-for px, py in POST_XY:
-    if px < OUT_L / 2:
-        post_ribs.append(bx(WALL - 0.1, py - 1.0, Z_LID - POST_H, px, py + 1.0, POST_TOP_Z))
-    else:
-        post_ribs.append(bx(px, py - 1.0, Z_LID - POST_H, OUT_L - WALL + 0.1, py + 1.0, POST_TOP_Z))
-    if py < OUT_W / 2:
-        post_ribs.append(bx(px - 1.0, WALL - 0.1, Z_LID - POST_H, px + 1.0, py, POST_TOP_Z))
-    else:
-        post_ribs.append(bx(px - 1.0, py, Z_LID - POST_H, px + 1.0, OUT_W - WALL + 0.1, POST_TOP_Z))
-
-tray = union([tray] + pad_meshes + regs + posts + post_ribs)
+tray = union([tray] + pad_meshes + regs + posts)
 
 cut = []
 # lens apertures + inner chamfer, through front wall and bezels
@@ -143,7 +130,7 @@ for vx in (62.0, 70.0, 78.0, 86.0):
     cut.append(bx(vx - 1.1, OUT_W - WALL - 1.0, 13.2, vx + 1.1, OUT_W + 1.0, 18.6))
 # M3 pilot holes in the 4 corner posts (from the lid side)
 for px, py in POST_XY:
-    cut.append(cyl(px, py, 1.3, Z_LID - POST_H + 0.4, Z_LID + 1.0, 28))
+    cut.append(cyl(px, py, 1.1, Z_LID - 5.0, Z_LID + 1.0, 28))   # M2.5 self-tap pilot
 
 tray = diff(tray, cut)
 tray_print = on_bed(tray)
@@ -169,8 +156,8 @@ for x, y in zip(M3_X, M3_Y):
 lid_cut.append(cyl(CX, CY, 5.7 / 2, OUT_D - 0.1, OUT_D + TRIPOD_H + 1, 36))
 # tray-post screw holes (M3 clearance) + counterbores on the outside face
 for px, py in POST_XY:
-    lid_cut.append(cyl(px, py, 1.75, Z_LID - 1.0, OUT_D + 1.0, 32))
-    lid_cut.append(cyl(px, py, 3.1, OUT_D - 1.6, OUT_D + 1.0, 32))
+    lid_cut.append(cyl(px, py, 1.45, Z_LID - 1.0, OUT_D + 1.0, 28))   # M2.5 clearance
+    lid_cut.append(cyl(px, py, 2.6, OUT_D - 1.5, OUT_D + 1.0, 28))    # counterbore
 # two zip-tie slots near the ends
 for sx in (11.0, OUT_L - 11.0):
     lid_cut.append(rrect_prism(sx - 2.5, CY - 9.0, sx + 2.5, CY + 9.0, Z_LID - 1.0, OUT_D + 1.0, 2.2, 6))
@@ -213,7 +200,6 @@ for k, (cx, cy) in enumerate(CAM_POS):
     checks[f"aperture{k+1}_open"] = bool(len(hits) == 0)
 hits_solid = tray.ray.intersects_location([[OUT_L - 6.0, 8.0, -10.0]], [[0, 0, 1.0]], multiple_hits=True)[0]
 checks["front_wall_solid_away_from_holes"] = bool(len(hits_solid) > 0)
-checks["posts_start_behind_board"] = bool(Z_LID - POST_H >= Z_BOARD + 1.6 + 0.3)
 print("checks", json.dumps(checks))
 
 # ---------------- renders ----------------
