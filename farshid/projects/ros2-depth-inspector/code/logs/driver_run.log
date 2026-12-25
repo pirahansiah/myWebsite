@@ -1,0 +1,44 @@
+[INFO] [launch]: All log files can be found below /home/farshid/.ros/log/2026-12-25-00-50-01-183160-ai-21818
+[INFO] [launch]: Default logging verbosity is set to INFO
+[WARNING] [depthai_descriptions]: warning: DEPRECATED pose_source=legacy: using frozen develop geometry for OAK-D. Select pose_source:=board to use depthai_boards geometry.
+when instantiating macro: base (/opt/ros/lyrical/share/depthai_descriptions/urdf/include/base_macro.urdf.xacro)
+in file: /opt/ros/lyrical/share/depthai_descriptions/urdf/base_descr.urdf.xacro
+[INFO] [component_container-1]: process started with pid [21863]
+[component_container-1] [INFO] [1798156201.669092221] [oak_container]: Load Library: /opt/ros/lyrical/lib/librobot_state_publisher_node.so
+[component_container-1] [INFO] [1798156201.671587092] [oak_container]: Found class: rclcpp_components::NodeFactoryTemplate<robot_state_publisher::RobotStatePublisher>
+[component_container-1] [INFO] [1798156201.671596800] [oak_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<robot_state_publisher::RobotStatePublisher>
+[component_container-1] [INFO] [1798156201.674898071] [oak_state_publisher]: Robot initialized
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/oak_state_publisher' in container '/oak_container'
+[component_container-1] [INFO] [1798156201.683389682] [oak_container]: Load Library: /opt/ros/lyrical/lib/libdepthai_ros_driver.so
+[component_container-1] [INFO] [1798156201.746920156] [oak_container]: Found class: rclcpp_components::NodeFactoryTemplate<depthai_ros_driver::Driver>
+[component_container-1] [INFO] [1798156201.746968618] [oak_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<depthai_ros_driver::Driver>
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/oak' in container '/oak_container'
+[component_container-1] [INFO] [1798156202.749191777] [oak]: Starting driver.
+[component_container-1] [INFO] [1798156202.749785707] [oak]: No ip/ID specified, connecting to the next available device.
+[component_container-1] [INFO] [1798156205.939895162] [oak]: Driver with ID: 14442C10E1B25ED700 and Name: 7.1 connected!
+[component_container-1] [INFO] [1798156205.941171737] [oak]: USB SPEED: SUPER
+[component_container-1] [INFO] [1798156205.993072858] [oak]: Device type: DM1098OAKD_WIFI
+[component_container-1] [INFO] [1798156206.013528714] [oak]: Creating pipeline for device: DM1098OAKD_WIFI
+[component_container-1] [INFO] [1798156206.013822938] [oak]: Pipeline type: RGBD
+[component_container-1] [INFO] [1798156206.271353248] [oak]: Finished setting up pipeline.
+[component_container-1] [WARN] [1798156206.474004877] [oak]: DEPRECATED model_selection=legacy: DM1098OAKD_WIFI -> DM1098OAKD_WIFI; use exact for board geometry.
+[component_container-1] Legacy model fallback: DM1098OAKD_WIFI -> OAK-D-S2
+[component_container-1] warning: DEPRECATED pose_source=legacy: using frozen develop geometry for OAK-D-S2. Select pose_source:=board to use depthai_boards geometry.
+[component_container-1] when instantiating macro: base (/opt/ros/lyrical/share/depthai_descriptions/urdf/include/base_macro.urdf.xacro)
+[component_container-1] in file: /opt/ros/lyrical/share/depthai_descriptions/urdf/base_descr.urdf.xacro
+[component_container-1] 
+[component_container-1] [INFO] [1798156206.474284834] [oak]: Published URDF
+[component_container-1] [WARN] [1798156206.474493738] [oak]: IMU extrinsics are not set. Publishing IMU frame with zero translation and RDF orientation.
+[component_container-1] [WARN] [1798156206.697281170] [oak]: If you detect any issues with lyrical release, please report issues to GH: https://github.com/luxonis/depthai-ros/issues/719
+[component_container-1] [INFO] [1798156206.699900365] [oak]: Driver ready!
+[component_container-1] [INFO] [1798156206.703452759] [oak_state_publisher]: Robot initialized
+[component_container-1] [WARN] [1798156807.726601519] [rclcpp]: Failed to get parameters: rgb.i_resolution
+[component_container-1] [WARN] [1798156809.696352379] [rclcpp]: Failed to get parameters: stereo.i_resolution
+[component_container-1] [WARN] [1798156811.665590333] [rclcpp]: Failed to get parameters: rgb.i_socket
+[component_container-1] [WARN] [1798156812.652325658] [rclcpp]: Failed to get parameters: stereo.i_socket
+[component_container-1] [WARN] [1798156813.650235469] [rclcpp]: Failed to get parameters: rgb.i_align_depth
+[component_container-1] [WARN] [1798156814.654832633] [rclcpp]: Failed to get parameters: stereo.i_align_depth
+[component_container-1] [WARN] [1798156832.108207869] [rclcpp]: Failed to get parameters: stereo.i_use_max_resolution_possible
+[component_container-1] [WARN] [1798156833.105120842] [rclcpp]: Failed to get parameters: stereo.i_publish_full_resolution
+[component_container-1] [WARN] [1798156834.091519994] [rclcpp]: Failed to get parameters: stereo.i_resize_mode
+[component_container-1] [WARN] [1798156841.978835648] [rclcpp]: Failed to describe parameters: stereo.i_publish_full_resolution

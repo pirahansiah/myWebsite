@@ -130,6 +130,7 @@ window.PERMALINKS = {
   "farshid/projects/mimo/readme": "projects/mimo/README",
   "farshid/projects/oak-d-wifi/readme": "projects/oak-d-wifi/README",
   "farshid/projects/rag/readme": "projects/rag/README",
+  "farshid/projects/ros2-depth-inspector/readme": "projects/ros2-depth-inspector/README",
   "farshid/projects/site-tools/readme": "projects/site-tools/README",
   "for-ai": "for-ai",
   "hermes-cua-spaces-windows": "hermes-cua-spaces-windows",
@@ -241,6 +242,7 @@ window.PERMALINKS = {
   "projects/mimo": "projects/mimo/README",
   "projects/oak-d-wifi": "projects/oak-d-wifi/README",
   "projects/rag": "projects/rag/README",
+  "projects/ros2-depth-inspector": "projects/ros2-depth-inspector/README",
   "projects/site-tools": "projects/site-tools/README",
   "qrcode": "qr",
   "terms": "terms"

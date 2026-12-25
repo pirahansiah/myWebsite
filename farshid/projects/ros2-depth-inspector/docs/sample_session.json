@@ -1,0 +1,38 @@
+{
+  "app": "REALSENSE OBJECT INSPECTOR",
+  "started": "2026-12-25T13:40:46.725",
+  "nominal_container_fps": 30.0,
+  "rgb": {
+    "width": 1920,
+    "height": 1080,
+    "file": "rgb.mp4",
+    "codec": "h264 (libx264, crf 18, veryfast, yuv420p)"
+  },
+  "depth": {
+    "width": 1920,
+    "height": 1080,
+    "file": "depth.mkv",
+    "codec": "ffv1 lossless, 16-bit gray, millimetres",
+    "invalid": "0 and >=20000"
+  },
+  "K_depth": {
+    "fx": 1373.237548828125,
+    "fy": 1373.036376953125,
+    "cx": 947.7872314453125,
+    "cy": 532.21142578125
+  },
+  "note": "real per-frame ROS stamps are in frames.jsonl (stamp t_rgb)",
+  "baseline_m": 0.07,
+  "canonical": "depth aligned to RGB frame",
+  "stopped": "2026-12-25T13:40:52.309",
+  "frames": 91,
+  "dropped": 0,
+  "duration_s": 5.59,
+  "effective_fps": 16.28,
+  "error": null,
+  "files": {
+    "rgb.mp4": 5050815,
+    "depth.mkv": 20079759,
+    "frames.jsonl": 5796
+  }
+}

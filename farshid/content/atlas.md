@@ -17,7 +17,7 @@ The single index of everything on pirahansiah.com — every publication, course,
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
   <a href="#site-pages">Site Pages <span>6</span></a>
-  <a href="#projects">Projects <span>8</span></a>
+  <a href="#projects">Projects <span>9</span></a>
 </nav>
 
 <section class="atlas-sec" id="publications">
@@ -262,6 +262,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/projects/mimo/README.md">mimo</a></li>
     <li><a href="/farshid/projects/oak-d-wifi/README.md">OAK-D WiFi on macOS — depth over USB, video over WiFi — oak-d-wifi</a></li>
     <li><a href="/farshid/projects/rag/README.md">rag</a></li>
+    <li><a href="/farshid/projects/ros2-depth-inspector/README.md">Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2 — ros2-depth-inspector</a></li>
     <li><a href="/farshid/projects/site-tools/README.md">site-tools</a></li>
   </ul>
 </section>

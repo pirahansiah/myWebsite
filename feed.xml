@@ -5,9 +5,18 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 10:39:18 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:20:34 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
+<item>
+<title>Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2</title>
+<link>https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.html</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.html</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+<description>A ROS 2 Lyrical workbench for an Intel RealSense D415 and a Luxonis OAK-D / OAK-D-LITE: live RGB + aligned depth in one window, drag-to-select multi-cue…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Projects</category>
+</item>
 <item>
 <title>Atlas</title>
 <link>https://pirahansiah.com/farshid/content/atlas/</link>
@@ -221,15 +230,6 @@
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-iot-scholarship/</guid>
 <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
 <description>IoT and Edge AI with OpenVINO: face recognition, object detection, pose estimation, and semantic segmentation.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Courses</category>
-</item>
-<item>
-<title>Embedded IoT</title>
-<link>https://pirahansiah.com/farshid/content/course-iot/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/course-iot/</guid>
-<pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-<description>Workshop on embedded IoT systems and edge computing applications.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Courses</category>
 </item>
