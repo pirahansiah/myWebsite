@@ -128,32 +128,38 @@
 
   window.__pirahansiahAgentTools = tools;
 
+  var registered = false;
   function register() {
-    var tm = window.toolManager;
-    var mc = document.modelContext || navigator.modelContext;
-    if (tm && typeof tm.registerTool === 'function') {
-      tools.forEach(function (t) {
-        try {
-          tm.registerTool({
-            name: t.name, title: t.title,
-            naturalLanguageProperties: { description: t.description, inputSchema: t.inputSchema, outputSchema: t.outputSchema },
-            annotations: { readOnlyHint: true },
-            execute: t.execute
-          });
-        } catch (e) {}
-      });
-    } else if (mc && typeof mc.registerTool === 'function') {
-      tools.forEach(function (t) {
-        try {
-          mc.registerTool({
-            name: t.name, title: t.title, description: t.description,
-            inputSchema: t.inputSchema, annotations: { readOnlyHint: true },
-            execute: t.execute
-          });
-        } catch (e) {}
-      });
-    }
+    if (registered) return;
+    var tm = (typeof window !== 'undefined') ? window.toolManager : undefined;
+    if (!tm || typeof tm.registerTool !== 'function') tm = undefined;
+    var mc = (typeof document !== 'undefined' ? document.modelContext : undefined) ||
+             (typeof navigator !== 'undefined' ? navigator.modelContext : undefined);
+    if (!mc || typeof mc.registerTool !== 'function') mc = undefined;
+    if (!tm && !mc) return;
+    registered = true;
+    tools.forEach(function (t) {
+      var flat = {
+        name: t.name, title: t.title, description: t.description,
+        inputSchema: t.inputSchema, annotations: { readOnlyHint: true },
+        execute: t.execute
+      };
+      var nl = {
+        name: t.name,
+        naturalLanguageProperties: {
+          title: t.title, description: t.description,
+          inputSchema: t.inputSchema, outputSchema: t.outputSchema,
+          annotations: { readOnlyHint: true }
+        },
+        execute: t.execute
+      };
+      try {
+        var p = tm ? tm.registerTool(nl) : mc.registerTool(flat);
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      } catch (e) {}
+    });
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', register);
-  else register();
+  register();
+  document.addEventListener('DOMContentLoaded', register);
+  window.addEventListener('load', register);
 })();
