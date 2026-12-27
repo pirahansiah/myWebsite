@@ -5,6 +5,10 @@
 
 User-agent: *
 Allow: /
+# AI content usage preferences (Content Signals, https://contentsignals.org/)
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+# Same preferences in the IETF AI Preferences Content-Usage form (draft-ietf-aipref-attach)
+Content-Usage: train-ai=y, ai-use=y, search=y
 
 # --- AI assistants and answer engines ---
 User-agent: GPTBot
@@ -80,6 +84,7 @@ Allow: /
 
 Sitemap: https://pirahansiah.com/sitemap.xml
 Feed: https://pirahansiah.com/feed.xml
+Agentmap: https://pirahansiah.com/.well-known/ai-catalog.json
 
 # Every page is real HTML at https://pirahansiah.com/farshid/content/<slug>/ — no JavaScript
 # needed to read it — with the same text as markdown at .../<slug>.md.

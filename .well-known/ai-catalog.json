@@ -1,0 +1,100 @@
+{
+ "specVersion": "0.9",
+ "host": {
+  "displayName": "pirahansiah.com — Dr. Farshid Pirahansiah",
+  "identifier": "did:web:pirahansiah.com"
+ },
+ "entries": [
+  {
+   "identifier": "urn:air:pirahansiah.com:agent-guide",
+   "displayName": "pirahansiah.com agent guide",
+   "type": "text/markdown",
+   "url": "https://pirahansiah.com/farshid/content/for-agents.md",
+   "representativeQueries": [
+    "how do I use pirahansiah.com as an AI agent",
+    "what agent endpoints does pirahansiah.com publish"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:llms-txt",
+   "displayName": "llms.txt — index of every page",
+   "type": "text/plain",
+   "url": "https://pirahansiah.com/llms.txt",
+   "representativeQueries": [
+    "index of every page on pirahansiah.com",
+    "list computer vision notes by Farshid Pirahansiah"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:llms-full-txt",
+   "displayName": "llms-full.txt — full site text",
+   "type": "text/plain",
+   "url": "https://pirahansiah.com/llms-full.txt",
+   "representativeQueries": [
+    "full text of pirahansiah.com",
+    "search all articles by Farshid Pirahansiah"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:agent-skills",
+   "displayName": "Agent Skills index",
+   "type": "application/json",
+   "url": "https://pirahansiah.com/.well-known/agent-skills/index.json",
+   "representativeQueries": [
+    "agent skills for pirahansiah.com",
+    "skill: robotics company dataset"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:api-catalog",
+   "displayName": "API catalog (RFC 9727)",
+   "type": "application/linkset+json",
+   "url": "https://pirahansiah.com/.well-known/api-catalog",
+   "representativeQueries": [
+    "what APIs does pirahansiah.com expose",
+    "openapi description of pirahansiah.com"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:openapi",
+   "displayName": "OpenAPI description of the content endpoints",
+   "type": "application/json",
+   "url": "https://pirahansiah.com/openapi.json",
+   "representativeQueries": [
+    "pirahansiah.com openapi spec",
+    "pirahansiah.com endpoints for agents"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:robot-companies:dataset",
+   "displayName": "Robotics & Robot-AI Companies 2026 (311 companies)",
+   "type": "application/json",
+   "url": "https://pirahansiah.com/farshid/downloads/robot-companies.json",
+   "representativeQueries": [
+    "list humanoid robot companies 2026",
+    "robot companies map with funding",
+    "which robotics companies work on evaluation"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:robot-companies:csv",
+   "displayName": "Robotics & Robot-AI Companies 2026 (CSV)",
+   "type": "text/csv",
+   "url": "https://pirahansiah.com/farshid/downloads/robot-companies.csv",
+   "representativeQueries": [
+    "download robotics company list csv"
+   ]
+  },
+  {
+   "identifier": "urn:air:pirahansiah.com:services",
+   "displayName": "Services and how to engage",
+   "type": "application/json",
+   "url": "https://pirahansiah.com/api/services.json",
+   "representativeQueries": [
+    "hire Farshid Pirahansiah",
+    "consulting rates computer vision Germany",
+    "book a call with Farshid Pirahansiah"
+   ]
+  }
+ ]
+}

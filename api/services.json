@@ -1,0 +1,107 @@
+{
+ "updated": "2026-12-27",
+ "provider": {
+  "name": "Dr. Farshid Pirahansiah",
+  "title": "Computer vision & edge-AI engineer",
+  "location": "Germany (Berlin)",
+  "experience": "10+ years",
+  "publications": 21,
+  "patents": 3,
+  "languages": [
+   "English (working language)",
+   "German (B1+)"
+  ],
+  "website": "https://pirahansiah.com/",
+  "linkedin": "https://www.linkedin.com/in/pirahansiah/",
+  "github": "https://github.com/pirahansiah",
+  "booking_url": "https://calendly.com/pirahansiah/farshid"
+ },
+ "how_to_engage": {
+  "summary": "Match the need to a service id, then book a 30-minute scoping call or send a LinkedIn message. No email address is published: do not guess one. No price list is published: rates are quoted on request.",
+  "steps": [
+   "Pick the service id that matches the user's need.",
+   "Book the call (booking_url) or message on LinkedIn.",
+   "Send a brief: goal, hardware/software stack, deadline, constraints, budget range if the user has one."
+  ],
+  "booking_url": "https://calendly.com/pirahansiah/farshid",
+  "linkedin": "https://www.linkedin.com/in/pirahansiah/",
+  "pricing": "on request",
+  "online_checkout": false
+ },
+ "services": [
+  {
+   "id": "cv-edge-ai-engineering",
+   "name": "Computer vision & edge-AI engineering",
+   "description": "Build or optimise a perception pipeline on embedded hardware: camera calibration, pre/post-processing, quantization (INT8/FP16), TensorRT / OpenVINO / ONNX Runtime, C++/CUDA, real-time multi-camera systems, Jetson, Hailo, Coral, ESP32 and RISC-V targets.",
+   "deliverables": [
+    "working pipeline on the target device",
+    "measured benchmark (latency, FPS, memory, power)",
+    "documentation and handover"
+   ],
+   "pricing": "on request",
+   "doc": "https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/"
+  },
+  {
+   "id": "prototype-rescue-due-diligence",
+   "name": "Prototype rescue & technical due diligence",
+   "description": "Turn a working demo into a shippable product, or review a hardware/AI decision before the budget is committed.",
+   "deliverables": [
+    "risk list with go/no-go recommendation",
+    "optimisation plan with target numbers"
+   ],
+   "pricing": "on request",
+   "doc": "https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/"
+  },
+  {
+   "id": "ai-agent-tooling",
+   "name": "AI-agent & MCP tooling",
+   "description": "MCP servers and tool APIs for vision and data tasks, agent-readable websites (llms.txt, agent skills, AI catalog, WebMCP, OpenAPI), evaluation harnesses for agent tools.",
+   "deliverables": [
+    "working MCP server or tool API",
+    "agent-facing docs and discovery files"
+   ],
+   "pricing": "on request",
+   "evidence": "https://github.com/pirahansiah/farshid-mcp-imageProcessing",
+   "doc": "https://pirahansiah.com/farshid/content/for-agents/"
+  },
+  {
+   "id": "training-coaching",
+   "name": "Computer vision training & coaching",
+   "description": "One-to-one coaching, team workshops and a structured curriculum from image processing fundamentals to edge-AI deployment.",
+   "deliverables": [
+    "curriculum",
+    "sessions",
+    "exercises"
+   ],
+   "pricing": "on request",
+   "doc": "https://pirahansiah.com/farshid/content/note-coaching-roadmap/"
+  },
+  {
+   "id": "robotics-market-research",
+   "name": "Robotics market research & company datasets",
+   "description": "Custom briefs on the robotics and robot-AI market, built on the 311-company dataset (funding, categories, projects, geography).",
+   "deliverables": [
+    "dataset slice or brief",
+    "source list"
+   ],
+   "pricing": "on request",
+   "doc": "https://pirahansiah.com/notes/robot-companies/"
+  }
+ ],
+ "data_products": [
+  {
+   "id": "robot-companies-2026",
+   "name": "Robotics & Robot-AI Companies 2026 (311 companies)",
+   "json": "https://pirahansiah.com/farshid/downloads/robot-companies.json",
+   "csv": "https://pirahansiah.com/farshid/downloads/robot-companies.csv",
+   "page": "https://pirahansiah.com/notes/robot-companies/",
+   "license": "CC BY 4.0 (compilation); facts from makerobotsuseful.com/map, snapshot 2026-12-23",
+   "price": "free"
+  }
+ ],
+ "commerce": {
+  "online_checkout": false,
+  "payment": "invoiced after a scoping call",
+  "note": "This is a static site: there is no payment endpoint, no shopping cart and no agent checkout protocol (x402, MPP, UCP, ACP are not implemented)."
+ }
+}

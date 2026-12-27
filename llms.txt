@@ -4,6 +4,16 @@
 
 Every page below links to its canonical HTML page: the full text, readable without JavaScript, with a stable URL and structured data. The markdown source of a content page is the same URL plus `.md` (e.g. https://pirahansiah.com/farshid/content/atlas.md), and the HTML page links to it with rel="alternate" type="text/markdown". Full text of the whole site in one file: https://pirahansiah.com/llms-full.txt. Contact: https://www.linkedin.com/in/pirahansiah/
 
+Base URL: https://pirahansiah.com/
+
+## For AI agents
+
+- [Agent guide — endpoints, tools, services, agentic commerce](https://pirahansiah.com/farshid/content/for-agents/): how an AI agent reads, searches and cites this site; WebMCP tools; how to book work.
+- [Agent skills index](https://pirahansiah.com/.well-known/agent-skills/index.json): four SKILL.md skills (site-guide, robot-companies-dataset, work-with-farshid, cite-pirahansiah).
+- [AI catalog (ARD)](https://pirahansiah.com/.well-known/ai-catalog.json) · [API catalog](https://pirahansiah.com/.well-known/api-catalog) · [OpenAPI](https://pirahansiah.com/openapi.json) · [auth.md](https://pirahansiah.com/auth.md)
+- [Services and how to engage](https://pirahansiah.com/api/services.json) — ids, deliverables, booking link (pricing on request).
+- [Robotics & Robot-AI Companies 2026 — 311 companies](https://pirahansiah.com/notes/robot-companies/): [JSON](https://pirahansiah.com/farshid/downloads/robot-companies.json) · [CSV](https://pirahansiah.com/farshid/downloads/robot-companies.csv) (CC BY 4.0).
+
 ## Cite this site
 
 - Site: Pirahansiah, F. (2026). pirahansiah.com — computer vision and edge AI knowledge base. https://pirahansiah.com/
@@ -71,6 +81,7 @@ Every page below links to its canonical HTML page: the full text, readable witho
 - [CV, DL & ML Optimization Guide](https://pirahansiah.com/farshid/content/optimization-index/): Comprehensive guide to optimizing deep learning models, CV systems, and data pipelines.
 - [Developer Tools & Setup Guide](https://pirahansiah.com/farshid/content/note-developer-tools/): Curated developer tools, shell essentials, Docker tips, and GitHub tricks.
 - [ESP32-C3 OLED Projects: Four Firmwares on One Tiny Board](https://pirahansiah.com/farshid/content/esp32-c3-oled/): A $3 ESP32-C3 with an onboard 72x40 OLED, four firmwares built on it — an icon slideshow, a status-LED diagnostic, a BLE HID mouse that scrolls for you…
+- [For AI Agents — endpoints, tools and how to work with me](https://pirahansiah.com/farshid/content/for-agents/): How AI agents and agentic-commerce systems use pirahansiah.com: llms.txt, agent skills, AI catalog, OpenAPI, WebMCP tools, the 311-company robotics…
 - [Games](https://pirahansiah.com/farshid/content/game/): Play Snake, Flappy Bird and 2048 — classic arcade games in your browser or as a Telegram Mini App. High scores, haptics and a share button.
 - [Hermes + Cua Spaces on Windows: the complete guide](https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/): Run Hermes's terminal, file and code tools inside an isolated Linux VM (a Cua Space) on Windows 11 instead of on the host: the QEMU -cpu host pitfall, the…
 - [How PyCUDA Reads and Runs C Kernels](https://pirahansiah.com/farshid/content/note-pycuda/): Explanation of how PyCUDA compiles and executes CUDA kernels written in C from Python, with step-by-step examples.

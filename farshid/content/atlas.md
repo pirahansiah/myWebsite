@@ -12,8 +12,8 @@ The single index of everything on pirahansiah.com — every publication, [course
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>49</span></a>
-  <a href="#downloads">Downloads <span>29</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>50</span></a>
+  <a href="#downloads">Downloads <span>30</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
   <a href="#site-pages">Site Pages <span>6</span></a>
@@ -126,6 +126,7 @@ The single index of everything on pirahansiah.com — every publication, [course
     <li><a href="/farshid/content/job-germany.md">Open to Work in Germany</a></li>
     <li><a href="/farshid/content/note-optimization-guide.md">Optimization</a></li>
     <li><a href="/farshid/content/optimization-index.md">Optimization</a></li>
+    <li><a href="/farshid/content/for-agents.md">pirahansiah.com for [AI agents](https://en.wikipedia.org/wiki/AIagent)</a></li>
     <li><a href="/farshid/content/product.md">Product</a></li>
     <li><a href="/farshid/content/note-3d-vision.md">Real-Time 3D Point Cloud Generation and Visualization from Depth Data</a></li>
     <li><a href="/farshid/content/note-multi-camera.md">Real-Time Multi-Camera Vision Systems</a></li>
@@ -194,13 +195,14 @@ The single index of everything on pirahansiah.com — every publication, [course
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 10+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
   </ul>
-  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">6</span></h3>
+  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">7</span></h3>
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/optimization.md" download>Local LLM optimization notes</a> <span class="atlas-count">11 KB</span></li>
     <li><a href="/farshid/downloads/local-llm-source.zip" download>Local LLM optimization — source archive (2026-09-05)</a> <span class="atlas-count">10 KB</span></li>
     <li><a href="/farshid/downloads/optimize-llm.sh" download>Local LLM tuning script</a> <span class="atlas-count">7 KB</span></li>
     <li><a href="/farshid/downloads/prompts.md" download>Prompt templates — source text</a> <span class="atlas-count">4 KB</span></li>
     <li><a href="/farshid/downloads/robot-companies.csv" download>Robot Companies</a> <span class="atlas-count">85 KB</span></li>
+    <li><a href="/farshid/downloads/robot-companies.json" download>Robot Companies</a> <span class="atlas-count">247 KB</span></li>
     <li><a href="/farshid/downloads/store-listings.txt" download>Store listing copy (source text)</a> <span class="atlas-count">9 KB</span></li>
   </ul>
 </section>

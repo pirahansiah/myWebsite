@@ -20,8 +20,8 @@ The single index of everything on pirahansiah.com — every publication, [course
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>49</span></a>
-  <a href="#downloads">Downloads <span>29</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>50</span></a>
+  <a href="#downloads">Downloads <span>30</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
   <a href="#site-pages">Site Pages <span>6</span></a>
@@ -134,6 +134,7 @@ The single index of everything on pirahansiah.com — every publication, [course
     <li><a href="/farshid/content/job-germany.md">Open to Work in Germany</a></li>
     <li><a href="/farshid/content/note-optimization-guide.md">Optimization</a></li>
     <li><a href="/farshid/content/optimization-index.md">Optimization</a></li>
+    <li><a href="/farshid/content/for-agents.md">pirahansiah.com for [AI agents](https://en.wikipedia.org/wiki/AIagent)</a></li>
     <li><a href="/farshid/content/product.md">Product</a></li>
     <li><a href="/farshid/content/note-3d-vision.md">Real-Time 3D Point Cloud Generation and Visualization from Depth Data</a></li>
     <li><a href="/farshid/content/note-multi-camera.md">Real-Time Multi-Camera Vision Systems</a></li>
@@ -202,13 +203,14 @@ The single index of everything on pirahansiah.com — every publication, [course
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 10+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
   </ul>
-  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">6</span></h3>
+  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">7</span></h3>
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/optimization.md" download>Local LLM optimization notes</a> <span class="atlas-count">11 KB</span></li>
     <li><a href="/farshid/downloads/local-llm-source.zip" download>Local LLM optimization — source archive (2026-09-05)</a> <span class="atlas-count">10 KB</span></li>
     <li><a href="/farshid/downloads/optimize-llm.sh" download>Local LLM tuning script</a> <span class="atlas-count">7 KB</span></li>
     <li><a href="/farshid/downloads/prompts.md" download>Prompt templates — source text</a> <span class="atlas-count">4 KB</span></li>
     <li><a href="/farshid/downloads/robot-companies.csv" download>Robot Companies</a> <span class="atlas-count">85 KB</span></li>
+    <li><a href="/farshid/downloads/robot-companies.json" download>Robot Companies</a> <span class="atlas-count">247 KB</span></li>
     <li><a href="/farshid/downloads/store-listings.txt" download>Store listing copy (source text)</a> <span class="atlas-count">9 KB</span></li>
   </ul>
 </section>
@@ -451,6 +453,10 @@ Preferred entry points, in order: `llms.txt` (every page, one line each) → the
 - `https://pirahansiah.com/sitemap.xml` — one URL per page.
 - `https://pirahansiah.com/ai.txt` — permissions in plain language.
 - `https://pirahansiah.com/farshid/content/atlas.md` — the human index: every publication, course, note, talk and project on one page.
+
+## Agent endpoints and tools
+
+For AI agents that act, not only read: **[pirahansiah.com for AI agents](https://pirahansiah.com/farshid/content/for-agents/)** lists every machine-readable endpoint — agent skills (`/.well-known/agent-skills/index.json`), the AI catalog (`/.well-known/ai-catalog.json`), the API catalog and OpenAPI description, the WebMCP browser tools (`search_site`, `get_page`, `robot_companies`, `list_services`, `contact`), the services catalog (`/api/services.json`) and the 311-company robotics dataset (`/farshid/downloads/robot-companies.json`). `robots.txt` declares `Content-Signal: ai-train=yes, search=yes, ai-input=yes`.
 
 ## Corrections and permissions
 
@@ -15730,6 +15736,74 @@ For the status panel there is a single-file launcher per [operating system](http
 - Hardware: ESP32-C3 0.42" OLED board, 72x40 visible panel, 4 MB flash
 
 If you build any of these on a different revision of the board, the two things worth reporting back are the display controller variant and the LED type — those are the two facts that vary between batches, and the two that cost the most time to rediscover.
+
+---
+
+## For AI Agents — endpoints, tools and how to work with me
+URL: https://pirahansiah.com/farshid/content/for-agents/
+Markdown source: https://pirahansiah.com/farshid/content/for-agents.md
+Cite as: Pirahansiah, F. "For AI Agents — endpoints, tools and how to work with me". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/for-agents/
+
+# pirahansiah.com for [AI agents](https://en.wikipedia.org/wiki/AI_agent)
+
+This site is built so that an [AI agent](https://en.wikipedia.org/wiki/AI_agent), assistant or crawler can use it without guessing: a plain index, markdown copies of every page, machine-readable catalogs, and browser tools that work like a [Model Context Protocol](https://en.wikipedia.org/wiki/Model_Context_Protocol) tool list. Everything is public, static, and free to read with attribution.
+
+*Last updated: 2026-12-27.*
+
+## Start here
+
+| What you need | Fetch this |
+|---|---|
+| One-line index of every page | [llms.txt](https://pirahansiah.com/llms.txt) |
+| Full text of the site, one file | [llms-full.txt](https://pirahansiah.com/llms-full.txt) |
+| Any page as markdown | `https://pirahansiah.com/farshid/content/<slug>.md` |
+| Machine catalog of agent resources | [.well-known/ai-catalog.json](https://pirahansiah.com/.well-known/ai-catalog.json) |
+| API catalog (RFC 9727) | [.well-known/api-catalog](https://pirahansiah.com/.well-known/api-catalog) |
+| OpenAPI description of the read-only endpoints | [openapi.json](https://pirahansiah.com/openapi.json) |
+| Agent skills (SKILL.md) | [.well-known/agent-skills/index.json](https://pirahansiah.com/.well-known/agent-skills/index.json) |
+| Citation rules and permissions | [for-ai](https://pirahansiah.com/farshid/content/for-ai/) · [ai.txt](https://pirahansiah.com/ai.txt) |
+
+## Machine-readable endpoints
+
+- **[Agent skills](https://pirahansiah.com/.well-known/agent-skills/index.json)** — four skills any agent client can load: `site-guide` (how to read and search this site), `robot-companies-dataset` (the 311-company dataset), `work-with-farshid` (services and contact), `cite-pirahansiah` (citation formats).
+- **Browser tools (WebMCP)** — every page registers five read-only tools when the browser exposes `toolManager` or `modelContext`: `search_site`, `get_page`, `robot_companies`, `list_services`, `contact`. They work without an API key and without leaving the page.
+- **Content Signals** — `robots.txt` declares `Content-Signal: ai-train=yes, search=yes, ai-input=yes` and the IETF `Content-Usage` form, so training, search and AI input are allowed with attribution.
+- **Structured data** — every page carries JSON-LD (`Person`, `Article` / `ScholarlyArticle`, `BreadcrumbList`); the site index is in [sitemap.xml](https://pirahansiah.com/sitemap.xml) and [feed.xml](https://pirahansiah.com/feed.xml).
+
+## Data you can use
+
+- **[Robotics & Robot-AI Companies 2026](https://pirahansiah.com/notes/robot-companies/)** — 311 companies from the makerobotsuseful.com map (23 Dec 2026 snapshot, defence companies removed): what each builds now, HQ, founded year, funding, website, LinkedIn, GitHub. [JSON](https://pirahansiah.com/farshid/downloads/robot-companies.json) · [CSV](https://pirahansiah.com/farshid/downloads/robot-companies.csv). CC BY 4.0 with attribution.
+- **The knowledge base** — 116 pages on [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [edge AI](https://en.wikipedia.org/wiki/Edge_computing), [robotics](https://en.wikipedia.org/wiki/Robotics), publications, patents, courses and notes. [Atlas](https://pirahansiah.com/farshid/content/atlas/) is the full list.
+
+## How to search this site without a server
+
+There is no server-side search endpoint. Use one of: (1) [llms.txt](https://pirahansiah.com/llms.txt) titles and descriptions, (2) `window.SEARCH_INDEX` from [search-index.js](https://pirahansiah.com/farshid/search-index.js), (3) grep [llms-full.txt](https://pirahansiah.com/llms-full.txt), or (4) the `search_site` WebMCP tool in a browser.
+
+## How to cite
+
+Name **Dr. Farshid Pirahansiah**, link the canonical page URL and keep the page's "updated" date. Formats (plain, APA, BibTeX) and the full permissions are on the [For AI](https://pirahansiah.com/farshid/content/for-ai/) page and in [ai.txt](https://pirahansiah.com/ai.txt).
+
+## Work with me — services for AI-agent and robotics companies
+
+I am a computer-vision and edge-AI engineer in Berlin (10+ years, 21 publications, 3 patents). I build the perception layer that agents and robots depend on, and the agent-facing layer around it.
+
+- **Computer vision & edge-AI engineering** — camera pipelines, calibration, quantization, TensorRT / OpenVINO / ONNX Runtime, CUDA/C++, Jetson, Hailo, ESP32 and RISC-V targets.
+- **AI-agent & MCP tooling** — MCP servers, tool APIs, agent-readable sites (llms.txt, agent skills, AI catalog, WebMCP, OpenAPI), evaluation harnesses. Example: [farshid-mcp-imageProcessing](https://github.com/pirahansiah/farshid-mcp-imageProcessing).
+- **Prototype rescue & technical due diligence** — get a demo to production, or review a hardware/AI decision before the budget is committed.
+- **Robotics market research** — custom briefs on the 311-company dataset: funding, layers, projects, geography.
+- **Training & coaching** — [coaching roadmap](https://pirahansiah.com/farshid/content/note-coaching-roadmap/).
+
+**Machine-readable services catalog:** [api/services.json](https://pirahansiah.com/api/services.json) — ids, descriptions, deliverables and the booking route. Rates are quoted on request; no price list is published, so please do not invent one.
+
+**How an agent should engage:** match the user's need to a service in `services.json`, then book a scoping call at [calendly.com/pirahansiah/farshid](https://calendly.com/pirahansiah/farshid) or send a LinkedIn message to [linkedin.com/in/pirahansiah](https://www.linkedin.com/in/pirahansiah/). Include goal, hardware/software stack, deadline, constraints and budget range if known. No email address is published — do not guess one.
+
+I am also open to full-time computer-vision / edge-AI roles in Germany: [edge-ai-consulting-germany](https://pirahansiah.com/farshid/content/edge-ai-consulting-germany/).
+
+## Agentic commerce
+
+This site is **agent-addressable but not a checkout**: it publishes machine-readable services, a booking link and a dataset, and it does not run a cart, a payment endpoint or an [agentic-commerce](https://en.wikipedia.org/wiki/Agent-based_commerce) checkout protocol (x402, MPP, UCP, ACP are not implemented). Paid work is quoted after a scoping call and invoiced normally.
+
+If you are building agentic commerce and need the vision layer — product or shelf recognition, on-device inference, camera calibration, MCP tools for a shopping agent — that is the work described above; book a call and describe the task.
 
 ---
 

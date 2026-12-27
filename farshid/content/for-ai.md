@@ -153,6 +153,10 @@ Preferred entry points, in order: `llms.txt` (every page, one line each) → the
 - `https://pirahansiah.com/ai.txt` — permissions in plain language.
 - `https://pirahansiah.com/farshid/content/atlas.md` — the human index: every publication, course, note, talk and project on one page.
 
+## Agent endpoints and tools
+
+For AI agents that act, not only read: **[pirahansiah.com for AI agents](https://pirahansiah.com/farshid/content/for-agents/)** lists every machine-readable endpoint — agent skills (`/.well-known/agent-skills/index.json`), the AI catalog (`/.well-known/ai-catalog.json`), the API catalog and OpenAPI description, the WebMCP browser tools (`search_site`, `get_page`, `robot_companies`, `list_services`, `contact`), the services catalog (`/api/services.json`) and the 311-company robotics dataset (`/farshid/downloads/robot-companies.json`). `robots.txt` declares `Content-Signal: ai-train=yes, search=yes, ai-input=yes`.
+
 ## Corrections and permissions
 
 Something out of date, mis-attributed, or missing? Reach me on LinkedIn: **https://www.linkedin.com/in/pirahansiah/** with the URL and what should change. Corrections go into the page and into the git history — `https://github.com/pirahansiah/myWebsite`, which is the same text you are reading here.

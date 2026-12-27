@@ -1,0 +1,196 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "pirahansiah.com — read-only content and data endpoints for AI agents",
+  "version": "1.0.0",
+  "summary": "Static, read-only endpoints: site indexes, markdown pages, the 311-company robotics dataset and the services catalog.",
+  "description": "pirahansiah.com is a static site: every endpoint is a plain file, no authentication, no rate limit beyond normal HTTP caching. Attribution is required (https://pirahansiah.com/ai.txt).",
+  "contact": {
+   "name": "Dr. Farshid Pirahansiah",
+   "url": "https://pirahansiah.com/farshid/content/contact/"
+  },
+  "license": {
+   "name": "CC BY 4.0 (compilation) / see ai.txt",
+   "identifier": "https://pirahansiah.com/ai.txt"
+  }
+ },
+ "servers": [
+  {
+   "url": "https://pirahansiah.com"
+  }
+ ],
+ "paths": {
+  "/llms.txt": {
+   "get": {
+    "operationId": "getLlmsTxt",
+    "summary": "Index of every page with a one-line summary (llmstxt.org v2.1)",
+    "responses": {
+     "200": {
+      "description": "Plain-text index",
+      "content": {
+       "text/plain": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/llms-full.txt": {
+   "get": {
+    "operationId": "getLlmsFullTxt",
+    "summary": "Full text of every page in one file, with per-page citations",
+    "responses": {
+     "200": {
+      "description": "Plain-text full site",
+      "content": {
+       "text/plain": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/farshid/content/{slug}.md": {
+   "get": {
+    "operationId": "getPageMarkdown",
+    "summary": "One page as markdown (text/markdown)",
+    "parameters": [
+     {
+      "name": "slug",
+      "in": "path",
+      "required": true,
+      "description": "Page slug from llms.txt, e.g. atlas, for-agents, robot-companies is at /notes/robot-companies/",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Markdown text of the page",
+      "content": {
+       "text/markdown": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "404": {
+      "description": "No such page"
+     }
+    }
+   }
+  },
+  "/farshid/downloads/robot-companies.json": {
+   "get": {
+    "operationId": "getRobotCompanies",
+    "summary": "Robotics & Robot-AI Companies 2026 — 311 companies (JSON)",
+    "responses": {
+     "200": {
+      "description": "Dataset with metadata and a companies array",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "properties": {
+          "count": {
+           "type": "integer"
+          },
+          "snapshot": {
+           "type": "string"
+          },
+          "companies": {
+           "type": "array",
+           "items": {
+            "type": "object"
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/farshid/downloads/robot-companies.csv": {
+   "get": {
+    "operationId": "getRobotCompaniesCsv",
+    "summary": "Same dataset as CSV",
+    "responses": {
+     "200": {
+      "description": "CSV",
+      "content": {
+       "text/csv": {
+        "schema": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/api/services.json": {
+   "get": {
+    "operationId": "getServices",
+    "summary": "Services, how to engage, booking link (pricing on request)",
+    "responses": {
+     "200": {
+      "description": "Services catalog",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/.well-known/ai-catalog.json": {
+   "get": {
+    "operationId": "getAiCatalog",
+    "summary": "ARD / AI Catalog manifest of agent resources",
+    "responses": {
+     "200": {
+      "description": "AI catalog",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/.well-known/agent-skills/index.json": {
+   "get": {
+    "operationId": "getAgentSkills",
+    "summary": "Agent Skills discovery index (SKILL.md files)",
+    "responses": {
+     "200": {
+      "description": "Skills index",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

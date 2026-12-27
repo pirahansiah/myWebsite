@@ -1,0 +1,43 @@
+{
+ "linkset": [
+  {
+   "anchor": "https://pirahansiah.com/farshid/downloads/robot-companies.json",
+   "service-desc": [
+    {
+     "href": "https://pirahansiah.com/openapi.json",
+     "type": "application/json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://pirahansiah.com/notes/robot-companies/",
+     "type": "text/html"
+    }
+   ]
+  },
+  {
+   "anchor": "https://pirahansiah.com/api/services.json",
+   "service-desc": [
+    {
+     "href": "https://pirahansiah.com/openapi.json",
+     "type": "application/json"
+    }
+   ],
+   "service-doc": [
+    {
+     "href": "https://pirahansiah.com/farshid/content/for-agents/",
+     "type": "text/html"
+    }
+   ]
+  },
+  {
+   "anchor": "https://pirahansiah.com/llms.txt",
+   "service-doc": [
+    {
+     "href": "https://pirahansiah.com/farshid/content/for-agents/",
+     "type": "text/html"
+    }
+   ]
+  }
+ ]
+}

@@ -216,6 +216,9 @@ HEAD = """<!doctype html>
 <link rel="canonical" href="$canon">
 <link rel="alternate" type="text/markdown" href="$mdurl" title="Markdown source of this page">
 <link rel="alternate" type="text/plain" href="/ai.txt" title="AI usage permissions">
+<link rel="describedby" type="text/plain" href="/llms.txt" title="LLM index of this site">
+<link rel="ai-catalog" type="application/ai-catalog+json" href="/.well-known/ai-catalog.json">
+<link rel="api-catalog" type="application/linkset+json" href="/.well-known/api-catalog">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="pirahansiah.com — updated pages">
 $hreflang$citation
 <link rel="icon" href="/farshid/assets/favicon.png">
@@ -306,6 +309,7 @@ Canonical URL <a href="$canon">$canon</a> &middot; markdown source <a href="$mdu
       <a href="/farshid/content/edge-ai-consulting-germany/">Edge AI consulting</a>
       <a href="/farshid/content/edge-ai-beratung/">Beratung (DE)</a>
       <a href="/farshid/content/for-ai/">For AI &amp; LLMs</a>
+      <a href="/farshid/content/for-agents/">For AI agents</a>
       <a href="/farshid/content/impressum/">Impressum</a>
     </div>
     <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
@@ -314,6 +318,7 @@ Canonical URL <a href="$canon">$canon</a> &middot; markdown source <a href="$mdu
 </div><!-- /.app-window -->
 <script src="/farshid/md.js"></script>
 <script src="/farshid/app.js"></script>
+<script src="/farshid/agent.js" defer></script>
 <script>document.querySelectorAll('[data-year]').forEach(function(e){ e.textContent=new Date().getFullYear(); });</script>
 <script>
   (function(){

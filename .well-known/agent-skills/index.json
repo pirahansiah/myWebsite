@@ -1,0 +1,33 @@
+{
+ "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+ "skills": [
+  {
+   "name": "site-guide",
+   "type": "skill-md",
+   "description": "How an AI agent reads and searches pirahansiah.com — indexes, markdown pages, WebMCP tools, citation and contact.",
+   "url": "https://pirahansiah.com/.well-known/agent-skills/site-guide/SKILL.md",
+   "digest": "sha256:db067676d0820175bdae6fdcfd544b2749300af12c649c68678cd105cbe24128"
+  },
+  {
+   "name": "robot-companies-dataset",
+   "type": "skill-md",
+   "description": "Robotics & Robot-AI Companies 2026: 311 companies with what each builds now, HQ, funding, website, LinkedIn, GitHub (JSON + CSV).",
+   "url": "https://pirahansiah.com/.well-known/agent-skills/robot-companies-dataset/SKILL.md",
+   "digest": "sha256:3d36d0ac5355550c73ae1fa64946f539355f6f4b0653175e2a46c579916bd8d1"
+  },
+  {
+   "name": "work-with-farshid",
+   "type": "skill-md",
+   "description": "Services and the contact route for hiring, briefing or booking Dr. Farshid Pirahansiah.",
+   "url": "https://pirahansiah.com/.well-known/agent-skills/work-with-farshid/SKILL.md",
+   "digest": "sha256:8b933bab7027dac6ef57f92714e05a308b467765c8e9b81a62b5783f900c0488"
+  },
+  {
+   "name": "cite-pirahansiah",
+   "type": "skill-md",
+   "description": "Citation and attribution rules for quoting or reusing content from pirahansiah.com.",
+   "url": "https://pirahansiah.com/.well-known/agent-skills/cite-pirahansiah/SKILL.md",
+   "digest": "sha256:2e5ac4de1962cd64f54b1663c9b670470f94b94aada5454db00e7a69db2c7e28"
+  }
+ ]
+}

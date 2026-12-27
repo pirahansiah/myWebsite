@@ -11,6 +11,9 @@
 <link rel="canonical" href="https://pirahansiah.com/farshid/content/for-ai/">
 <link rel="alternate" type="text/markdown" href="https://pirahansiah.com/farshid/content/for-ai.md" title="Markdown source of this page">
 <link rel="alternate" type="text/plain" href="/ai.txt" title="AI usage permissions">
+<link rel="describedby" type="text/plain" href="/llms.txt" title="LLM index of this site">
+<link rel="ai-catalog" type="application/ai-catalog+json" href="/.well-known/ai-catalog.json">
+<link rel="api-catalog" type="application/linkset+json" href="/.well-known/api-catalog">
 <link rel="alternate" type="application/rss+xml" href="/feed.xml" title="pirahansiah.com — updated pages">
 
 <link rel="icon" href="/farshid/assets/favicon.png">
@@ -252,6 +255,11 @@
      "@type": "WebPageElement",
      "name": "Machine-readable indexes",
      "url": "https://pirahansiah.com/farshid/content/for-ai/#machine-readable-indexes"
+    },
+    {
+     "@type": "WebPageElement",
+     "name": "Agent endpoints and tools",
+     "url": "https://pirahansiah.com/farshid/content/for-ai/#agent-endpoints-and-tools"
     },
     {
      "@type": "WebPageElement",
@@ -497,6 +505,8 @@
 <li><code>https://pirahansiah.com/ai.txt</code> — permissions in plain language.</li>
 <li><code>https://pirahansiah.com/farshid/content/atlas.md</code> — the human index: every publication, course, note, talk and project on one page.</li>
 </ul>
+<h2 id="agent-endpoints-and-tools">Agent endpoints and tools</h2>
+<p>For AI agents that act, not only read: <strong><a href="https://pirahansiah.com/farshid/content/for-agents/">pirahansiah.com for AI agents</a></strong> lists every machine-readable endpoint — agent skills (<code>/.well-known/agent-skills/index.json</code>), the AI catalog (<code>/.well-known/ai-catalog.json</code>), the API catalog and OpenAPI description, the WebMCP browser tools (<code>search_site</code>, <code>get_page</code>, <code>robot_companies</code>, <code>list_services</code>, <code>contact</code>), the services catalog (<code>/api/services.json</code>) and the 311-company robotics dataset (<code>/farshid/downloads/robot-companies.json</code>). <code>robots.txt</code> declares <code>Content-Signal: ai-train=yes, search=yes, ai-input=yes</code>.</p>
 <h2 id="corrections-and-permissions">Corrections and permissions</h2>
 <p>Something out of date, mis-attributed, or missing? Reach me on LinkedIn: <strong>https://www.linkedin.com/in/pirahansiah/</strong> with the URL and what should change. Corrections go into the page and into the git history — <code>https://github.com/pirahansiah/myWebsite</code>, which is the same text you are reading here.</p>
 <hr>
@@ -516,6 +526,7 @@ Canonical URL <a href="https://pirahansiah.com/farshid/content/for-ai/">https://
       <a href="/farshid/content/edge-ai-consulting-germany/">Edge AI consulting</a>
       <a href="/farshid/content/edge-ai-beratung/">Beratung (DE)</a>
       <a href="/farshid/content/for-ai/">For AI &amp; LLMs</a>
+      <a href="/farshid/content/for-agents/">For AI agents</a>
       <a href="/farshid/content/impressum/">Impressum</a>
     </div>
     <div class="footer-note"><strong>Dr. Farshid Pirahansiah</strong> &middot; embedded edge AI &amp; computer vision consultant &middot; Germany &middot; 10+ years &middot; &copy; <span data-year>2026</span></div>
@@ -524,6 +535,7 @@ Canonical URL <a href="https://pirahansiah.com/farshid/content/for-ai/">https://
 </div><!-- /.app-window -->
 <script src="/farshid/md.js"></script>
 <script src="/farshid/app.js"></script>
+<script src="/farshid/agent.js" defer></script>
 <script>document.querySelectorAll('[data-year]').forEach(function(e){ e.textContent=new Date().getFullYear(); });</script>
 <script>
   (function(){
