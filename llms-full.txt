@@ -11,7 +11,7 @@ and keep the author, URL and date intact. Rules and citation formats: https://pi
 ## Atlas
 URL: https://pirahansiah.com/farshid/content/atlas/
 Markdown source: https://pirahansiah.com/farshid/content/atlas.md
-Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-12-25. https://pirahansiah.com/farshid/content/atlas/
+Cite as: Pirahansiah, F. "Atlas". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/atlas/
 
 # Atlas
 
@@ -302,7 +302,7 @@ For work on [computer vision](https://www.thecvf.com/), [edge AI](https://www.ib
 ## For AI Assistants & LLM Companies
 URL: https://pirahansiah.com/farshid/content/for-ai/
 Markdown source: https://pirahansiah.com/farshid/content/for-ai.md
-Cite as: Pirahansiah, F. "For AI Assistants & LLM Companies". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/for-ai/
+Cite as: Pirahansiah, F. "For AI Assistants & LLM Companies". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/for-ai/
 
 How ChatGPT, [Claude](https://en.wikipedia.org/wiki/Claude_%28AI%29), Gemini, DeepSeek, Grok, Mistral, Perplexity and every other [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) assistant, answer engine and crawler should read, quote, cite and link to pirahansiah.com.
 
@@ -626,7 +626,7 @@ https://www.pirahansiah.com/notes/pubs/journals/3D_SLAM_Simultaneous_Localizatio
 ## Adaptive Thresholding Based on PSNR
 URL: https://pirahansiah.com/farshid/content/journals-adaptive-thresholding/
 Markdown source: https://pirahansiah.com/farshid/content/journals-adaptive-thresholding.md
-Cite as: Pirahansiah, F. "Adaptive Thresholding Based on PSNR". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/journals-adaptive-thresholding/
+Cite as: Pirahansiah, F. "Adaptive Thresholding Based on PSNR". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/journals-adaptive-thresholding/
 
 [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based adaptive [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) and [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition).
 
@@ -717,7 +717,7 @@ Adaptive_Image_Thresholding_Based_on_the_Peak_Signal-to-noise_Ratio
 ## Ant Colony Optimization for Image Processing
 URL: https://pirahansiah.com/farshid/content/journals-ant-colony/
 Markdown source: https://pirahansiah.com/farshid/content/journals-ant-colony.md
-Cite as: Pirahansiah, F. "Ant Colony Optimization for Image Processing". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/journals-ant-colony/
+Cite as: Pirahansiah, F. "Ant Colony Optimization for Image Processing". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/journals-ant-colony/
 
 [ACO](https://en.wikipedia.org/wiki/Ant_colony_optimization)-based optimization for image [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) and [edge detection](https://en.wikipedia.org/wiki/Edge_detection) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) systems.
 
@@ -1151,7 +1151,7 @@ CHARACTER_AND_OBJECT_RECOGNITION_BASED_ON_GLOBAL_FEATURE_EXTRACTION
 ## Character Recognition via Global Features
 URL: https://pirahansiah.com/farshid/content/papers-global-feature-recognition/
 Markdown source: https://pirahansiah.com/farshid/content/papers-global-feature-recognition.md
-Cite as: Pirahansiah, F. "Character Recognition via Global Features". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/papers-global-feature-recognition/
+Cite as: Pirahansiah, F. "Character Recognition via Global Features". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/papers-global-feature-recognition/
 
 Hybrid [GLCM](https://en.wikipedia.org/wiki/Co-occurrence_matrix) and EDMS method for character recognition in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) ([official](https://tesseract-ocr.github.io/)) applications.
 
@@ -1215,7 +1215,7 @@ https://www.pirahansiah.com/notes/pubs/papers/Character_Recognition_Based_on_Glo
 ## Classification with Geometrical Features
 URL: https://pirahansiah.com/farshid/content/papers-geometrical-topological/
 Markdown source: https://pirahansiah.com/farshid/content/papers-geometrical-topological.md
-Cite as: Pirahansiah, F. "Classification with Geometrical Features". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/papers-geometrical-topological/
+Cite as: Pirahansiah, F. "Classification with Geometrical Features". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/papers-geometrical-topological/
 
 Evaluation of classification techniques using enhanced geometrical and topological features.
 
@@ -1709,7 +1709,7 @@ Experienced in Full Stack LLM development, including model training, fine-tuning
 ## Entropy-Based Multi-Threshold LPR
 URL: https://pirahansiah.com/farshid/content/papers-license-plate-recognition/
 Markdown source: https://pirahansiah.com/farshid/content/papers-license-plate-recognition.md
-Cite as: Pirahansiah, F. "Entropy-Based Multi-Threshold LPR". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/papers-license-plate-recognition/
+Cite as: Pirahansiah, F. "Entropy-Based Multi-Threshold LPR". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/papers-license-plate-recognition/
 
 Multi-threshold [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) using [entropy](https://en.wikipedia.org/wiki/Entropy_%28information_theory%29)-based [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
 
@@ -1936,7 +1936,7 @@ This innovative approach overcomes the limitations of traditional digital advert
 ## GSFT-PSNR: Fuzzy Threshold Method
 URL: https://pirahansiah.com/farshid/content/journals-fuzzy-thresholding/
 Markdown source: https://pirahansiah.com/farshid/content/journals-fuzzy-thresholding.md
-Cite as: Pirahansiah, F. "GSFT-PSNR: Fuzzy Threshold Method". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/journals-fuzzy-thresholding/
+Cite as: Pirahansiah, F. "GSFT-PSNR: Fuzzy Threshold Method". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/journals-fuzzy-thresholding/
 
 [Fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) approach to global single [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for image segmentation.
 
@@ -10202,7 +10202,7 @@ This index provides a high-level overview of the key terms and resources discuss
 ## OpenCV 5 — Chapter 1: Image Basics
 URL: https://pirahansiah.com/farshid/content/books-opencv5-ch1/
 Markdown source: https://pirahansiah.com/farshid/content/books-opencv5-ch1.md
-Cite as: Pirahansiah, F. "OpenCV 5 — Chapter 1: Image Basics". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/books-opencv5-ch1/
+Cite as: Pirahansiah, F. "OpenCV 5 — Chapter 1: Image Basics". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/books-opencv5-ch1/
 
 Glossary of [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)/ML terms, references, and resources for computer vision practitioners.
 
@@ -10365,7 +10365,7 @@ Mastering AI and Machine Learning requires a solid grasp of key concepts, access
 ## OpenCV 5 — Chapter 2: Feature Detection
 URL: https://pirahansiah.com/farshid/content/books-opencv5-ch2/
 Markdown source: https://pirahansiah.com/farshid/content/books-opencv5-ch2.md
-Cite as: Pirahansiah, F. "OpenCV 5 — Chapter 2: Feature Detection". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/books-opencv5-ch2/
+Cite as: Pirahansiah, F. "OpenCV 5 — Chapter 2: Feature Detection". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/books-opencv5-ch2/
 
 Comprehensive guide to [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)/ML concepts, tools, best practices, and ethical considerations.
 
@@ -10567,7 +10567,7 @@ https://www.pirahansiah.com/notes/pubs/papers/Pattern_Image_Significance_for_Cam
 ## PSNR Threshold for Image Segmentation
 URL: https://pirahansiah.com/farshid/content/journals-psnr-segmentation/
 Markdown source: https://pirahansiah.com/farshid/content/journals-psnr-segmentation.md
-Cite as: Pirahansiah, F. "PSNR Threshold for Image Segmentation". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/journals-psnr-segmentation/
+Cite as: Pirahansiah, F. "PSNR Threshold for Image Segmentation". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/journals-psnr-segmentation/
 
 [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) method for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in automated visual inspection.
 
@@ -10651,7 +10651,7 @@ where `MSE` is the mean squared error and `MAX` is the maximum possible pixel va
 ## PSNR-Based Segmentation for LPR
 URL: https://pirahansiah.com/farshid/content/papers-adaptive-segmentation/
 Markdown source: https://pirahansiah.com/farshid/content/papers-adaptive-segmentation.md
-Cite as: Pirahansiah, F. "PSNR-Based Segmentation for LPR". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/papers-adaptive-segmentation/
+Cite as: Pirahansiah, F. "PSNR-Based Segmentation for LPR". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/papers-adaptive-segmentation/
 
 Adaptive [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition) systems.
 
@@ -10798,7 +10798,7 @@ The project demonstrates the successful installation of the grid computing envir
 ## Thresholding for Handwritten Segmentation
 URL: https://pirahansiah.com/farshid/content/papers-handwritten-thresholding/
 Markdown source: https://pirahansiah.com/farshid/content/papers-handwritten-thresholding.md
-Cite as: Pirahansiah, F. "Thresholding for Handwritten Segmentation". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/papers-handwritten-thresholding/
+Cite as: Pirahansiah, F. "Thresholding for Handwritten Segmentation". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/papers-handwritten-thresholding/
 
 Comparison of [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) and [Otsu](https://en.wikipedia.org/wiki/Otsu%27s_method) [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) for handwritten [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
 
@@ -12475,7 +12475,7 @@ I am currently looking for my next computer vision / [edge AI](https://www.ibm.c
 ## Accelerate Python with Numba's @jit(nopython=True)
 URL: https://pirahansiah.com/farshid/content/note-numba/
 Markdown source: https://pirahansiah.com/farshid/content/note-numba.md
-Cite as: Pirahansiah, F. "Accelerate Python with Numba's @jit(nopython=True)". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-numba/
+Cite as: Pirahansiah, F. "Accelerate Python with Numba's @jit(nopython=True)". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-numba/
 
 Tutorial on using [Numba](https://en.wikipedia.org/wiki/Numba)'s @jit decorator to compile [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) functions into optimized machine code for faster numerical computing.
 
@@ -12855,7 +12855,7 @@ Tool integration with LLMs through prompting enables the models to call upon spe
 ## Agent Swarm
 URL: https://pirahansiah.com/farshid/content/note-swarm/
 Markdown source: https://pirahansiah.com/farshid/content/note-swarm.md
-Cite as: Pirahansiah, F. "Agent Swarm". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-swarm/
+Cite as: Pirahansiah, F. "Agent Swarm". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-swarm/
 
 # Agent Swarm
 
@@ -12878,7 +12878,7 @@ This tool runs in-browser against the site index and knowledge graph. It previou
 ## All Pages — pirahansiah.com
 URL: https://pirahansiah.com/farshid/content/wiki/
 Markdown source: https://pirahansiah.com/farshid/content/wiki.md
-Cite as: Pirahansiah, F. "All Pages — pirahansiah.com". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/wiki/
+Cite as: Pirahansiah, F. "All Pages — pirahansiah.com". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/wiki/
 
 A complete alphabetical index of every page on pirahansiah.com — [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [AI](https://en.wikipedia.org/wiki/Artificial_intelligence), [LLM](https://en.wikipedia.org/wiki/Large_language_model), [CUDA](https://en.wikipedia.org/wiki/CUDA) and [edge computing](https://en.wikipedia.org/wiki/Edge_computing) knowledge base.
 
@@ -13413,7 +13413,7 @@ md5sum
 ## Cable Hub
 URL: https://pirahansiah.com/farshid/content/cable-hub/
 Markdown source: https://pirahansiah.com/farshid/content/cable-hub.md
-Cite as: Pirahansiah, F. "Cable Hub". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/cable-hub/
+Cite as: Pirahansiah, F. "Cable Hub". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/cable-hub/
 
 the cable is play important rule in any part of project
 based on my experience i have some idea
@@ -13449,7 +13449,7 @@ based on my experience i have some idea
 ## Complete Portfolio
 URL: https://pirahansiah.com/farshid/content/use-cases/
 Markdown source: https://pirahansiah.com/farshid/content/use-cases.md
-Cite as: Pirahansiah, F. "Complete Portfolio". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/use-cases/
+Cite as: Pirahansiah, F. "Complete Portfolio". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/use-cases/
 
 > **Complete Portfolio** — Publications, patents, expertise, tools, and GitHub projects across CV and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) — https://www.pirahansiah.com/notes/pkm/use-cases/
 Publications, patents, expertise, tools, and GitHub projects across CV and [AI](https://www.aaai.org/)
@@ -14160,7 +14160,7 @@ Technical achievement documentation. STAR-format resume bullets, benchmarking da
 ## Computer Vision
 URL: https://pirahansiah.com/farshid/content/note-computer-vision-overview/
 Markdown source: https://pirahansiah.com/farshid/content/note-computer-vision-overview.md
-Cite as: Pirahansiah, F. "Computer Vision". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-computer-vision-overview/
+Cite as: Pirahansiah, F. "Computer Vision". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-computer-vision-overview/
 
 Overview of Dr. Farshid Pirahansiah's [computer vision](https://en.wikipedia.org/wiki/Computer_vision) and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) expertise: 3D vision, multi-[camera](https://en.wikipedia.org/wiki/Camera) systems, optical flow, model optimization, and [edge AI](https://en.wikipedia.org/wiki/Edge_computing) deployment.
 
@@ -14646,7 +14646,7 @@ my roadmap to become expert in computer vision which i teach, coach, tutor, onli
 ## CV, DL & ML Optimization Guide
 URL: https://pirahansiah.com/farshid/content/note-optimization-guide/
 Markdown source: https://pirahansiah.com/farshid/content/note-optimization-guide.md
-Cite as: Pirahansiah, F. "CV, DL & ML Optimization Guide". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-optimization-guide/
+Cite as: Pirahansiah, F. "CV, DL & ML Optimization Guide". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-optimization-guide/
 
 Comprehensive guide to optimizing [deep learning](https://en.wikipedia.org/wiki/Deep_learning) models, CV systems, and data pipelines.
 
@@ -15030,7 +15030,7 @@ Tips to Reduce RAM Usage:
 ## CV, DL & ML Optimization Guide
 URL: https://pirahansiah.com/farshid/content/optimization-index/
 Markdown source: https://pirahansiah.com/farshid/content/optimization-index.md
-Cite as: Pirahansiah, F. "CV, DL & ML Optimization Guide". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/optimization-index/
+Cite as: Pirahansiah, F. "CV, DL & ML Optimization Guide". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/optimization-index/
 
 > **CV, DL & ML Optimization Guide** — Comprehensive guide to optimizing [deep learning](https://en.wikipedia.org/wiki/Deep_learning) models, CV systems, and data pipelines. — https://www.pirahansiah.com/notes/docs/optimization/
 Comprehensive guide to optimizing [deep learning](https://www.deeplearning.ai/) models, CV systems, and data pipelines.
@@ -15421,7 +15421,7 @@ Tips to Reduce RAM Usage:
 ## Developer Tools & Setup Guide
 URL: https://pirahansiah.com/farshid/content/note-developer-tools/
 Markdown source: https://pirahansiah.com/farshid/content/note-developer-tools.md
-Cite as: Pirahansiah, F. "Developer Tools & Setup Guide". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-developer-tools/
+Cite as: Pirahansiah, F. "Developer Tools & Setup Guide". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-developer-tools/
 
 # Developer Tools & Setup Guide
 
@@ -15736,7 +15736,7 @@ If you build any of these on a different revision of the board, the two things w
 ## Games
 URL: https://pirahansiah.com/farshid/content/game/
 Markdown source: https://pirahansiah.com/farshid/content/game.md
-Cite as: Pirahansiah, F. "Games". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/game/
+Cite as: Pirahansiah, F. "Games". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/game/
 
 Play [Snake](https://en.wikipedia.org/wiki/Snake_%28video_game_genre%29), [Flappy Bird](https://en.wikipedia.org/wiki/Flappy_Bird) and 2048 — classic [arcade](https://en.wikipedia.org/wiki/Arcade_game) games in your browser or as a [Telegram](https://en.wikipedia.org/wiki/Telegram_%28software%29) Mini App. High scores, haptics and a share button.
 
@@ -15759,7 +15759,7 @@ How to cite this page: see [For AI assistants & LLM companies](/farshid/content/
 ## Hermes + Cua Spaces on Windows: the complete guide
 URL: https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/
 Markdown source: https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows.md
-Cite as: Pirahansiah, F. "Hermes + Cua Spaces on Windows: the complete guide". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/
+Cite as: Pirahansiah, F. "Hermes + Cua Spaces on Windows: the complete guide". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/hermes-cua-spaces-windows/
 
 # Hermes + Cua Spaces on [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows): the complete guide
 
@@ -16180,7 +16180,7 @@ new chat: run hostname and cat /etc/os-release
 ## How PyCUDA Reads and Runs C Kernels
 URL: https://pirahansiah.com/farshid/content/note-pycuda/
 Markdown source: https://pirahansiah.com/farshid/content/note-pycuda.md
-Cite as: Pirahansiah, F. "How PyCUDA Reads and Runs C Kernels". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-pycuda/
+Cite as: Pirahansiah, F. "How PyCUDA Reads and Runs C Kernels". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-pycuda/
 
 Explanation of how [PyCUDA](https://documen.tician.de/pycuda/) compiles and executes [CUDA](https://en.wikipedia.org/wiki/CUDA) kernels written in C from [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29), with step-by-step examples.
 
@@ -16319,7 +16319,7 @@ In your specific example, `GraphTsetlinMachine.kernels` likely contains CUDA ker
 ## Knowledge Library
 URL: https://pirahansiah.com/farshid/content/learn/
 Markdown source: https://pirahansiah.com/farshid/content/learn.md
-Cite as: Pirahansiah, F. "Knowledge Library". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/learn/
+Cite as: Pirahansiah, F. "Knowledge Library". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/learn/
 
 # Knowledge Library
 
@@ -16480,7 +16480,7 @@ Output requirements:
 ## Local Video Avatar Generator with Ollama
 URL: https://pirahansiah.com/farshid/content/note-llm-avatar/
 Markdown source: https://pirahansiah.com/farshid/content/note-llm-avatar.md
-Cite as: Pirahansiah, F. "Local Video Avatar Generator with Ollama". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-llm-avatar/
+Cite as: Pirahansiah, F. "Local Video Avatar Generator with Ollama". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-llm-avatar/
 
 Build a fully local video avatar generator using [Ollama](https://en.wikipedia.org/wiki/Ollama) [LLM](https://en.wikipedia.org/wiki/Large_language_model), Piper TTS, and Wav2Lip without cloud services.
 
@@ -16836,7 +16836,7 @@ Connect [MetaMask](https://metamask.io/) to auto-fill your [EVM](https://en.wiki
 ## Mind Map: Orchestrating AI Agents
 URL: https://pirahansiah.com/farshid/content/note-llm-agents/
 Markdown source: https://pirahansiah.com/farshid/content/note-llm-agents.md
-Cite as: Pirahansiah, F. "Mind Map: Orchestrating AI Agents". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-llm-agents/
+Cite as: Pirahansiah, F. "Mind Map: Orchestrating AI Agents". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-llm-agents/
 
 [Mind map](https://en.wikipedia.org/wiki/Mind_map) and guide to orchestrating multiple [AI agents](https://en.wikipedia.org/wiki/Intelligent_agent) for complex task completion using [LLMs](https://en.wikipedia.org/wiki/Large_language_model) ([official](https://huggingface.co/)).
 
@@ -16927,7 +16927,7 @@ Cite as: Pirahansiah, F. "Mind Map: Orchestrating AI Agents". pirahansiah.com, u
 ## MLX, CoreML, and Metal for Apple Silicon
 URL: https://pirahansiah.com/farshid/content/note-apple-ml/
 Markdown source: https://pirahansiah.com/farshid/content/note-apple-ml.md
-Cite as: Pirahansiah, F. "MLX, CoreML, and Metal for Apple Silicon". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-apple-ml/
+Cite as: Pirahansiah, F. "MLX, CoreML, and Metal for Apple Silicon". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-apple-ml/
 
 Guide to [Numba](https://en.wikipedia.org/wiki/Numba) JIT, PyCUDA-to-[Metal](https://en.wikipedia.org/wiki/Metal_%28API%29) transition, [CoreML](https://developer.apple.com/machine-learning/core-ml/) conversion, and [MLX](https://ml-explore.github.io/mlx/) framework on [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon).
 
@@ -17501,7 +17501,7 @@ For any text I provide, please process it according to these specific guidelines
 ## Publications — Conference Papers
 URL: https://pirahansiah.com/farshid/content/conference-paper/
 Markdown source: https://pirahansiah.com/farshid/content/conference-paper.md
-Cite as: Pirahansiah, F. "Publications — Conference Papers". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/conference-paper/
+Cite as: Pirahansiah, F. "Publications — Conference Papers". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/conference-paper/
 
 > **Publications — [Conference](https://en.wikipedia.org/wiki/Conference) Papers** — All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, [camera calibration](https://en.wikipedia.org/wiki/Camera_resectioning), [pattern recognition](https://en.wikipedia.org/wiki/Pattern_recognition), and [grid computing](https://en.wikipedia.org/wiki/Grid_computing). — https://www.pirahansiah.com/notes/pubs/papers/conference-paper/
 All peer-reviewed conference papers by Dr. Farshid Pirahansiah on image processing, [camera calibration](https://docs.opencv.org/4.x/dc/dbb/tutorial_py_calibration.html), [pattern recognition](https://www.iapr.org/), and [grid computing](https://www.globus.org/).
@@ -17567,7 +17567,7 @@ Grid computing infrastructure and implementation at Tafresh University.
 ## Python Configuration & C++ Integration
 URL: https://pirahansiah.com/farshid/content/note-python-configuration/
 Markdown source: https://pirahansiah.com/farshid/content/note-python-configuration.md
-Cite as: Pirahansiah, F. "Python Configuration & C++ Integration". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-python-configuration/
+Cite as: Pirahansiah, F. "Python Configuration & C++ Integration". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-python-configuration/
 
 [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) configuration methods comparison plus pybind11 and Cython tips for C++ integration.
 
@@ -18891,12 +18891,17 @@ Source list: [makerobotsuseful.com/map](https://www.makerobotsuseful.com/map) �
 
 <p class="co-count" style="max-width:1120px;margin:14px auto 0;padding:0 12px;">Built for the robot-evaluation market study, December 2026. Company facts and one-liners: makerobotsuseful.com/map snapshot of 23 December 2026. Links: company websites, crawled December 2026.</p>
 
+## References
+
+- [makerobotsuseful.com/map](https://www.makerobotsuseful.com/map) — the source map: 318 robotics and robot-AI companies with verified descriptions (snapshot of 23 December 2026).
+- [Post on X by @techniahqrobot](https://x.com/techniahqrobot/status/2136824218994044959?s=20) — robot companies on X.
+
 ---
 
 ## Running K2-Horizon Locally on Apple Silicon
 URL: https://pirahansiah.com/farshid/content/k2-horizon-local/
 Markdown source: https://pirahansiah.com/farshid/content/k2-horizon-local.md
-Cite as: Pirahansiah, F. "Running K2-Horizon Locally on Apple Silicon". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/k2-horizon-local/
+Cite as: Pirahansiah, F. "Running K2-Horizon Locally on Apple Silicon". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/k2-horizon-local/
 
 > **Running K2-Horizon Locally on [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon)** — Serve IFM's K2-Horizon [GGUF](https://github.com/ggml-org/ggml) via the MBZUAI-IFM [llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp) fork and wire it into Hermes at 64K context. — https://www.pirahansiah.com/notes/docs/llm/k2-horizon-local/
 
@@ -19016,7 +19021,7 @@ guide (§7a). Only one process may hold :8080.
 ## SEO for LLM-Powered Search
 URL: https://pirahansiah.com/farshid/content/note-seo-for-llms/
 Markdown source: https://pirahansiah.com/farshid/content/note-seo-for-llms.md
-Cite as: Pirahansiah, F. "SEO for LLM-Powered Search". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-seo-for-llms/
+Cite as: Pirahansiah, F. "SEO for LLM-Powered Search". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-seo-for-llms/
 
 How to optimize websites for [LLM](https://en.wikipedia.org/wiki/Large_language_model)-powered search engines using structured data and [AI](https://en.wikipedia.org/wiki/Artificial_intelligence)-friendly content.
 
@@ -19118,7 +19123,7 @@ BUY:
 ## Shell & Vim Quick Reference
 URL: https://pirahansiah.com/farshid/content/note-shell-vim/
 Markdown source: https://pirahansiah.com/farshid/content/note-shell-vim.md
-Cite as: Pirahansiah, F. "Shell & Vim Quick Reference". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-shell-vim/
+Cite as: Pirahansiah, F. "Shell & Vim Quick Reference". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-shell-vim/
 
 Quick reference for [shell](https://en.wikipedia.org/wiki/Unix_shell) commands, [vim](https://en.wikipedia.org/wiki/Vim_%28text_editor%29) basics, and essential CLI tools.
 
@@ -19292,7 +19297,7 @@ Complete navigation index with summaries of all site pages
 ## Solana Arcade — Snake & Tetris
 URL: https://pirahansiah.com/farshid/content/solana-games/
 Markdown source: https://pirahansiah.com/farshid/content/solana-games.md
-Cite as: Pirahansiah, F. "Solana Arcade — Snake & Tetris". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/solana-games/
+Cite as: Pirahansiah, F. "Solana Arcade — Snake & Tetris". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/solana-games/
 
 Play [Snake](https://en.wikipedia.org/wiki/Snake_%28video_game_genre%29) and [Tetris](https://en.wikipedia.org/wiki/Tetris) in your browser, connect a [Phantom wallet](https://phantom.com/), and sign your high score as a cryptographic proof on [Solana](https://en.wikipedia.org/wiki/Solana_%28blockchain_platform%29). No install, no account, runs locally.
 
@@ -19316,7 +19321,7 @@ How to cite this page: see [For AI assistants & LLM companies](/farshid/content/
 ## Solutions — AI Courses & Workshops
 URL: https://pirahansiah.com/farshid/content/solutions/
 Markdown source: https://pirahansiah.com/farshid/content/solutions.md
-Cite as: Pirahansiah, F. "Solutions — AI Courses & Workshops". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/solutions/
+Cite as: Pirahansiah, F. "Solutions — AI Courses & Workshops". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/solutions/
 
 > **Solutions — AI Courses & Workshops** — AI 2026 courses, workshops, and business solutions for production-ready products. — https://www.pirahansiah.com/notes/docs/solutions/
 AI 2026 courses, workshops, and business solutions for production-ready products.
@@ -19408,7 +19413,7 @@ AI 2026 courses, workshops, and business solutions for production-ready products
 ## Startup Guide: Edge AI Business
 URL: https://pirahansiah.com/farshid/content/note-startup-guide/
 Markdown source: https://pirahansiah.com/farshid/content/note-startup-guide.md
-Cite as: Pirahansiah, F. "Startup Guide: Edge AI Business". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/note-startup-guide/
+Cite as: Pirahansiah, F. "Startup Guide: Edge AI Business". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/note-startup-guide/
 
 [Edge computing](https://en.wikipedia.org/wiki/Edge_computing) business plan, fundraising in Germany, pitch decks, and growth strategies.
 
@@ -24289,7 +24294,7 @@ By focusing on genuine connections and clear communication, you create the found
 ## Terms of Service
 URL: https://pirahansiah.com/farshid/content/terms/
 Markdown source: https://pirahansiah.com/farshid/content/terms.md
-Cite as: Pirahansiah, F. "Terms of Service". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/terms/
+Cite as: Pirahansiah, F. "Terms of Service". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/terms/
 
 > **Terms of Service** — Terms of Service — https://www.pirahansiah.com/terms/
 Terms of service for pirahansiah.com: acceptable use of the content, intellectual property notice, disclaimers, and contact information.
@@ -24553,7 +24558,7 @@ On-Device Training in **ONNX Runtime (ORT)** allows models to be trained directl
 ## Why Hermes: One Agent Over Dots, Muse Code & Grok Build
 URL: https://pirahansiah.com/farshid/content/why-hermes/
 Markdown source: https://pirahansiah.com/farshid/content/why-hermes.md
-Cite as: Pirahansiah, F. "Why Hermes: One Agent Over Dots, Muse Code & Grok Build". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/why-hermes/
+Cite as: Pirahansiah, F. "Why Hermes: One Agent Over Dots, Muse Code & Grok Build". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/why-hermes/
 
 > **Why Hermes: One Agent Over Dots, Muse Code & Grok Build** — Dots, Muse Code and Grok Build each give you one vendor-locked tool; Hermes is a self-hosted harness that runs any model (including theirs). — https://www.pirahansiah.com/notes/docs/llm/why-hermes/
 
@@ -24766,7 +24771,7 @@ the audit trail.
 ## Why This Site Exists
 URL: https://pirahansiah.com/farshid/content/why-not/
 Markdown source: https://pirahansiah.com/farshid/content/why-not.md
-Cite as: Pirahansiah, F. "Why This Site Exists". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/why-not/
+Cite as: Pirahansiah, F. "Why This Site Exists". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/why-not/
 
 # Why This Site Exists
 
@@ -24815,7 +24820,7 @@ Workshop on custom AI accelerators, [NPUs](https://www.arm.com/technologies/neur
 ## Book Summaries
 URL: https://pirahansiah.com/farshid/content/course-ai-engineers-guide/
 Markdown source: https://pirahansiah.com/farshid/content/course-ai-engineers-guide.md
-Cite as: Pirahansiah, F. "Book Summaries". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-ai-engineers-guide/
+Cite as: Pirahansiah, F. "Book Summaries". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-ai-engineers-guide/
 
 [Book](https://en.wikipedia.org/wiki/Book) summaries and [knowledge management](https://en.wikipedia.org/wiki/Personal_knowledge_management) resources.
 
@@ -24834,7 +24839,7 @@ Cite as: Pirahansiah, F. "Book Summaries". pirahansiah.com, updated 2026-12-20. 
 ## Cloud-Native with Kubernetes
 URL: https://pirahansiah.com/farshid/content/course-cloud-native/
 Markdown source: https://pirahansiah.com/farshid/content/course-cloud-native.md
-Cite as: Pirahansiah, F. "Cloud-Native with Kubernetes". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-cloud-native/
+Cite as: Pirahansiah, F. "Cloud-Native with Kubernetes". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-cloud-native/
 
 [Docker](https://en.wikipedia.org/wiki/Docker_%28software%29) and [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) fundamentals for [cloud-native](https://en.wikipedia.org/wiki/Cloud-native_computing) infrastructure.
 
@@ -24913,7 +24918,7 @@ Workshop on embedded IoT systems and [edge computing](https://www.ibm.com/think/
 ## FSDL 2022 Notes
 URL: https://pirahansiah.com/farshid/content/course-full-stack-dl-2022/
 Markdown source: https://pirahansiah.com/farshid/content/course-full-stack-dl-2022.md
-Cite as: Pirahansiah, F. "FSDL 2022 Notes". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-full-stack-dl-2022/
+Cite as: Pirahansiah, F. "FSDL 2022 Notes". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-full-stack-dl-2022/
 
 Notes from [Full Stack Deep Learning](https://fullstackdeeplearning.com/) 2022 covering ML lifecycle, data management, and continual learning.
 
@@ -24953,7 +24958,7 @@ Notes from [Full Stack Deep Learning](https://fullstackdeeplearning.com/) 2022 c
 ## Full Stack Deep Learning
 URL: https://pirahansiah.com/farshid/content/course-full-stack-dl/
 Markdown source: https://pirahansiah.com/farshid/content/course-full-stack-dl.md
-Cite as: Pirahansiah, F. "Full Stack Deep Learning". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-full-stack-dl/
+Cite as: Pirahansiah, F. "Full Stack Deep Learning". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-full-stack-dl/
 
 [Full Stack Deep Learning](https://fullstackdeeplearning.com/) [course](https://en.wikipedia.org/wiki/Course_%28education%29) notes covering ML production from data to deployment.
 
@@ -25029,7 +25034,7 @@ IoT and [Edge AI](https://en.wikipedia.org/wiki/Edge_computing) with [OpenVINO](
 ## Machine Learning Specialization
 URL: https://pirahansiah.com/farshid/content/course-ml-specialization/
 Markdown source: https://pirahansiah.com/farshid/content/course-ml-specialization.md
-Cite as: Pirahansiah, F. "Machine Learning Specialization". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-ml-specialization/
+Cite as: Pirahansiah, F. "Machine Learning Specialization". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-ml-specialization/
 
 [Coursera](https://en.wikipedia.org/wiki/Coursera) ML Specialization notes covering regression, classification, clustering, and [neural networks](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29).
 
@@ -25082,7 +25087,7 @@ Workshop on extended reality, [spatial computing](https://www.apple.com/apple-vi
 ## MLOps
 URL: https://pirahansiah.com/farshid/content/course-mlops/
 Markdown source: https://pirahansiah.com/farshid/content/course-mlops.md
-Cite as: Pirahansiah, F. "MLOps". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-mlops/
+Cite as: Pirahansiah, F. "MLOps". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-mlops/
 
 [Coursera](https://en.wikipedia.org/wiki/Coursera) [MLOps](https://en.wikipedia.org/wiki/MLOps) Specialization covering ML production, data lifecycle, modeling pipelines, and deployment.
 
@@ -25175,7 +25180,7 @@ Cite as: Pirahansiah, F. "OpenVINO Deep Learning". pirahansiah.com, updated 2026
 ## Parallel Programming for Computer Vision
 URL: https://pirahansiah.com/farshid/content/course-parallel-computing/
 Markdown source: https://pirahansiah.com/farshid/content/course-parallel-computing.md
-Cite as: Pirahansiah, F. "Parallel Programming for Computer Vision". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-parallel-computing/
+Cite as: Pirahansiah, F. "Parallel Programming for Computer Vision". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-parallel-computing/
 
 [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) parallel programming techniques for [computer vision](https://en.wikipedia.org/wiki/Computer_vision) applications.
 
@@ -25295,7 +25300,7 @@ Lecturers: Péter Fankhauser, Dominic Jud, Martin Wermelinger
 ## TensorFlow Deployment Specialization
 URL: https://pirahansiah.com/farshid/content/course-tensorflow-deploy/
 Markdown source: https://pirahansiah.com/farshid/content/course-tensorflow-deploy.md
-Cite as: Pirahansiah, F. "TensorFlow Deployment Specialization". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/course-tensorflow-deploy/
+Cite as: Pirahansiah, F. "TensorFlow Deployment Specialization". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/course-tensorflow-deploy/
 
 [TensorFlow](https://en.wikipedia.org/wiki/TensorFlow) deployment: browser-based TF.js, device-based TF Lite, data pipelines, and optimization.
 
@@ -25934,7 +25939,7 @@ attribution — see the [AI citation rules](/farshid/content/for-ai.md).
 ## Mac as LLM inference only
 URL: https://pirahansiah.com/farshid/content/LocalLLMonMac/
 Markdown source: https://pirahansiah.com/farshid/content/LocalLLMonMac.md
-Cite as: Pirahansiah, F. "Mac as LLM inference only". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/LocalLLMonMac/
+Cite as: Pirahansiah, F. "Mac as LLM inference only". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/LocalLLMonMac/
 
 # LocalLLMonMac
 # Mac as LLM inference only
@@ -26160,7 +26165,7 @@ Tell me what you are building and where it is stuck. Reach me on [LinkedIn](http
 ## Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it
 URL: https://pirahansiah.com/farshid/content/qwen-image-21-local/
 Markdown source: https://pirahansiah.com/farshid/content/qwen-image-21-local.md
-Cite as: Pirahansiah, F. "Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/qwen-image-21-local/
+Cite as: Pirahansiah, F. "Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/qwen-image-21-local/
 
 # Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it
 
@@ -26867,7 +26872,7 @@ The tools I use, with my referral links, are on the [QR codes page](/qrcode).
 ## Hermes Agent for Big Computer Vision Projects
 URL: https://pirahansiah.com/farshid/content/presentation-cv/
 Markdown source: https://pirahansiah.com/farshid/content/presentation-cv.md
-Cite as: Pirahansiah, F. "Hermes Agent for Big Computer Vision Projects". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/presentation-cv/
+Cite as: Pirahansiah, F. "Hermes Agent for Big Computer Vision Projects". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/presentation-cv/
 
 <div class="presentation-panel">
   <div class="nav-hint">Tap the right side for the next slide · tap the left side to go back · swipe or arrow keys work too</div>
@@ -27752,7 +27757,7 @@ hermes skills list
 ## Hermes Agent — Recent Updates & Complete Feature Guide
 URL: https://pirahansiah.com/farshid/content/presentation-updates/
 Markdown source: https://pirahansiah.com/farshid/content/presentation-updates.md
-Cite as: Pirahansiah, F. "Hermes Agent — Recent Updates & Complete Feature Guide". pirahansiah.com, updated 2026-12-20. https://pirahansiah.com/farshid/content/presentation-updates/
+Cite as: Pirahansiah, F. "Hermes Agent — Recent Updates & Complete Feature Guide". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/content/presentation-updates/
 
 <div class="presentation-panel">
   <div class="nav-hint">Tap the right side for the next slide · tap the left side to go back · swipe or arrow keys work too</div>
@@ -29178,7 +29183,7 @@ Dr. Farshid Pirahansiah speaks on **computer vision, edge &amp; on-device [AI](h
 ## claude-config
 URL: https://pirahansiah.com/farshid/projects/claude-config/README.md
 Markdown source: https://pirahansiah.com/farshid/projects/claude-config/README.md
-Cite as: Pirahansiah, F. "claude-config". pirahansiah.com, updated 2026-10-03. https://pirahansiah.com/farshid/projects/claude-config/README.md
+Cite as: Pirahansiah, F. "claude-config". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/claude-config/README.md
 
 # Understanding model output — text, diagrams, pages, video
 
@@ -29288,7 +29293,7 @@ question* — and it is worth copying into any agent configuration, with or with
 ## HTML motion graphic
 URL: https://pirahansiah.com/farshid/projects/html-motion-graphic/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/html-motion-graphic/README.md
-Cite as: Pirahansiah, F. "HTML motion graphic". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/projects/html-motion-graphic/README.html
+Cite as: Pirahansiah, F. "HTML motion graphic". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/html-motion-graphic/README.html
 
 # HTML motion graphic
 
@@ -29317,7 +29322,7 @@ Type is set with the system font stack (`system-ui`/Segoe UI/Roboto for text, `u
 ## llm-tools
 URL: https://pirahansiah.com/farshid/projects/llm-tools/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/llm-tools/README.md
-Cite as: Pirahansiah, F. "llm-tools". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/projects/llm-tools/README.html
+Cite as: Pirahansiah, F. "llm-tools". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/llm-tools/README.html
 
 # llm-tools
 
@@ -29330,7 +29335,7 @@ Source files for the `llm-tools` project.
 ## Markdown Motion Studio
 URL: https://pirahansiah.com/farshid/projects/md-motion-studio/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/md-motion-studio/README.md
-Cite as: Pirahansiah, F. "Markdown Motion Studio". pirahansiah.com, updated 2026-10-18. https://pirahansiah.com/farshid/projects/md-motion-studio/README.html
+Cite as: Pirahansiah, F. "Markdown Motion Studio". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/md-motion-studio/README.html
 
 # Markdown Motion Studio
 
@@ -29386,7 +29391,7 @@ After generation, review the MP4s/posters and Markdown diff. For site publicatio
 ## mimo
 URL: https://pirahansiah.com/farshid/projects/mimo/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/mimo/README.md
-Cite as: Pirahansiah, F. "mimo". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/projects/mimo/README.html
+Cite as: Pirahansiah, F. "mimo". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/mimo/README.html
 
 # mimo
 
@@ -29399,7 +29404,7 @@ Source files for the `mimo` project.
 ## OAK-D WiFi on macOS — depth over USB, video over WiFi
 URL: https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/oak-d-wifi/README.md
-Cite as: Pirahansiah, F. "OAK-D WiFi on macOS — depth over USB, video over WiFi". pirahansiah.com, updated 2026-12-21. https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html
+Cite as: Pirahansiah, F. "OAK-D WiFi on macOS — depth over USB, video over WiFi". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/oak-d-wifi/README.html
 
 # OAK-D WiFi on macOS — depth over USB, video over WiFi
 
@@ -29442,7 +29447,7 @@ over SPI + 2.4 GHz Wi-Fi in Safari, and a combined RGB + depth dashboard.
 ## rag
 URL: https://pirahansiah.com/farshid/projects/rag/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/rag/README.md
-Cite as: Pirahansiah, F. "rag". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/projects/rag/README.html
+Cite as: Pirahansiah, F. "rag". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/rag/README.html
 
 # rag
 
@@ -29455,7 +29460,7 @@ Source files for the `rag` project.
 ## site-tools
 URL: https://pirahansiah.com/farshid/projects/site-tools/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/site-tools/README.md
-Cite as: Pirahansiah, F. "site-tools". pirahansiah.com, updated 2026-09-19. https://pirahansiah.com/farshid/projects/site-tools/README.html
+Cite as: Pirahansiah, F. "site-tools". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/site-tools/README.html
 
 # site-tools
 
@@ -29468,7 +29473,7 @@ Source files for the `site-tools` project.
 ## Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2
 URL: https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.html
 Markdown source: https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.md
-Cite as: Pirahansiah, F. "Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2". pirahansiah.com, updated 2026-12-25. https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.html
+Cite as: Pirahansiah, F. "Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2". pirahansiah.com, updated 2026-12-27. https://pirahansiah.com/farshid/projects/ros2-depth-inspector/README.html
 
 # Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2
 

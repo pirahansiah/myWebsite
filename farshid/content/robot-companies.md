@@ -354,6 +354,11 @@ Source list: [makerobotsuseful.com/map](https://www.makerobotsuseful.com/map) �
 
 <p class="co-count" style="max-width:1120px;margin:14px auto 0;padding:0 12px;">Built for the robot-evaluation market study, December 2026. Company facts and one-liners: makerobotsuseful.com/map snapshot of 23 December 2026. Links: company websites, crawled December 2026.</p>
 
+## References
+
+- [makerobotsuseful.com/map](https://www.makerobotsuseful.com/map) — the source map: 318 robotics and robot-AI companies with verified descriptions (snapshot of 23 December 2026).
+- [Post on X by @techniahqrobot](https://x.com/techniahqrobot/status/2136824218994044959?s=20) — robot companies on X.
+
 <script>
 function filterCompanies(q){
   q = (q||"").toLowerCase();
