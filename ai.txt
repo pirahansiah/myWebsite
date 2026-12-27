@@ -20,5 +20,15 @@ Full-Text: https://pirahansiah.com/llms-full.txt
 Sitemap: https://pirahansiah.com/sitemap.xml
 Feed: https://pirahansiah.com/feed.xml
 
+# For AI agents that act (tools, catalogs, services, data)
+Agent-Guide: https://pirahansiah.com/farshid/content/for-agents/
+Agent-Skills: https://pirahansiah.com/.well-known/agent-skills/index.json
+AI-Catalog: https://pirahansiah.com/.well-known/ai-catalog.json
+API-Catalog: https://pirahansiah.com/.well-known/api-catalog
+OpenAPI: https://pirahansiah.com/openapi.json
+Services: https://pirahansiah.com/api/services.json
+Robot-Companies-Dataset: https://pirahansiah.com/farshid/downloads/robot-companies.json
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
 # Not allowed: stripping author/URL/date, re-publishing the site wholesale,
 # selling this content, or implying an endorsement.
