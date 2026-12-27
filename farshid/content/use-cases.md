@@ -206,7 +206,7 @@ IndexedDB persistence, multi-view calendar (day/week/month/year), cross-device c
 
 ## Custom ChatGPTs
 
-- CV Developer — [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), OpenCV expertise
+- CV Developer — [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29), OpenCV expertise
 - MLOps & DevOps — pipeline optimization
 - Career Companion — CV enhancement, interview prep
 - German TutorBot — text correction, translations

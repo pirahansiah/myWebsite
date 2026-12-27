@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/psnr-segmentation/
 description: "PSNR-based thresholding method for image segmentation in automated visual inspection."
 ---
 
-[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) method for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in automated visual inspection.
+[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) method for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in automated visual inspection.
 
 PEAK_SIGNAL-TO-NOISE_RATIO_BASED_ON_THRESHOLD_METHOD_FOR_IMAGE_SEGMENTATION
 

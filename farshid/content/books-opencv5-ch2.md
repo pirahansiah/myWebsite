@@ -30,7 +30,7 @@ ML is a subset of AI focused on building systems that learn from data to improve
 
 A solid grasp of foundational terms is crucial for navigating AI and ML. Key concepts include:
 
-- **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)):** Inspired by the human brain, these networks consist of interconnected nodes (neurons) that process data in layers.
+- **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29):** Inspired by the human brain, these networks consist of interconnected nodes (neurons) that process data in layers.
 - **[Deep Learning](https://www.deeplearning.ai/):** A subset of ML involving [neural networks](https://pytorch.org/) with many layers, enabling the learning of complex patterns.
 - **Supervised Learning:** Training models on labeled data to make predictions or classifications.
 - **Unsupervised Learning:** Identifying hidden patterns in unlabeled data.

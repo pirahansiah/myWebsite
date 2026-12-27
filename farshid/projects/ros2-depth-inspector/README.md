@@ -7,6 +7,8 @@ description: "A ROS 2 Lyrical workbench for an Intel RealSense D415 and a Luxoni
 
 # Two depth cameras, one window — RealSense D415 + OAK-D on ROS 2
 
+Background: [Robot Operating System](https://en.wikipedia.org/wiki/Robot_Operating_System), [RealSense](https://en.wikipedia.org/wiki/RealSense), [computer stereo vision](https://en.wikipedia.org/wiki/Computer_stereo_vision).
+
 Main goal: **see both cameras' RGB and aligned depth in one window, drag a box on any object, and get its live distance and 3D position tracked frame after frame — with the same result published on ROS 2.**
 
 **Open the full page (text + every source file + install steps + test results):** [index.html](index.html)

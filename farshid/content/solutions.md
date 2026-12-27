@@ -26,7 +26,7 @@ markmap: |
   - Book Summaries
 ---
 
-> **Solutions — [AI](https://en.wikipedia.org/wiki/Artificial_intelligence) [Courses](https://en.wikipedia.org/wiki/Course_(education)) & [Workshops](https://en.wikipedia.org/wiki/Workshop)** — [AI](https://www.aaai.org/) 2026 [courses](https://www.coursera.org/), workshops, and business solutions for production-ready products. — https://www.pirahansiah.com/notes/docs/solutions/
+> **Solutions — AI Courses & Workshops** — AI 2026 courses, workshops, and business solutions for production-ready products. — https://www.pirahansiah.com/notes/docs/solutions/
 AI 2026 courses, workshops, and business solutions for production-ready products.
 
 *Last updated: 2026-08-16.*  <!--ENHANCED-->
@@ -163,7 +163,7 @@ AI 2026 courses, workshops, and business solutions for production-ready products
 
 <div class="sitemap-hero">
   <h1>Solutions</h1>
-  <p>Turn AI research into production-ready products</p>
+  <p>Turn <a href="https://en.wikipedia.org/wiki/Artificial_intelligence">AI</a> research into production-ready products — from <a href="https://en.wikipedia.org/wiki/Deep_learning">deep learning</a> and <a href="https://en.wikipedia.org/wiki/Edge_computing">edge computing</a> to <a href="https://en.wikipedia.org/wiki/MLOps">MLOps</a>.</p>
 </div>
 
 <div style="text-align:center; padding: 0 16px;">

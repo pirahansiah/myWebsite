@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/fuzzy-thresholding/
 description: "Fuzzy logic approach to global single thresholding using PSNR for image segmentation."
 ---
 
-[Fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) approach to global single [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for image segmentation.
+[Fuzzy logic](https://en.wikipedia.org/wiki/Fuzzy_logic) approach to global single [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) using [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) for image segmentation.
 
 GSFT-PSNR_Global_Single_Fuzzy_Threshold
 

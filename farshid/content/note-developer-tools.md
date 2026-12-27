@@ -7,7 +7,7 @@ description: "Curated developer tools, shell essentials, Docker tips, and GitHub
 
 # Developer Tools & Setup Guide
 
-Curated developer tools, [shell](https://en.wikipedia.org/wiki/Unix_shell) essentials, [Docker](https://en.wikipedia.org/wiki/Docker_(software)) tips, and [GitHub](https://en.wikipedia.org/wiki/GitHub) tricks.
+Curated developer tools, [shell](https://en.wikipedia.org/wiki/Unix_shell) essentials, [Docker](https://en.wikipedia.org/wiki/Docker_%28software%29) tips, and [GitHub](https://en.wikipedia.org/wiki/GitHub) tricks.
 
 ## Recommended Tools
 
@@ -21,7 +21,7 @@ Curated developer tools, [shell](https://en.wikipedia.org/wiki/Unix_shell) essen
 - [CUDA Codes](https://github.com/Maharshi-Pandya/cudacodes) — CUDA flash attention algorithms
 - [Intel RealSense HDR](https://dev.intelrealsense.com/docs/high-dynamic-range-with-stereoscopic-depth-cameras) — HDR depth cameras
 - [Apple ML-GBC](https://github.com/apple/ml-gbc) — Apple ML framework
-- [Python CLI](https://github.com/mohsen12999/my-python-cli) — [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) CLI tool
+- [Python CLI](https://github.com/mohsen12999/my-python-cli) — [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) CLI tool
 - [Data Structures for Image Processing](https://newsletter.francofernando.com/p/data-structures-for-image-processing) — Newsletter
 
 ---

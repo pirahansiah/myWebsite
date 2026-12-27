@@ -33,7 +33,7 @@ https://www.pirahansiah.com/notes/pubs/papers/An_evaluation_of_classification_te
 ## 2. Image Classification Techniques
    - **Artificial Immune Recognition System (AIRS)**:
      - Mimics biological immune systems for [pattern recognition](https://en.wikipedia.org/wiki/Pattern_recognition) ([official](https://www.iapr.org/)).
-   - **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) (NN)**:
+   - **[Neural Networks](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29) (NN)**:
      - [Machine learning](https://scikit-learn.org/) technique that models the human brain to classify images.
    - **Bayesian Networks (BN)**:
      - Probabilistic graphical models to classify data based on probability distributions.

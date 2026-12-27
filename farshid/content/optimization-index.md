@@ -220,7 +220,7 @@ Comprehensive guide to optimizing [deep learning](https://www.deeplearning.ai/) 
 
 ### 2. Handling Overfitting
 
-#### 2.1. [Regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics)) Techniques
+#### 2.1. [Regularization](https://en.wikipedia.org/wiki/Regularization_%28mathematics%29) Techniques
 - **L1/L2 [Regularization](https://scikit-learn.org/stable/modules/linear_model.html)**
   - Add penalty terms to the loss function to prevent over-reliance on any feature
 - **Dropout (DL)**

@@ -9,7 +9,7 @@ How to optimize websites for [LLM](https://en.wikipedia.org/wiki/Large_language_
 
 # The New Era of SEO: Optimizing Websites for [LLMs](https://huggingface.co/)
 
-In today's rapidly evolving digital landscape, search engine optimization (SEO) is undergoing a fundamental transformation with the rise of Large Language Models (LLMs) like [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) ([official](https://chatgpt.com/)), [Claude](https://en.wikipedia.org/wiki/Claude_(AI)) ([official](https://www.anthropic.com/claude)), and [Gemini](https://en.wikipedia.org/wiki/Google_Gemini) ([official](https://gemini.google.com/)). These sophisticated [AI](https://www.aaai.org/) systems are now integrated into search experiences, creating a new frontier for website visibility and discoverability.
+In today's rapidly evolving digital landscape, search engine optimization (SEO) is undergoing a fundamental transformation with the rise of Large Language Models (LLMs) like [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) ([official](https://chatgpt.com/)), [Claude](https://en.wikipedia.org/wiki/Claude_%28AI%29) ([official](https://www.anthropic.com/claude)), and [Gemini](https://en.wikipedia.org/wiki/Google_Gemini) ([official](https://gemini.google.com/)). These sophisticated [AI](https://www.aaai.org/) systems are now integrated into search experiences, creating a new frontier for website visibility and discoverability.
 
 ## How LLMs Are Changing SEO
 

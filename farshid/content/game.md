@@ -5,7 +5,7 @@ permalink: /notes/game/
 description: "Play Snake, Flappy Bird and 2048 — classic arcade games in your browser or as a Telegram Mini App. High scores, haptics and a share button."
 ---
 
-Play [Snake](https://en.wikipedia.org/wiki/Snake_(video_game_genre)), [Flappy Bird](https://en.wikipedia.org/wiki/Flappy_Bird) and 2048 — classic [arcade](https://en.wikipedia.org/wiki/Arcade_game) games in your browser or as a [Telegram](https://en.wikipedia.org/wiki/Telegram_(software)) Mini App. High scores, haptics and a share button.
+Play [Snake](https://en.wikipedia.org/wiki/Snake_%28video_game_genre%29), [Flappy Bird](https://en.wikipedia.org/wiki/Flappy_Bird) and 2048 — classic [arcade](https://en.wikipedia.org/wiki/Arcade_game) games in your browser or as a [Telegram](https://en.wikipedia.org/wiki/Telegram_%28software%29) Mini App. High scores, haptics and a share button.
 
 # Games — Arcade
 

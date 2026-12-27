@@ -75,7 +75,7 @@ description: "Mind map and guide to orchestrating multiple AI agents for complex
 - **Improved Decision-Making**: The orchestrator can dynamically adjust strategies based on agent performance
 
 ## 6. Challenges
-- **Coordination Complexity**: Managing multiple agents requires careful [orchestration](https://en.wikipedia.org/wiki/Orchestration_(computing)) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration))
+- **Coordination Complexity**: Managing multiple agents requires careful [orchestration](https://en.wikipedia.org/wiki/Orchestration_%28computing%29) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration))
 - **Communication Overhead**: Communication between agents can slow down processes
 - **Error Handling**: Failure of one agent could affect the entire task
 - **Resource Management**: Allocating resources effectively across agents

@@ -9,7 +9,7 @@ Notes from [Full Stack Deep Learning](https://fullstackdeeplearning.com/) 2022 c
 
 # Full Stack Deep Learning 2022
 
-## Lecture 01: When to Use ML and [Course](https://en.wikipedia.org/wiki/Course_(education)) Vision
+## Lecture 01: When to Use ML and [Course](https://en.wikipedia.org/wiki/Course_%28education%29) Vision
 - Formulating problems and estimating project cost
 - Sourcing, cleaning, processing, labeling data
 - Picking the right framework and compute
@@ -23,7 +23,7 @@ Notes from [Full Stack Deep Learning](https://fullstackdeeplearning.com/) 2022 c
 
 ## Lecture 04: Data Management
 - Data sources: filesystem, object storage, database, [data warehouse](https://en.wikipedia.org/wiki/Data_lake), data lake
-- SQL and DataFrames ([DASK](https://en.wikipedia.org/wiki/Dask_(software)), RAPIDS)
+- SQL and DataFrames ([DASK](https://en.wikipedia.org/wiki/Dask_%28software%29), RAPIDS)
 - [Airflow](https://en.wikipedia.org/wiki/Apache_Airflow) ([official](https://airflow.apache.org/)), [Prefect](https://www.prefect.io/), [Dagster](https://dagster.io/)
 - [Feature stores](https://en.wikipedia.org/wiki/Feature_store): Tecton, Feast, Featureform
 - Labeling: [Label Studio](https://labelstud.io/), Diffgram, Snorkel.ai

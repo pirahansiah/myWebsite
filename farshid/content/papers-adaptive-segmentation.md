@@ -36,7 +36,7 @@ https://www.pirahansiah.com/notes/pubs/papers/Adaptive_Image_Segmentation_Based_
      - Military applications (e.g., Automated Target Recognition, Image Segmentation)
 
 ## 3. Motivation
-   - **[Thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing))**:
+   - **[Thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29)**:
      - Single and multi-level [thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) methods
      - PSNR-based threshold for improved [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) in segmentation
    - **Challenges**:

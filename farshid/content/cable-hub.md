@@ -7,7 +7,7 @@ description: "Practical cabling notes for a laptop, a Windows PC and a Mac clust
 
 the cable is play important rule in any part of project
 based on my experience i have some idea
-- use [thunderbolt](https://en.wikipedia.org/wiki/Thunderbolt_(interface)) cable (i use apple [thunderbolt](https://www.thunderbolttechnology.net/) 5 )
+- use [thunderbolt](https://en.wikipedia.org/wiki/Thunderbolt_%28interface%29) cable (i use apple [thunderbolt](https://www.thunderbolttechnology.net/) 5 )
 	- if possible thunderbolt 5 cable support intel **Remote Direct Memory Access (RDMA)** also can use for [AMD](https://www.amd.com/) USB 4
 	- the speed and the bandwidth and power delivery is grantee 
 	- the [camera](https://en.wikipedia.org/wiki/Camera) system has less problem with bandwidth transfer data and use multiple camera system

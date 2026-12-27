@@ -7,6 +7,8 @@ description: "Full setup log of a DM1098OAKD_WIFI on macOS: DepthAI depth over U
 
 # OAK-D WiFi on macOS — depth over USB, video over WiFi
 
+Background: [ESP32](https://en.wikipedia.org/wiki/ESP32), [Wi-Fi](https://en.wikipedia.org/wiki/Wi-Fi), [USB-C](https://en.wikipedia.org/wiki/USB-C).
+
 Full documentation of bringing a **DM1098OAKD_WIFI** (OAK-D WiFi / OAK-D-IoT-75 carrier) to life on macOS:
 Myriad X stereo depth over USB-C, a blank ESP32 flashed with ESP-IDF 4.4.8, a live 1080p MJPEG stream
 over SPI + 2.4 GHz Wi-Fi in Safari, and a combined RGB + depth dashboard.

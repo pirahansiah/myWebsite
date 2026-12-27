@@ -5,7 +5,7 @@ permalink: /notes/docs/python/
 description: "Python configuration methods comparison plus pybind11 and Cython tips for C++ integration."
 ---
 
-[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) configuration methods comparison plus pybind11 and Cython tips for C++ integration.
+[Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) configuration methods comparison plus pybind11 and Cython tips for C++ integration.
 
 # [Python](https://www.python.org/)
 [Python](https://www.pirahansiah.com/notes/docs/python)
@@ -151,7 +151,7 @@ pop
 more *.md
 ```
 
-[pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) install pybind11  
+[pip](https://en.wikipedia.org/wiki/Pip_%28package_manager%29) install pybind11  
 
 // add.cpp
 #include <pybind11/pybind11.h>

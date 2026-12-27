@@ -5,7 +5,7 @@ permalink: /notes/courses/ml-specialization/
 description: "Coursera ML Specialization notes covering regression, classification, clustering, and neural networks."
 ---
 
-[Coursera](https://en.wikipedia.org/wiki/Coursera) ML Specialization notes covering regression, classification, clustering, and [neural networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)).
+[Coursera](https://en.wikipedia.org/wiki/Coursera) ML Specialization notes covering regression, classification, clustering, and [neural networks](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29).
 
 # [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) Specialization 2022
 
@@ -13,7 +13,7 @@ Coursera: [Machine Learning](https://scikit-learn.org/) Specialization (2022)
 
 Download source code and full text of Mind map: [GitHub](https://github.com/tiziran/tiziran.github.io/tree/main/Machine_Learning_Specialization)
 
-## [Course](https://en.wikipedia.org/wiki/Course_(education)) 1: Supervised Machine Learning: Regression and Classification
+## [Course](https://en.wikipedia.org/wiki/Course_%28education%29) 1: Supervised Machine Learning: Regression and Classification
 
 - **Week 1:** Introduction to Machine Learning
 - **Week 2:** Regression with multiple input variables

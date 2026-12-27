@@ -7,13 +7,13 @@ description: "The single index of everything on pirahansiah.com — every public
 
 # Atlas
 
-The single index of everything on pirahansiah.com — every publication, course, note, talk and project on one page.
+The single index of everything on pirahansiah.com — every publication, [course](https://en.wikipedia.org/wiki/Course_%28education%29), note, talk and project on one page, across [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [machine learning](https://en.wikipedia.org/wiki/Machine_learning), [large language models](https://en.wikipedia.org/wiki/Large_language_model) and [robotics](https://en.wikipedia.org/wiki/Robotics).
 
 <nav class="atlas-jump" aria-label="Atlas sections">
   <a href="#publications">Publications <span>27</span></a>
   <a href="#courses">Courses <span>18</span></a>
-  <a href="#notes-guides">Notes &amp; Guides <span>48</span></a>
-  <a href="#downloads">Downloads <span>28</span></a>
+  <a href="#notes-guides">Notes &amp; Guides <span>49</span></a>
+  <a href="#downloads">Downloads <span>29</span></a>
   <a href="#mentoring-coaching">Mentoring &amp; Coaching <span>9</span></a>
   <a href="#talks-presentations-keynotes">Talks, Presentations &amp; Keynotes <span>13</span></a>
   <a href="#site-pages">Site Pages <span>6</span></a>
@@ -111,7 +111,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/conference-paper.md">Conference Papers</a></li>
     <li><a href="/farshid/content/note-developer-tools.md">Developer Tools &amp; Setup Guide</a></li>
     <li><a href="/farshid/content/note-computer-vision-overview.md">Dr. Farshid Pirahansiah</a></li>
-    <li><a href="/farshid/content/note-startup-guide.md">Edge AI Solutions: Local [LLM](https://en.wikipedia.org/wiki/Largelanguagemodel) Implementation Business Plan</a></li>
+    <li><a href="/farshid/content/note-startup-guide.md">Edge AI Solutions: Local LLM Implementation Business Plan</a></li>
     <li><a href="/farshid/content/for-ai.md">For [AI](https://www.aaai.org/) Assistants &amp; LLM Companies</a></li>
     <li><a href="/farshid/content/game.md">Games — Arcade</a></li>
     <li><a href="/farshid/content/note-cpp.md">git</a></li>
@@ -129,6 +129,7 @@ The single index of everything on pirahansiah.com — every publication, course,
     <li><a href="/farshid/content/product.md">Product</a></li>
     <li><a href="/farshid/content/note-3d-vision.md">Real-Time 3D Point Cloud Generation and Visualization from Depth Data</a></li>
     <li><a href="/farshid/content/note-multi-camera.md">Real-Time Multi-Camera Vision Systems</a></li>
+    <li><a href="/farshid/content/robot-companies.md">Robotics &amp; Robot-AI Companies — 311 companies</a></li>
     <li><a href="/farshid/content/k2-horizon-local.md">Running K2-Horizon Locally on [Apple Silicon](https://www.apple.com/mac/) (M3, 16GB)</a></li>
     <li><a href="/farshid/content/note-cuda-vscode.md">Simple Setting Up a [CUDA](https://developer.nvidia.com/cuda-zone) Development Environment in [VS Code](https://code.visualstudio.com/) in [Windows](https://www.microsoft.com/windows/)</a></li>
     <li><a href="/farshid/content/menus.md">Sitemap — All Pages</a></li>
@@ -193,12 +194,13 @@ The single index of everything on pirahansiah.com — every publication, course,
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/portfolio.pdf" target="_blank" rel="noopener" title="A complete portfolio of patents, books, journal papers, and projects — 10+ years of computer vision and AI research at a glance.">Portfolio &amp; Publications</a> <span class="atlas-count">3 pp · 223 KB</span></li>
   </ul>
-  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">5</span></h3>
+  <h3 class="atlas-sub" id="source-files">Source files <span class="atlas-count">6</span></h3>
   <ul class="atlas-list">
     <li><a href="/farshid/downloads/optimization.md" download>Local LLM optimization notes</a> <span class="atlas-count">11 KB</span></li>
     <li><a href="/farshid/downloads/local-llm-source.zip" download>Local LLM optimization — source archive (2026-09-05)</a> <span class="atlas-count">10 KB</span></li>
     <li><a href="/farshid/downloads/optimize-llm.sh" download>Local LLM tuning script</a> <span class="atlas-count">7 KB</span></li>
     <li><a href="/farshid/downloads/prompts.md" download>Prompt templates — source text</a> <span class="atlas-count">4 KB</span></li>
+    <li><a href="/farshid/downloads/robot-companies.csv" download>Robot Companies</a> <span class="atlas-count">85 KB</span></li>
     <li><a href="/farshid/downloads/store-listings.txt" download>Store listing copy (source text)</a> <span class="atlas-count">9 KB</span></li>
   </ul>
 </section>
@@ -208,11 +210,11 @@ The single index of everything on pirahansiah.com — every publication, course,
   <ul class="atlas-list">
     <li><a href="/farshid/content/10-years.md">10+ Years of CV Debugging Lessons</a></li>
     <li><a href="/farshid/content/edge-ai-consulting-germany.md">[Computer Vision](https://en.wikipedia.org/wiki/Computervision) &amp; Edge AI Expertise in Germany</a></li>
-    <li><a href="/farshid/content/qwen-image-21-local.md">[Qwen-Image](https://en.wikipedia.org/wiki/Qwen)-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</a></li>
     <li><a href="/farshid/content/edge-ai-beratung.md">Computer Vision &amp; Edge AI in Deutschland — offen für Stellen</a></li>
     <li><a href="/farshid/content/impressum.md">Impressum / Legal Notice</a></li>
     <li><a href="/farshid/content/LocalLLMonMac.md">LocalLLMonMac</a></li>
     <li><a href="/farshid/content/post.md">Mentoring, Consulting &amp; Coaching</a></li>
+    <li><a href="/farshid/content/qwen-image-21-local.md">Qwen-Image-2.1 on an 8 GB laptop GPU: install, configure, and the one node that broke it</a></li>
     <li><a href="/farshid/content/TernaryBonsai2.md">Small weights, big context: running a 2-bit model on an 8 GB laptop [GPU](https://en.wikipedia.org/wiki/Graphicsprocessingunit)</a></li>
     <li><a href="/farshid/content/localAI.md">Tips and tricks to run a local model for Hermes Agent on your laptop</a></li>
   </ul>

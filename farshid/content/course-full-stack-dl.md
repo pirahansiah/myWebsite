@@ -5,7 +5,7 @@ permalink: /notes/courses/full-stack-dl/
 description: "Full Stack Deep Learning course notes covering ML production from data to deployment."
 ---
 
-[Full Stack Deep Learning](https://fullstackdeeplearning.com/) [course](https://en.wikipedia.org/wiki/Course_(education)) notes covering ML production from data to deployment.
+[Full Stack Deep Learning](https://fullstackdeeplearning.com/) [course](https://en.wikipedia.org/wiki/Course_%28education%29) notes covering ML production from data to deployment.
 
 # Full Stack Deep Learning
 
@@ -17,7 +17,7 @@ Reference: [https://fullstackdeeplearning.com/spring2021](https://fullstackdeepl
 
 **Underfitting (reducing bias):**
 - Bigger model
-- Reduce [regularization](https://en.wikipedia.org/wiki/Regularization_(mathematics))
+- Reduce [regularization](https://en.wikipedia.org/wiki/Regularization_%28mathematics%29)
 - Error analysis
 - Different model architecture
 - Tune hyper-parameters

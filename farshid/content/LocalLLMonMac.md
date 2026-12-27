@@ -10,7 +10,7 @@ description: "Mac as LLM inference only"
 # Mac as LLM inference only 
 
 
-The best approach is to turn the Mac into a **headless inference appliance**: [macOS](https://en.wikipedia.org/wiki/MacOS) remains installed for [Metal](https://en.wikipedia.org/wiki/Metal_(API))/MLX, but you avoid running a normal desktop session.
+The best approach is to turn the Mac into a **headless inference appliance**: [macOS](https://en.wikipedia.org/wiki/MacOS) remains installed for [Metal](https://en.wikipedia.org/wiki/Metal_%28API%29)/MLX, but you avoid running a normal desktop session.
 
 Do not chase the “free RAM” number. Apple notes that unused RAM does not inherently improve performance; **Memory Pressure** and growing swap usage are the useful indicators. ([Apple Support][1])
 
@@ -186,5 +186,5 @@ The realistic goal is not allocating 99% manually. It is increasing model size o
 [2]: https://support.apple.com/en-us/102179?utm_source=chatgpt.com "How to turn off iCloud Photos"
 [3]: https://support.apple.com/en-my/guide/mac-help/mtusr003/mac "Change Login Items & Extensions settings on Mac – Apple Support (MY)"
 [4]: https://support.apple.com/guide/mac-help/allow-a-remote-computer-to-access-your-mac-mchlp1066/mac "Allow a remote computer to access your Mac - Apple Support"
-[5]: https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md "[llama.cpp](https://en.wikipedia.org/wiki/Llama.cpp)/docs/build.md at master · ggml-org/llama.cpp · [GitHub](https://en.wikipedia.org/wiki/GitHub)"
+[5]: https://github.com/ggml-org/llama.cpp/blob/master/docs/build.md "llama.cpp docs/build.md at master · ggml-org/llama.cpp · GitHub"
 [6]: https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md "llama.cpp/tools/server/README.md at master · ggml-org/llama.cpp · GitHub"

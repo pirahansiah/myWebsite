@@ -187,7 +187,7 @@ chmod +x avatar_generator.py
    ./avatar_generator.py --prompt "Write a short introduction about renewable energy" --face face.jpg --output avatar_video.mp4
    ```
 
-## Step 7: Add Optional Captions (Using Local [Whisper](https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)))
+## Step 7: Add Optional Captions (Using Local [Whisper](https://en.wikipedia.org/wiki/Whisper_%28speech_recognition_system%29))
 
 1. Install the local version of [Whisper](https://openai.com/index/whisper/):
    ```bash

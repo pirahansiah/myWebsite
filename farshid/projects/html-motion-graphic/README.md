@@ -7,6 +7,8 @@ description: "A standalone, dependency-free motion graphic index for the pages o
 
 # HTML motion graphic
 
+Background: [HTML](https://en.wikipedia.org/wiki/HTML), [SVG](https://en.wikipedia.org/wiki/SVG), [motion graphics](https://en.wikipedia.org/wiki/Motion_graphics).
+
 A standalone, dependency-free motion graphic index for the pages on pirahansiah.com. The SVG constellation, topic filters, search, selected-page inspector, and complete linked index all use the same sitemap-derived catalog.
 
 ## Open

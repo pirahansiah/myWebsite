@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/ant-colony/
 description: "ACO-based optimization for image thresholding and edge detection in OCR systems."
 ---
 
-[ACO](https://en.wikipedia.org/wiki/Ant_colony_optimization)-based optimization for image [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) and [edge detection](https://en.wikipedia.org/wiki/Edge_detection) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) systems.
+[ACO](https://en.wikipedia.org/wiki/Ant_colony_optimization)-based optimization for image [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) and [edge detection](https://en.wikipedia.org/wiki/Edge_detection) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) systems.
 
 USING_AN_ANT_COLONY_OPTIMIZATION_ALGORITHM
 

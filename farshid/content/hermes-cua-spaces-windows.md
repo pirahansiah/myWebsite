@@ -43,7 +43,7 @@ From the catalog (id `cua-spaces`) or from source:
 hermes plugins install https://github.com/trycua/hermes-cua-spaces
 ```
 
-Say **yes** to the [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) dependency prompt and **yes** to enabling the plugin.
+Say **yes** to the [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) dependency prompt and **yes** to enabling the plugin.
 
 ### 1.2 The cua CLI
 
@@ -100,7 +100,7 @@ cua spaces ls        # must answer without an auth error
 
 > **Windows VMs on a Windows PC need QEMU, which Cua does not install for you. Install QEMU for Windows from https://qemu.weilnetz.de/ and add it to PATH, or create a Linux Space instead.**
 
-So `runtime setup` is a no-op here. Also: **a WSL distro is not a Cua runtime.** Cua needs QEMU or [Docker](https://en.wikipedia.org/wiki/Docker_(software)).
+So `runtime setup` is a no-op here. Also: **a WSL distro is not a Cua runtime.** Cua needs QEMU or [Docker](https://en.wikipedia.org/wiki/Docker_%28software%29).
 
 ### 2.2 Two ways to get QEMU
 

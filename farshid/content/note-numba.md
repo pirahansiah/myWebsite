@@ -5,7 +5,7 @@ permalink: /notes/docs/numba/
 description: "Tutorial on using Numba's @jit decorator to compile Python functions into optimized machine code for faster numerical computing."
 ---
 
-Tutorial on using [Numba](https://en.wikipedia.org/wiki/Numba)'s @jit decorator to compile [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) functions into optimized machine code for faster numerical computing.
+Tutorial on using [Numba](https://en.wikipedia.org/wiki/Numba)'s @jit decorator to compile [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) functions into optimized machine code for faster numerical computing.
 
 Accelerate [Python](https://www.python.org/) with [Numba](https://numba.pydata.org/)’s `@jit(nopython=True)` 
 

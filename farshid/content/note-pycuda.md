@@ -5,7 +5,7 @@ permalink: /notes/docs/pycuda/
 description: "Explanation of how PyCUDA compiles and executes CUDA kernels written in C from Python, with step-by-step examples."
 ---
 
-Explanation of how [PyCUDA](https://documen.tician.de/pycuda/) compiles and executes [CUDA](https://en.wikipedia.org/wiki/CUDA) kernels written in C from [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), with step-by-step examples.
+Explanation of how [PyCUDA](https://documen.tician.de/pycuda/) compiles and executes [CUDA](https://en.wikipedia.org/wiki/CUDA) kernels written in C from [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29), with step-by-step examples.
 
 How PyCUDA Reads and Runs C Kernels
 

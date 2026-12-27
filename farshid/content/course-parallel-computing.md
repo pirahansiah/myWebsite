@@ -5,7 +5,7 @@ permalink: /notes/courses/parallel-computing/
 description: "Python parallel programming techniques for computer vision applications."
 ---
 
-[Python](https://en.wikipedia.org/wiki/Python_(programming_language)) parallel programming techniques for [computer vision](https://en.wikipedia.org/wiki/Computer_vision) applications.
+[Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29) parallel programming techniques for [computer vision](https://en.wikipedia.org/wiki/Computer_vision) applications.
 
 # Parallel Programming
 

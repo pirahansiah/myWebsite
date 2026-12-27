@@ -5,7 +5,7 @@ permalink: /notes/courses/cloud-native/
 description: "Docker and Kubernetes fundamentals for cloud-native infrastructure."
 ---
 
-[Docker](https://en.wikipedia.org/wiki/Docker_(software)) and [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) fundamentals for [cloud-native](https://en.wikipedia.org/wiki/Cloud-native_computing) infrastructure.
+[Docker](https://en.wikipedia.org/wiki/Docker_%28software%29) and [Kubernetes](https://en.wikipedia.org/wiki/Kubernetes) fundamentals for [cloud-native](https://en.wikipedia.org/wiki/Cloud-native_computing) infrastructure.
 
 # [Cloud-Native](https://www.cncf.io/) Infrastructure with [Kubernetes](https://kubernetes.io/)
 

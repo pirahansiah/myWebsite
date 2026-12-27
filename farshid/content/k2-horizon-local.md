@@ -48,7 +48,7 @@ K2-Horizon (by IFM / MBZUAI) is a compact *reasoning* model family. The publishe
 Grepping the ollama 0.30.6 and oMLX 0.6.4 binaries confirms **zero** `k2-horizon` references,
 whereas the fork's `src/models/k2-horizon.cpp` + `libllama.0.3.0.dylib` do contain it.
 
-## Build the MBZUAI-IFM llama.cpp fork ([Metal](https://en.wikipedia.org/wiki/Metal_(API)))
+## Build the MBZUAI-IFM llama.cpp fork ([Metal](https://en.wikipedia.org/wiki/Metal_%28API%29))
 
 ```bash
 # Use the exact validated commit the model authors recommend.

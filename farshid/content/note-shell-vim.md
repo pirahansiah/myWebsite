@@ -5,7 +5,7 @@ permalink: /notes/docs/shell-vim/
 description: "Quick reference for shell commands, vim basics, and essential CLI tools."
 ---
 
-Quick reference for [shell](https://en.wikipedia.org/wiki/Unix_shell) commands, [vim](https://en.wikipedia.org/wiki/Vim_(text_editor)) basics, and essential CLI tools.
+Quick reference for [shell](https://en.wikipedia.org/wiki/Unix_shell) commands, [vim](https://en.wikipedia.org/wiki/Vim_%28text_editor%29) basics, and essential CLI tools.
 
 - [NeoHtop](https://github.com/Abdenasser/neohtop)
 - 

@@ -11,7 +11,7 @@ description: "Coursera MLOps Specialization covering ML production, data lifecyc
 
 Coursera: [Machine Learning](https://scikit-learn.org/) Engineering for Production (MLOps) Specialization
 
-## [Course](https://en.wikipedia.org/wiki/Course_(education)) 1: Introduction to Machine Learning in Production
+## [Course](https://en.wikipedia.org/wiki/Course_%28education%29) 1: Introduction to Machine Learning in Production
 - Week 1: Overview of the ML Lifecycle and Deployment
 - Week 2: Selecting and Training a Model
 - Week 3: Data Definition and Baseline

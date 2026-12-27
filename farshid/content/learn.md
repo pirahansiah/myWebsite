@@ -7,7 +7,7 @@ description: "Tutorial source material for LinkedIn posts: LLMs, courses, confer
 
 # Knowledge Library
 
-<div class="hub-lead hub-lead-learn"><strong>Read it. Distill it. Post it.</strong> This is the working library behind the technical posts — <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> guides, <a href="https://en.wikipedia.org/wiki/Course_(education)">courses</a>, <a href="https://en.wikipedia.org/wiki/Conference">conferences</a>, <a href="https://en.wikipedia.org/wiki/Book">books</a>, presentations and field notes. Every card links to full source material you can turn into a tutorial or a <a href="https://en.wikipedia.org/wiki/LinkedIn">LinkedIn</a> thread.</div>
+<div class="hub-lead hub-lead-learn"><strong>Read it. Distill it. Post it.</strong> This is the working library behind the technical posts — <a href="https://en.wikipedia.org/wiki/Large_language_model">LLM</a> guides, <a href="https://en.wikipedia.org/wiki/Course_%28education%29">courses</a>, <a href="https://en.wikipedia.org/wiki/Conference">conferences</a>, <a href="https://en.wikipedia.org/wiki/Book">books</a>, presentations and field notes. Every card links to full source material you can turn into a tutorial or a <a href="https://en.wikipedia.org/wiki/LinkedIn">LinkedIn</a> thread.</div>
 
 <div class="hub-stats"><span><b>18</b> <a href="https://www.coursera.org/">courses</a></span><span><b>7</b> books &amp; chapters</span><span><b>13</b> talks &amp; decks</span><span><b>45+</b> notes &amp; guides</span></div>
 

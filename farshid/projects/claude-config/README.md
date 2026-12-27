@@ -7,6 +7,8 @@ description: "A downloadable agent workspace that turns dense model output into 
 
 # Understanding model output — text, diagrams, pages, video
 
+Background: [large language model](https://en.wikipedia.org/wiki/Large_language_model), [prompt engineering](https://en.wikipedia.org/wiki/Prompt_engineering), [diagram](https://en.wikipedia.org/wiki/Diagram).
+
 > We'll be spending a lot more time trying to understand the outputs of language models. A few thoughts, tips & tricks:
 >
 > **Writing.** Something I've had success with: Ask your LLM to explain something in ASD-STE100, it's a controlled language specification originally developed for aerospace maintenance documentation. LLMs well-versed in this language and it comes with heavy constraints on clean writing style that I often find a lot more readable. Sometimes I've tried to soften it a bit e.g. ask for "80% of the way to ASD-STE100" because the spec is quite stringent. But even better:

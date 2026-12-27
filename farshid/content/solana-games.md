@@ -7,7 +7,7 @@ tags: [solana, games, snake, tetris, phantom, web3, arcade]
 hashtags: "#solana #games #snake #tetris #phantom #web3 #crypto"
 ---
 
-Play [Snake](https://en.wikipedia.org/wiki/Snake_(video_game_genre)) and [Tetris](https://en.wikipedia.org/wiki/Tetris) in your browser, connect a [Phantom wallet](https://phantom.com/), and sign your high score as a cryptographic proof on [Solana](https://en.wikipedia.org/wiki/Solana_(blockchain_platform)). No install, no account, runs locally.
+Play [Snake](https://en.wikipedia.org/wiki/Snake_%28video_game_genre%29) and [Tetris](https://en.wikipedia.org/wiki/Tetris) in your browser, connect a [Phantom wallet](https://phantom.com/), and sign your high score as a cryptographic proof on [Solana](https://en.wikipedia.org/wiki/Solana_%28blockchain_platform%29). No install, no account, runs locally.
 
 # [Solana](https://solana.com/) Arcade — Snake & [Tetris](https://tetris.com/)
 

@@ -20,7 +20,7 @@ I am an accomplished Research Engineer with 10+ years of experience, including a
 Within those 10+ years in the field:
 
 - **Computer Vision, [C++](https://isocpp.org/) and R&D** — the core of the whole period
-- **Machine Learning, Deep Learning, [Python](https://en.wikipedia.org/wiki/Python_(programming_language))** — alongside it from the start
+- **Machine Learning, Deep Learning, [Python](https://en.wikipedia.org/wiki/Python_%28programming_language%29)** — alongside it from the start
 - **Embedded systems, multi-camera rigs, model optimization** — most of that time on production deployments
 - **IoT, robotics, medical imaging, cloud (AWS)** — recurring across projects
 - **Technical lead and global collaboration** — multi-team work

@@ -9,7 +9,7 @@ description: "Agent Swarm — ask a question and watch a live swarm of research 
 
 Agent Swarm — ask a question and watch a live swarm of research agents map and synthesize the whole pirahansiah.com knowledge base.
 
-> Agent Swarm is an interactive tool: ask a question and a swarm of AI research agents explores the site — papers, journals, books, [patents](https://en.wikipedia.org/wiki/Patent), keynotes, [courses](https://en.wikipedia.org/wiki/Course_(education)) ([official](https://www.coursera.org/)), CV — maps the knowledge graph, and synthesizes an answer with related pages, tags, and relations.
+> Agent Swarm is an interactive tool: ask a question and a swarm of AI research agents explores the site — papers, journals, books, [patents](https://en.wikipedia.org/wiki/Patent), keynotes, [courses](https://en.wikipedia.org/wiki/Course_%28education%29) ([official](https://www.coursera.org/)), CV — maps the knowledge graph, and synthesizes an answer with related pages, tags, and relations.
 
 ## What it does
 

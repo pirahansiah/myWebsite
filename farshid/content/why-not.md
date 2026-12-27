@@ -22,7 +22,7 @@ Papers, patents, books, and talks are collected here so that the technical work 
 
 ## 3. A place to share what works
 
-Many pages document specific solutions: deployment on [Jetson](https://en.wikipedia.org/wiki/Nvidia_Jetson) ([official](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/)) and Hailo devices, CUDA kernel tuning, [optical flow](https://en.wikipedia.org/wiki/Optical_flow) ([official](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html)) methods, LLM [orchestration](https://en.wikipedia.org/wiki/Orchestration_(computing)) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration)), and model optimization. Sharing these reduces duplicated effort across the community.
+Many pages document specific solutions: deployment on [Jetson](https://en.wikipedia.org/wiki/Nvidia_Jetson) ([official](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/)) and Hailo devices, CUDA kernel tuning, [optical flow](https://en.wikipedia.org/wiki/Optical_flow) ([official](https://docs.opencv.org/4.x/d4/dee/tutorial_optical_flow.html)) methods, LLM [orchestration](https://en.wikipedia.org/wiki/Orchestration_%28computing%29) ([official](https://www.redhat.com/en/topics/automation/what-is-orchestration)), and model optimization. Sharing these reduces duplicated effort across the community.
 
 ## Principles
 

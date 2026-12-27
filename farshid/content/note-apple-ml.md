@@ -5,7 +5,7 @@ permalink: /notes/docs/apple-ml/
 description: "Guide to Numba JIT, PyCUDA-to-Metal transition, CoreML conversion, and MLX framework on Apple Silicon."
 ---
 
-Guide to [Numba](https://en.wikipedia.org/wiki/Numba) JIT, PyCUDA-to-[Metal](https://en.wikipedia.org/wiki/Metal_(API)) transition, [CoreML](https://developer.apple.com/machine-learning/core-ml/) conversion, and [MLX](https://ml-explore.github.io/mlx/) framework on [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon).
+Guide to [Numba](https://en.wikipedia.org/wiki/Numba) JIT, PyCUDA-to-[Metal](https://en.wikipedia.org/wiki/Metal_%28API%29) transition, [CoreML](https://developer.apple.com/machine-learning/core-ml/) conversion, and [MLX](https://ml-explore.github.io/mlx/) framework on [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon).
 
 # Numba JIT Tutorial and PyCUDA with [Apple Silicon](https://www.apple.com/mac/) Adaptation
 

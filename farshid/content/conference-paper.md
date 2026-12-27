@@ -34,7 +34,7 @@ All peer-reviewed conference papers by Dr. Farshid Pirahansiah.
 
 ---
 
-## Image Processing & [Thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing))
+## Image Processing & [Thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29)
 
 ### [Adaptive Image Segmentation Based on PSNR for License Plate Recognition](/notes/pubs/papers/adaptive-segmentation/)
 Adaptive [thresholding](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) using PSNR for [license plate recognition](https://github.com/openalpr/openalpr) systems.

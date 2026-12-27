@@ -44,7 +44,7 @@ https://www.pirahansiah.com/notes/pubs/papers/Character_Recognition_Based_on_Glo
 
 ## 4. Classification Techniques
    - **Classifiers Used**:
-     - [Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) ([official](https://pytorch.org/)) (NN)
+     - [Neural Networks](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29) ([official](https://pytorch.org/)) (NN)
      - Bayesian Networks (BN)
      - Decision Tree Classifiers
    - **Objective**: Find the best classifier to complement the hybrid feature extraction method.

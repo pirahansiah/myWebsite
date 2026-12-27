@@ -33,7 +33,7 @@ Understanding the foundational terminology is essential for navigating the compl
 
 ### **C**
 
-- **CNN (Convolutional Neural Network)**: A [deep learning](https://en.wikipedia.org/wiki/Deep_learning) [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) primarily used for analyzing visual imagery.
+- **CNN (Convolutional Neural Network)**: A [deep learning](https://en.wikipedia.org/wiki/Deep_learning) [neural network](https://en.wikipedia.org/wiki/Neural_network_%28machine_learning%29) primarily used for analyzing visual imagery.
 - **CI/CD (Continuous Integration/Continuous Deployment)**: Software development practices that automate testing and deployment, enhancing efficiency and reducing errors.
 - **Cross-Validation**: A statistical method to estimate the skill of machine learning models by partitioning data into subsets for training and testing.
 

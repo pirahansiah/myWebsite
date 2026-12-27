@@ -97,8 +97,12 @@ def render():
     # compact rhythm, which markdown lists cannot express. Section ids are spelled out
     # because the toc extension only ids markdown headings, and other pages deep-link here.
     L = ['# Atlas', '',
-         'The single index of everything on pirahansiah.com — every publication, course, '
-         'note, talk and project on one page.', '']
+         'The single index of everything on pirahansiah.com — every publication, '
+         '[course](https://en.wikipedia.org/wiki/Course_%28education%29), note, talk and project on one page, '
+         'across [computer vision](https://en.wikipedia.org/wiki/Computer_vision), '
+         '[machine learning](https://en.wikipedia.org/wiki/Machine_learning), '
+         '[large language models](https://en.wikipedia.org/wiki/Large_language_model) and '
+         '[robotics](https://en.wikipedia.org/wiki/Robotics).', '']
 
     # ---- collect the item groups first, so the jump bar can carry real counts
     groups = []          # (section, section_id, [(sub_label, sub_id, [(slug, title)])])

@@ -5,7 +5,7 @@ permalink: /notes/pubs/journals/adaptive-thresholding/
 description: "PSNR-based adaptive thresholding for image segmentation in OCR and license plate recognition."
 ---
 
-[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based adaptive [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) and [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition).
+[PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio)-based adaptive [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) for [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) in [OCR](https://en.wikipedia.org/wiki/Optical_character_recognition) and [license plate recognition](https://en.wikipedia.org/wiki/Automatic_number-plate_recognition).
 
 Adaptive_Image_Thresholding_Based_on_the_Peak_Signal-to-noise_Ratio
 

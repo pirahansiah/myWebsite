@@ -5,7 +5,7 @@ permalink: /notes/pubs/papers/handwritten-thresholding/
 description: "Comparison of PSNR and Otsu thresholding for handwritten image segmentation."
 ---
 
-Comparison of [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) and [Otsu](https://en.wikipedia.org/wiki/Otsu%27s_method) [thresholding](https://en.wikipedia.org/wiki/Thresholding_(image_processing)) for handwritten [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
+Comparison of [PSNR](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) and [Otsu](https://en.wikipedia.org/wiki/Otsu%27s_method) [thresholding](https://en.wikipedia.org/wiki/Thresholding_%28image_processing%29) for handwritten [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation).
 
 Comparison_single_thresholding_method_for_handwritten_images_segmentation
 
