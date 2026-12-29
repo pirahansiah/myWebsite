@@ -141,7 +141,8 @@ A complete alphabetical index of every page on pirahansiah.com — [computer vis
       <li><a href="/notes/docs/startup/">Startup Guide</a> — Edge AI business in Germany</li>
       <li><a href="/notes/docs/seo/">SEO for LLMs</a></li>
       <li><a href="/notes/docs/linkedin/">Top LinkedIn Posts 2024</a></li>
-      <li><a href="/notes/robot-companies/">Robotics &amp; Robot-AI Companies</a> — 311 companies: what they build now, website, LinkedIn, GitHub</li>
+      <li><a href="/notes/robot-companies/">Robotics &amp; Robot-AI Companies</a> — 516 companies: what they build now, website, LinkedIn, GitHub</li>
+      <li><a href="/notes/robot-companies-funding/">Robotics companies — projects and 2026 funding, grants and investments</a> — 2026 funding records for 202 of the 516 companies</li>
     </ul>
   </div>
 

@@ -67,7 +67,7 @@
   },
   {
    "identifier": "urn:air:pirahansiah.com:robot-companies:dataset",
-   "displayName": "Robotics & Robot-AI Companies 2026 (311 companies)",
+   "displayName": "Robotics & Robot-AI Companies 2026 (516 companies)",
    "type": "application/json",
    "url": "https://pirahansiah.com/farshid/downloads/robot-companies.json",
    "representativeQueries": [

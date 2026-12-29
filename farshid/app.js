@@ -96,7 +96,7 @@
     // A page that ships its own panels (atlas index, decks, QR grid, games, wiki layout)
     // keeps the single full-width flow — columns inside those would fight their own layout.
     var rbody = window.renderMarkdown(txt);
-    var PANEL = /class="[^"]*\b(hero|atlas-list|presentation-panel|wiki-cols|wiki-wrap|qr-grid|sitemap-grid|game-page|sga-wrap|crypto-panel|mm-hero|swarm-studio|send-panel)\b/;
+    var PANEL = /class="[^"]*\b(hero|atlas-list|presentation-panel|wiki-cols|wiki-wrap|qr-grid|sitemap-grid|game-page|sga-wrap|crypto-panel|mm-hero|swarm-studio|send-panel|co-wrap)\b/;
     c.innerHTML = '<article class="article' + (PANEL.test(rbody) ? '' : ' prose-cols') + '">' + rbody + '</article>';
     c.querySelectorAll('h1,h2,h3').forEach(function(h,i){ if(!h.id) h.id = slug(h.textContent); });
     highlightNav(file, anchor||'');
@@ -494,6 +494,16 @@
     nav.addEventListener('click', function(){ closeNav(); });
     document.addEventListener('click', function(e){ if(!nav.contains(e.target)&&!btn.contains(e.target)) closeNav(); });
   }
+
+  // Company-table filter (robot-companies pages): called from the input's oninput attribute.
+  window.filterCompanies = function(q){
+    q = (q||'').toLowerCase();
+    var rows = document.querySelectorAll('#co-table tbody tr');
+    var n = 0;
+    rows.forEach(function(r){ var m = r.textContent.toLowerCase().indexOf(q) >= 0; r.style.display = m ? '' : 'none'; if(m) n++; });
+    var c = document.getElementById('co-count');
+    if (c) c.textContent = 'Showing ' + n + ' of ' + rows.length + ' companies';
+  };
 
   window.addEventListener('hashchange', onHashChange);
   window.addEventListener('popstate', function(){ navigate(pathToRoute(location.pathname, location.hash)); });

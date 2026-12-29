@@ -11,9 +11,9 @@
   {
    "name": "robot-companies-dataset",
    "type": "skill-md",
-   "description": "Robotics & Robot-AI Companies 2026: 311 companies with what each builds now, HQ, funding, website, LinkedIn, GitHub (JSON + CSV).",
+   "description": "Robotics & Robot-AI Companies 2026: 516 companies (311 map + 88 Japan + 117 CES 2027) with what each builds now, HQ, funding, 2026 funding records, website, LinkedIn and GitHub (JSON + CSV).",
    "url": "https://pirahansiah.com/.well-known/agent-skills/robot-companies-dataset/SKILL.md",
-   "digest": "sha256:3d36d0ac5355550c73ae1fa64946f539355f6f4b0653175e2a46c579916bd8d1"
+   "digest": "sha256:2b719b7777a877fd03542e265d65df8993de53c16502b411c69cea4915838466"
   },
   {
    "name": "work-with-farshid",

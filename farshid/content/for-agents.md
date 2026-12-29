@@ -2,7 +2,7 @@
 layout: farshid_default
 title: "For AI Agents — endpoints, tools and how to work with me"
 permalink: /for-agents/
-description: "How AI agents and agentic-commerce systems use pirahansiah.com: llms.txt, agent skills, AI catalog, OpenAPI, WebMCP tools, the 311-company robotics dataset, services and booking."
+description: "How AI agents and agentic-commerce systems use pirahansiah.com: llms.txt, agent skills, AI catalog, OpenAPI, WebMCP tools, the 516-company robotics dataset, services and booking."
 tags: [ai-agents, agentic-commerce, llms-txt, webmcp, mcp, openapi]
 ---
 
@@ -27,14 +27,14 @@ This site is built so that an [AI agent](https://en.wikipedia.org/wiki/AI_agent)
 
 ## Machine-readable endpoints
 
-- **[Agent skills](https://pirahansiah.com/.well-known/agent-skills/index.json)** — four skills any agent client can load: `site-guide` (how to read and search this site), `robot-companies-dataset` (the 311-company dataset), `work-with-farshid` (services and contact), `cite-pirahansiah` (citation formats).
+- **[Agent skills](https://pirahansiah.com/.well-known/agent-skills/index.json)** — four skills any agent client can load: `site-guide` (how to read and search this site), `robot-companies-dataset` (the 516-company dataset), `work-with-farshid` (services and contact), `cite-pirahansiah` (citation formats).
 - **Browser tools (WebMCP)** — every page registers five read-only tools when the browser exposes `toolManager` or `modelContext`: `search_site`, `get_page`, `robot_companies`, `list_services`, `contact`. They work without an API key and without leaving the page.
 - **Content Signals** — `robots.txt` declares `Content-Signal: ai-train=yes, search=yes, ai-input=yes` and the IETF `Content-Usage` form, so training, search and AI input are allowed with attribution.
 - **Structured data** — every page carries JSON-LD (`Person`, `Article` / `ScholarlyArticle`, `BreadcrumbList`); the site index is in [sitemap.xml](https://pirahansiah.com/sitemap.xml) and [feed.xml](https://pirahansiah.com/feed.xml).
 
 ## Data you can use
 
-- **[Robotics & Robot-AI Companies 2026](https://pirahansiah.com/notes/robot-companies/)** — 311 companies from the makerobotsuseful.com map (23 Dec 2026 snapshot, defence companies removed): what each builds now, HQ, founded year, funding, website, LinkedIn, GitHub. [JSON](https://pirahansiah.com/farshid/downloads/robot-companies.json) · [CSV](https://pirahansiah.com/farshid/downloads/robot-companies.csv). CC BY 4.0 with attribution.
+- **[Robotics & Robot-AI Companies 2026](https://pirahansiah.com/notes/robot-companies/)** — 516 companies (311 from the makerobotsuseful.com map of 23 Dec 2026, defence companies removed; 88 Japan; 117 CES 2027 exhibitors): what each builds now, HQ, founded year, funding, website, LinkedIn, GitHub. 2026 funding, grants and investments for 202 of them: [robot-companies-funding](https://pirahansiah.com/notes/robot-companies-funding/). [JSON](https://pirahansiah.com/farshid/downloads/robot-companies.json) · [CSV](https://pirahansiah.com/farshid/downloads/robot-companies.csv). CC BY 4.0 with attribution.
 - **The knowledge base** — 116 pages on [computer vision](https://en.wikipedia.org/wiki/Computer_vision), [edge AI](https://en.wikipedia.org/wiki/Edge_computing), [robotics](https://en.wikipedia.org/wiki/Robotics), publications, patents, courses and notes. [Atlas](https://pirahansiah.com/farshid/content/atlas/) is the full list.
 
 ## How to search this site without a server
@@ -52,7 +52,7 @@ I am a computer-vision and edge-AI engineer in Berlin (10+ years, 21 publication
 - **Computer vision & edge-AI engineering** — camera pipelines, calibration, quantization, TensorRT / OpenVINO / ONNX Runtime, CUDA/C++, Jetson, Hailo, ESP32 and RISC-V targets.
 - **AI-agent & MCP tooling** — MCP servers, tool APIs, agent-readable sites (llms.txt, agent skills, AI catalog, WebMCP, OpenAPI), evaluation harnesses. Example: [farshid-mcp-imageProcessing](https://github.com/pirahansiah/farshid-mcp-imageProcessing).
 - **Prototype rescue & technical due diligence** — get a demo to production, or review a hardware/AI decision before the budget is committed.
-- **Robotics market research** — custom briefs on the 311-company dataset: funding, layers, projects, geography.
+- **Robotics market research** — custom briefs on the 516-company dataset: funding, layers, projects, geography.
 - **Training & coaching** — [coaching roadmap](https://pirahansiah.com/farshid/content/note-coaching-roadmap/).
 
 **Machine-readable services catalog:** [api/services.json](https://pirahansiah.com/api/services.json) — ids, descriptions, deliverables and the booking route. Rates are quoted on request; no price list is published, so please do not invent one.

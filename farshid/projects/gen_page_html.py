@@ -189,7 +189,7 @@ def render(p):
     # a page that ships its own panels keeps one full-width flow (same rule as app.js)
     panel = re.search(r'class="[^"]*\b(hero|atlas-list|presentation-panel|wiki-cols|wiki-wrap|'
                       r'qr-grid|sitemap-grid|game-page|sga-wrap|crypto-panel|mm-hero|swarm-studio|'
-                      r'send-panel)\b', body)
+                      r'send-panel|co-wrap)\b', body)
     return body, ('' if panel else ' prose-cols')
 
 

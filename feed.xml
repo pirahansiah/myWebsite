@@ -5,9 +5,18 @@
 <link>https://pirahansiah.com/</link>
 <description>New and updated pages on pirahansiah.com: computer vision, edge AI, GPU and on-device model engineering, publications and notes.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 19:35:38 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 01:00:46 +0000</lastBuildDate>
 <atom:link href="https://pirahansiah.com/feed.xml" rel="self" type="application/rss+xml"/>
 <copyright>Dr. Farshid Pirahansiah — attribution required, see https://pirahansiah.com/ai.txt</copyright>
+<item>
+<title>Robotics &amp; Robot-AI Companies — projects and 2026 funding, grants and investments</title>
+<link>https://pirahansiah.com/farshid/content/robot-companies-funding/</link>
+<guid isPermaLink="true">https://pirahansiah.com/farshid/content/robot-companies-funding/</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+<description>516 robotics and robot-AI companies: what each works on now, plus the funding rounds, grants and investments reported in 2026 — dated headlines with…</description>
+<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
+<category>Notes &amp; Guides</category>
+</item>
 <item>
 <title>Mac as LLM inference only</title>
 <link>https://pirahansiah.com/farshid/content/LocalLLMonMac/</link>
@@ -139,7 +148,7 @@
 <link>https://pirahansiah.com/farshid/content/for-agents/</link>
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/for-agents/</guid>
 <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
-<description>How AI agents and agentic-commerce systems use pirahansiah.com: llms.txt, agent skills, AI catalog, OpenAPI, WebMCP tools, the 311-company robotics…</description>
+<description>How AI agents and agentic-commerce systems use pirahansiah.com: llms.txt, agent skills, AI catalog, OpenAPI, WebMCP tools, the 516-company robotics…</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
 </item>
@@ -221,15 +230,6 @@
 <guid isPermaLink="true">https://pirahansiah.com/farshid/content/learn/</guid>
 <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
 <description>Tutorial source material for LinkedIn posts: LLMs, courses, conferences, books, talks, notes and guides by Dr. Farshid Pirahansiah.</description>
-<author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
-<category>Notes &amp; Guides</category>
-</item>
-<item>
-<title>MLX, CoreML, and Metal for Apple Silicon</title>
-<link>https://pirahansiah.com/farshid/content/note-apple-ml/</link>
-<guid isPermaLink="true">https://pirahansiah.com/farshid/content/note-apple-ml/</guid>
-<pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
-<description>Guide to Numba JIT, PyCUDA-to-Metal transition, CoreML conversion, and MLX framework on Apple Silicon.</description>
 <author>Dr. Farshid Pirahansiah — https://www.linkedin.com/in/pirahansiah/</author>
 <category>Notes &amp; Guides</category>
 </item>
